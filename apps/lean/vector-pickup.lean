@@ -1,6 +1,22 @@
 import «IER-unity»
 
 /-!
+This formalization is a relational skeleton, not a proof of IER.
+
+Selected structural relations and their consequences are expressed within
+explicitly stipulated mathematical definitions and models. This does not
+establish the physical, empirical, phenomenological, or metaphysical truth of IER:
+physical instantiation or adequacy, UEF qualification, intrinsic constraint as
+necessary or sufficient for experience, experiential identity, or superiority
+to competing theories of consciousness.
+
+Compilation and theorem verification check only consequences of supplied
+definitions and premises. `#print axioms` reports technical axiom dependencies;
+an empty report does not make a claim about reality assumption-free.
+Mathematical validity, physical applicability, and metaphysical warrant remain
+separate. These models can be studied independently of IER's identity proposal;
+they are investigative and descriptive apparatus, not evidence for IER.
+
 A two-stage thought experiment using `IER.Adj_dia`. The modeled transition
 spans the pickup. The evidence fields describe hypothetical histories, with
 no empirical claims about Vector or its experiential qualification.

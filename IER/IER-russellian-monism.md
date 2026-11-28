@@ -185,7 +185,7 @@ and conflict. A mode is not a sample of an external object's intrinsic stuff.
 The identity referent is the concrete qualifying operation, not its matter
 considered apart from activity or an abstract model of its relations.
 [Processes](IER-processes.md) distinguishes actual occurrence from its state
-variables and trajectory description. [Qualia](IER-qualia.md) locates
+variables and trajectory description. `IER-qualia.md` locates
 qualitative differences in the organization of intrinsic constraint within
 a UEF. Under that identity, the operation's differentiated constitutive
 activity is its experiential character; it does not supply qualities to a

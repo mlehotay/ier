@@ -1,5 +1,9 @@
 # Lean plan for core theory relations and physical examples
 
+This is part of a [formal relational skeleton](README.md), not a proof or
+empirical validation of IER. Results concern stipulated definitions and premises;
+physical applicability and metaphysical warrant require separate justification.
+
 Date: 22 November 2026\
 Status: proposed implementation sequence; planning only\
 Authority: non-canonical application plan
@@ -11,9 +15,10 @@ definitions and their proved consequences to check bounded models of physical
 examples, beginning with Rab transport and the Stapled Net. The intended result
 is a reusable relation library with explicit premises and source coverage.
 
-Preserve ChatGPT's [IER-unity.lean](IER-unity.lean) proof of concept and its
-[explanation](IER-lean-explained.md) unchanged as the starting artifact. It
-contains membership and adjacency lemmas plus a local Game of Life calculation;
+Preserve the definitions and proofs of ChatGPT's
+[IER-unity.lean](IER-unity.lean) proof of concept, with its
+[explanation](IER-lean-explained.md), as the starting artifact. Retain the scope
+disclaimers in its documentation. It contains membership and adjacency lemmas plus a local Game of Life calculation;
 it does not yet implement the physical predicates or full token continuity.
 Its recorded Lean version is 4.19.0 and it needs no Mathlib. Reproduce that
 baseline before choosing a toolchain for new modules.
@@ -116,8 +121,8 @@ be reviewable and checked before extending coverage.
 ## Rab transport checks
 
 Start from the development repository's physical correspondence ledger,
-`_work/mechanism/phase-3-correspondence-ledger-2026-11-17.md`, and its assessment,
-`_work/mechanism/phase-4-assessment-2026-11-17.md`, reading their current
+`provenance/mechanism/phase-3-correspondence-ledger-2026-11-17.md`, and its assessment,
+`provenance/mechanism/phase-4-assessment-2026-11-17.md`, reading their current
 dispositions before historical proposals. Follow their primary source locators
 for retained empirical premises. The public
 [biological transport companion](../neuroscience/biological-transport.md)
@@ -172,8 +177,8 @@ For a claim of non-entailment, supply a countermodel at the stated scope where
 possible; absence of a proof is not a proof of negation.
 
 Record toolchain, command, result, source snapshot and limits. Repository checks
-validate integration; Lean validates the encoded proofs; source review validates
-the correspondence. Each example report should state exactly which relations
-were checked and which physical premises remain unestablished. Full core coverage
+validate integration; Lean checks the encoded proofs; source review assesses
+translation fidelity. Neither establishes IER's truth or physical applicability.
+Each example report should state exactly which relations were checked and which physical premises remain unestablished. Full core coverage
 is complete only when every in-scope relation or argument has an explicit
 formalization or reviewed disposition, with open burdens retained.

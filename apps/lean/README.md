@@ -1,5 +1,22 @@
 # Lean formalization
 
+**This formalization is a relational skeleton, not a proof of IER.**
+
+The Lean files express selected structural relations and their consequences within explicitly stipulated mathematical definitions and models. They make no attempt to establish the physical, empirical, phenomenological, or metaphysical truth of IER.
+
+In particular, successful formal verification does not establish:
+
+- That the formalized relations are instantiated in physical reality.
+- That the selected relations adequately characterize physical organization.
+- That any physical system qualifies as a Unified Experiential Field.
+- That intrinsic constraint is necessary or sufficient for experience.
+- That the experiential identity proposal is true.
+- That IER is preferable to any competing theory of consciousness.
+
+Theorems establish only the mathematical consequences of the definitions and premises supplied to Lean. A theorem that does not depend on any axioms in Lean's technical sense does not thereby establish an assumption-free claim about reality.
+
+The formalization is an investigative and descriptive apparatus, not an evidential argument for IER.
+
 ## Status
 
 Status: experimental\
@@ -36,11 +53,7 @@ The examples use Lean 4.19.0 and require no Mathlib. From this
 directory, run:
 
 ```sh
-lean IER-unity.lean
-lean IER-slack.lean
-lean epistemic-kettle.lean
-lean -o IER-unity.olean IER-unity.lean
-LEAN_PATH=. lean vector-pickup.lean
+make
 ```
 
 The unity file includes four `#print axioms` commands for inspecting proof
@@ -50,7 +63,11 @@ applying the lemmas requires evidence for the stated premises.
 From the development repository root, `make check-lean` checks all four files
 and puts the unity import artifact in `build/lean/`.
 Use `make check-lean LEAN=/path/to/lean` to select a toolchain explicitly.
-The standalone commands above also work in the public export.
+The standalone [Makefile](Makefile) also ships in the public export. From this
+directory, `make` (or `make check-lean`) checks all four files and writes
+`build/lean/IER-unity.olean`. Use `make clean-lean` to remove generated Lean
+artifacts, or `make LEAN=/path/to/lean` to choose a toolchain. The root Makefile
+includes this same implementation.
 
 ## Slack formalization
 
@@ -73,6 +90,14 @@ The file reports axiom dependencies for its main results.
 
 ## Scope of the checks
 
+Successful compilation means Lean accepted the file; theorem verification checks
+that a proof has its declared type under the supplied definitions and premises.
+Neither certifies consistency of arbitrary assumptions, translation fidelity,
+physical applicability, or metaphysical warrant. `#print axioms` lists technical
+axiom dependencies of a declaration, not all modeling choices, definitions, or
+explicit hypotheses. An empty list supplies no assumption-free claim about reality.
+The relational models remain intelligible independently of experiential identity.
+
 Lean checks the encoded conclusions against their definitions and assumptions.
 The initial file does not establish the physical predicates, full token
 continuity, or UEF qualification. The physical adequacy of a model and its
@@ -82,3 +107,13 @@ The [Specification](../../IER/IER-specification.md) controls IER's normative
 commitments. This application does not diagnose experience, identity, or unity.
 
 Return to the [applications index](../README.md).
+
+## Adding modules
+
+Begin every new `.lean` file's module documentation with the scope disclaimer
+used in the existing modules, before technical exposition (after imports where
+Lean requires them). Keep the distinction between mathematical validity,
+physical applicability, and metaphysical warrant explicit in accompanying prose.
+State model premises and theory commitments, and describe theorem names and
+results as consequences within that scope. The models should remain intelligible
+and useful independently of the truth of IER's identity proposal.

@@ -1,5 +1,9 @@
 # IER-unity.lean explained
 
+This is part of a [formal relational skeleton](README.md), not a proof or
+empirical validation of IER. Results concern stipulated definitions and premises;
+physical applicability and metaphysical warrant require separate justification.
+
 [`IER-unity.lean`](IER-unity.lean) is an exploratory formalization of three pieces of IER's unity work. It checks what follows from the stated rules for constitutive membership and stage continuity, and computes one Game of Life example. The physical tests for applying the membership and continuity rules are supplied as parameters.
 
 ## Running the file
@@ -47,7 +51,7 @@ Both proofs range over the declared `Stage` type. Applying them requires a physi
 
 `individuallyEnabledButJointlyIncompatible` uses `by decide` to have Lean check all four outcomes by computation. The result gives a concrete counterexample to the inference from individual compatibility to joint compatibility for these edits. The model is a single-cell update with specified neighbor counts.
 
-## What this establishes about unity
+## Consequences within the stipulated unity model
 
 The file checks consequences of the membership and continuity definitions and one bounded model calculation. IER's further claim is conditional on experiential identity. A qualifying token operation is the experience and its subject, and experiential unity expresses the oneness of that operation. Applying this claim requires an account of the operation's scope and qualification. The file leaves those physical questions open, along with whether either of two nested operations qualifies as a UEF and whether the larger operation subsumes any experience of the smaller one.
 

@@ -1,5 +1,9 @@
 # Epistemic Kettle Lean example
 
+This is part of a [formal relational skeleton](README.md), not a proof or
+empirical validation of IER. Results concern stipulated definitions and premises;
+physical applicability and metaphysical warrant require separate justification.
+
 [epistemic-kettle.lean](epistemic-kettle.lean) checks a small part of the
 [Epistemic Kettle](../../examples/collections/epistemic-kettle/epistemic-kettle.md)
 argument: observations constrain rival explanations, and an intervention can

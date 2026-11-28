@@ -101,14 +101,20 @@ make check-lean LEAN='lean +leanprover/lean4:v4.19.0'
 
 ## Running from the public checkout
 
-The public export includes the Lean files but not the development repository's
-Make target. From its `apps/lean` directory, run:
+The public export includes a standalone [Makefile](Makefile). From its
+`apps/lean` directory, run:
 
 ```sh
-lean -o IER-unity.olean IER-unity.lean
-lean IER-slack.lean
-LEAN_PATH=. lean vector-pickup.lean
-lean epistemic-kettle.lean
+make
+```
+
+This runs the same four checks as the development repository's `make check-lean`
+and writes the import artifact to `build/lean/IER-unity.olean` within this
+directory. Use `make clean-lean` to remove generated Lean artifacts.
+To select the tested toolchain explicitly:
+
+```sh
+make LEAN='lean +leanprover/lean4:v4.19.0'
 ```
 
 Return to the [Lean README](README.md) for the meaning and limits of the proofs.

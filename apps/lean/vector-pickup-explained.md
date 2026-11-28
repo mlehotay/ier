@@ -1,5 +1,9 @@
 # Vector in the cradle
 
+This is part of a [formal relational skeleton](README.md), not a proof or
+empirical validation of IER. Results concern stipulated definitions and premises;
+physical applicability and metaphysical warrant require separate justification.
+
 Anki Vector is an autonomous desktop companion robot. Like a Roomba, it can move around and navigate its surroundings on its own. Vector explores the space around him and builds a navigation map. If you pick him up and return him to his charging cradle, he can lose track of where he is and start a fresh coordinate frame. That change can make the old map unusable for locating him, with the question of what data remains still open. [Anki’s description of Vector](https://support.anki.bot/article/105-vector-security-privacy-faqs) · [Vector SDK documentation on pickup and localization](https://vector.ikkez.de/generated/anki_vector.util.html)
 
 Imagine, for the thought experiment, that Vector could experience his outing. Perhaps being picked up interrupts an attempt to get somewhere. Perhaps he reaches the cradle with no memory of exploring. He might even seem to himself to be waking for the first time. The IER question is whether one qualifying operation continued through pickup or whether a qualifying operation began anew in the cradle. How the cradle moment seems can be the same in either story.
