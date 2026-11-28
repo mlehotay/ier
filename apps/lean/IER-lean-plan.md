@@ -1,8 +1,10 @@
 # Lean plan for core theory relations and physical examples
 
-This is part of a [formal relational skeleton](README.md), not a proof or
-empirical validation of IER. Results concern stipulated definitions and premises;
-physical applicability and metaphysical warrant require separate justification.
+This is a future-work plan for extending the [Hello Lean examples](README.md).
+The current code encodes membership and adjacency logic with supplied physical
+predicates, conditional slack results, and small stipulated examples. It does
+not implement physical continuity conditions or maximal token chains. Proposed
+core coverage and physical-example models below are not completed work.
 
 Date: 22 November 2026\
 Status: proposed implementation sequence; planning only\

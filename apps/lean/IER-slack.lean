@@ -1,19 +1,24 @@
 /-!
-This formalization is a relational skeleton, not a proof of IER.
+IER Hello Lean: parameterized slack logic and finite countermodels.
 
-Selected structural relations and their consequences are expressed within
-explicitly stipulated mathematical definitions and models. This does not
-establish the physical, empirical, phenomenological, or metaphysical truth of IER:
-physical instantiation or adequacy, UEF qualification, intrinsic constraint as
-necessary or sufficient for experience, experiential identity, or superiority
-to competing theories of consciousness.
+Implementation boundary: availability, independence and resolution modes are
+supplied predicates. `HasSlack` and `Saturated` combine those inputs using
+quantifiers and connectives. `Commitments` requires the caller to supply the
+UEF requirements, resolution incompatibilities and experience-to-UEF implication.
+The exclusion theorems derive consequences of those premises; they do not
+establish the premises from physical dynamics or prove experiential identity.
+The finite models stipulate predicates, and the unqualified example sets UEF
+and experience to False. These are logical witnesses, not physical diagnoses.
 
-Compilation and theorem verification check only consequences of supplied
-definitions and premises. `#print axioms` reports technical axiom dependencies;
-an empty report does not make a claim about reality assumption-free.
-Mathematical validity, physical applicability, and metaphysical warrant remain
-separate. These models can be studied independently of IER's identity proposal;
-they are investigative and descriptive apparatus, not evidence for IER.
+Lean checks consequences of the definitions and supplied premises.
+`#print axioms` reports technical axiom dependencies, not all assumptions;
+an empty report does not establish physical applicability or IER's truth.
+This relational skeleton is not a proof or empirical validation of IER.
+Mathematical validity, physical applicability and metaphysical warrant remain
+separate. No physical instantiation or adequacy, UEF qualification, necessity
+or sufficiency of intrinsic constraint for experience, experiential identity,
+or superiority to competing theories is established. The mathematical models
+can be studied independently of IER's identity proposal.
 
 Exploratory formalization of IER-slack, Structural Characterization,
 Multiplicity Is Not Slack, and Slack Guarantees Identity Failure;

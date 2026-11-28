@@ -1,8 +1,9 @@
 # Epistemic Kettle Lean example
 
-This is part of a [formal relational skeleton](README.md), not a proof or
-empirical validation of IER. Results concern stipulated definitions and premises;
-physical applicability and metaphysical warrant require separate justification.
+This [Hello Lean example](README.md) checks agreement between predictions in
+a stipulated finite table and proves general facts about restricting tests and
+observations. It does not model kettle dynamics or establish IER membership,
+continuity or experiential qualification.
 
 [epistemic-kettle.lean](epistemic-kettle.lean) checks a small part of the
 [Epistemic Kettle](../../examples/collections/epistemic-kettle/epistemic-kettle.md)

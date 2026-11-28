@@ -1,21 +1,44 @@
 # Lean formalization
 
-**This formalization is a relational skeleton, not a proof of IER.**
+**IER Hello Lean: introductory proofs about a small relational skeleton.**
 
-The Lean files express selected structural relations and their consequences within explicitly stipulated mathematical definitions and models. They make no attempt to establish the physical, empirical, phenomenological, or metaphysical truth of IER.
+The examples encode selected logical forms and check elementary consequences.
+They do not yet provide physical definitions of IER's membership and continuity
+conditions. A field named `continuousClosure`, for example, is a place to supply
+a proposition about two stages; its name does not implement physical closure.
 
-In particular, successful formal verification does not establish:
+In `IER-unity.lean`, the five-clause stage-adjacency relation has the following
+implementation boundary:
 
-- That the formalized relations are instantiated in physical reality.
-- That the selected relations adequately characterize physical organization.
-- That any physical system qualifies as a Unified Experiential Field.
-- That intrinsic constraint is necessary or sufficient for experience.
-- That the experiential identity proposal is true.
-- That IER is preferable to any competing theory of consciousness.
+| Part | Implemented in Lean | Still supplied by the user of the model |
+| --- | --- | --- |
+| Continuity clauses 1–4 | Four predicate fields and their conjunction | Definitions of closure, production, inheritance and operation-mediated change |
+| Continuity clause 5 | Unique successor and predecessor among stages satisfying clauses 1–4 | The comparison domain and justification for its physical adequacy |
+| Constitutive membership | Conjunction of five predicate fields | The physical meaning and satisfaction of each predicate |
+| Token persistence | No maximal-chain definition | Stage durations, temporal structure and the full chain account |
 
-Theorems establish only the mathematical consequences of the definitions and premises supplied to Lean. A theorem that does not depend on any axioms in Lean's technical sense does not thereby establish an assumption-free claim about reality.
+The continuity proofs show that a competing successor or predecessor defeats
+uniqueness. They do not establish the physical premises. In particular,
+`operationMediatedChange` is not connected to `ConstitutiveMember` in the code,
+and the generic `Stage` type carries no duration or temporal order.
 
-The formalization is an investigative and descriptive apparatus, not an evidential argument for IER.
+Vector pickup supplies toy predicates and qualification by stipulation. The
+slack example takes pathway predicates and theory implications as inputs. The
+kettle and Life examples compute results within explicitly defined finite models.
+The [formalization plan](IER-lean-plan.md) describes future work beyond these
+examples; its proposed coverage is not current implementation.
+
+Successful compilation and theorem checking establish that the encoded proofs
+follow from their definitions and premises. `#print axioms` reports technical
+axiom dependencies, not all explicit hypotheses or modeling choices. An empty
+report does not make a result assumption-free or establish a physical claim.
+
+This is not a proof or empirical validation of IER. Mathematical validity,
+physical applicability and metaphysical warrant remain separate: the examples
+do not establish physical instantiation or adequacy, UEF qualification, intrinsic
+constraint as necessary or sufficient for experience, experiential identity, or
+superiority to competing theories. Their mathematical content can be studied
+independently of the truth of IER's identity proposal.
 
 ## Status
 
@@ -110,10 +133,9 @@ Return to the [applications index](../README.md).
 
 ## Adding modules
 
-Begin every new `.lean` file's module documentation with the scope disclaimer
-used in the existing modules, before technical exposition (after imports where
-Lean requires them). Keep the distinction between mathematical validity,
-physical applicability, and metaphysical warrant explicit in accompanying prose.
-State model premises and theory commitments, and describe theorem names and
-results as consequences within that scope. The models should remain intelligible
-and useful independently of the truth of IER's identity proposal.
+Begin every new `.lean` file's module documentation with a scope note specific
+to that module, before technical exposition (after imports where required).
+Identify implemented definitions and proved results, supplied predicates and
+premises, and missing structure. Distinguish a named predicate from a physical
+definition and a stipulated example from an independently justified application.
+Retain the verification limits above and keep theory commitments explicit.

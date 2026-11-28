@@ -1,10 +1,12 @@
 # IER-unity.lean explained
 
-This is part of a [formal relational skeleton](README.md), not a proof or
-empirical validation of IER. Results concern stipulated definitions and premises;
-physical applicability and metaphysical warrant require separate justification.
+This [Hello Lean example](README.md) encodes the logical form of membership
+and five-clause stage adjacency. The membership predicates and the first four
+continuity predicates remain inputs; two-sided uniqueness is expressed explicitly.
+The physical predicates and maximal token chains are not implemented. The proofs
+check elementary consequences of this form, not physical continuity or IER's truth.
 
-[`IER-unity.lean`](IER-unity.lean) is an exploratory formalization of three pieces of IER's unity work. It checks what follows from the stated rules for constitutive membership and stage continuity, and computes one Game of Life example. The physical tests for applying the membership and continuity rules are supplied as parameters.
+[`IER-unity.lean`](IER-unity.lean) is an exploratory formalization of three pieces of IER's unity work. It checks what follows from the stated rules for constitutive membership and stage continuity, and computes one Game of Life example. The physical relations used by those rules are parameter fields; this file does not define physical tests for them.
 
 ## Running the file
 

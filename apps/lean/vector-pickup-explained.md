@@ -1,8 +1,10 @@
 # Vector in the cradle
 
-This is part of a [formal relational skeleton](README.md), not a proof or
-empirical validation of IER. Results concern stipulated definitions and premises;
-physical applicability and metaphysical warrant require separate justification.
+This [Hello Lean example](README.md) stipulates two qualifying stages and toy
+transition predicates. Its continuity result follows from varying a supplied
+closure proposition while holding cradle information fixed. It illustrates
+what the definitions permit; it does not derive physical continuity or UEF
+qualification from Vector's behavior or internal organization.
 
 Anki Vector is an autonomous desktop companion robot. Like a Roomba, it can move around and navigate its surroundings on its own. Vector explores the space around him and builds a navigation map. If you pick him up and return him to his charging cradle, he can lose track of where he is and start a fresh coordinate frame. That change can make the old map unusable for locating him, with the question of what data remains still open. [Anki’s description of Vector](https://support.anki.bot/article/105-vector-security-privacy-faqs) · [Vector SDK documentation on pickup and localization](https://vector.ikkez.de/generated/anki_vector.util.html)
 
