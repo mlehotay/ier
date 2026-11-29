@@ -7,8 +7,79 @@ not implement physical continuity conditions or maximal token chains. Proposed
 core coverage and physical-example models below are not completed work.
 
 Date: 22 November 2026\
+Advice and implementation review: 28 November 2026\
 Status: proposed implementation sequence; planning only\
 Authority: non-canonical application plan
+
+## What Lean can check
+
+The aim is an audited formal account of IER's commitments, derivations, and
+remaining obligations. Encoding the Specification and Unity is a starting point;
+it is insufficient for checking the broader theory without the structural
+definitions and arguments those articles depend on.
+
+Lean can check whether a conclusion follows from the encoded definitions and
+premises. Whether those statements faithfully express IER requires source
+review. Whether a model describes a real physical example requires evidence.
+Whether experiential identity is warranted remains a further philosophical
+question. Keep these assessments separate in completion records.
+
+An accepted proof can establish only a conditional result when its physical
+relations are supplied as hypotheses. Replacing every IER assertion with an
+axiom and obtaining successful compilation would not establish the assertions
+or their joint consistency. The absence of technical axiom dependencies also
+does not remove explicit hypotheses or modeling choices.
+
+## Formalization architecture
+
+The original expansion advice calls for six connected layers. These are proposed
+responsibilities for future modules and records, not six implemented libraries.
+
+| Layer | Content to encode or record | Intended check |
+| --- | --- | --- |
+| Physical framework | States, lawful transitions, trajectories, intervals, projections, and interventions | Mathematical coherence of the physical vocabulary and matching context for evidence |
+| Structural relations | Intrinsic constraint, closure, ownership, membership, continuity, and multiscale relations | Consequences of definitions and interactions among distinct relations |
+| IER commitments | Identity, UEF qualification commitments, subjecthood, standing, and ethical commitments | Conditional reasoning under explicitly identified theory premises |
+| Derived claims | Unity, continuity consequences, dominance conflicts, and participation changes | Whether stated arguments follow from their premises |
+| Models and countermodels | Bounded physical models, satisfying instances, and alternative interpretations | Satisfiability of selected premises and failure of proposed implications at a declared scope |
+| Coverage | Canonical passages and claim IDs mapped to declarations and open obligations | What was formalized, assumed, excluded with reasons, or left unresolved |
+
+The structural layer needs the relevant canonical definition owners, including
+`IER-processes.md`, `IER-continuity.md`, `IER-intrinsic-closure.md`,
+`IER-ownership.md`, `IER-multiscale-uefs.md`, and `IER-math.md`. Merely giving
+their vocabulary predicate names leaves their physical content uninterpreted.
+The library must expose how membership, ownership, present organization, and
+continuity are related without silently treating them as equivalent.
+
+The shared physical framework should eventually connect those relations. For
+example, operation-mediated membership change must refer to the modeled
+membership relation, and a continuing token needs temporal structure and the
+maximal one-to-one chain account. The current adjacency definition supplies
+neither connection by itself.
+
+## Original advice and current implementation
+
+This comparison records the advice retained from the opening discussion and
+its implementation status on 28 November. Planning coverage is distinct from
+implemented coverage.
+
+| Advice | Current state | Remaining work |
+| --- | --- | --- |
+| Make the starting example reproducible | Installation guide and Make target exist; examples were checked with Lean 4.19.0 | The documentation selects that version; a checked-in toolchain pin remains future work |
+| Use shared physical types and explicit context | Generic context and stage types, supplied predicates, and toy state types exist | Physical declarations, evidence compatibility, stage duration, and temporal order |
+| Formalize structural definitions from their canonical owners | Membership conjunction, local adjacency, and parameterized slack relations are encoded | Physical content and interactions of the core structural relations |
+| Separate definitions, commitments, theorems, open obligations, and application evidence | The plan distinguishes all five; slack has an explicit commitment structure | A systematic record of those roles for the revised core |
+| Represent experiential identity separately from an existence biconditional | The representation requirement is recorded below | A reviewed encoding of operation, experience, and subject identity |
+| Audit specification and ethical derivations | Commitment and derived-claim layers are explicit in this plan | Expose the premises for standing, harm, responsibility, and other claimed consequences |
+| Preserve incomplete UEF qualification | README, module scope notes, and this plan retain the open physical burdens | Do not count invented completion conditions as canonical results |
+| Extend local adjacency to full token continuity | Fork/convergence lemmas and a stipulated two-stage Vector example exist | Temporal structure, physical stage individuation, maximal chains, and their assumptions |
+| Use satisfying models and countermodels | Life, slack, Vector, and kettle have bounded stipulated examples | Substantive models exercising the new relations and justified physical correspondence |
+| Distinguish insufficiency from negation | Slack and kettle contain bounded countermodels | Apply this discipline to every proposed non-entailment claim in the core review |
+| Track canonical claim coverage | Registry inputs and a proposed record format are identified below | No claim-to-declaration coverage table or full-core audit is implemented |
+
+The present code is the Hello Lean relational skeleton described in the README.
+It is not the completed six-layer formalization. Rab and Stapled Net remain
+proposed applications, not checked Lean models.
 
 ## Goal and starting point
 
@@ -44,7 +115,7 @@ make file-set FILE_SET=core-theory
 
 On 22 November this resolves to 33 articles, but the author identifies the
 selection as out of date. The
-core membership objective in `_work/v10.12.3-objectives.md`, section 10,
+core membership work in `_work/v10.12-objectives.md`, section 2,
 must be completed before freezing formalization coverage. Preliminary work on
 the preserved proof and individual relations can proceed meanwhile.
 
@@ -79,6 +150,13 @@ Do not make an unfinished premise disappear behind a global axiom or `sorry`.
 An experience/UEF biconditional can express existence correspondence, but does
 not alone capture the stronger identity of experience, subject and operation.
 Review that representation separately before claiming identity coverage.
+
+For specification and ethical arguments, expose each premise needed for the
+claimed consequence. Do not label a result derived from identity if the proof
+also needs an unstated normative premise. If a consequence is adopted by
+definition or as a theory commitment, record that role. This audit can reveal
+an implicit premise; it cannot decide its philosophical justification or
+silently amend the canonical argument.
 
 Maintain a small coverage table alongside later modules: canonical path and
 section, applicable claim/invariant IDs, Lean declaration, status, premises,
@@ -119,6 +197,14 @@ meaning. Record uncovered passages as well as translated registry entries.
 The first implementation milestone is steps 1–2 plus one small example result;
 it does not require translating the entire core first. Each later batch should
 be reviewable and checked before extending coverage.
+
+The next reviewable deliverable should pair one bounded relation module with
+its passage-to-declaration coverage record and a substantive satisfying model.
+Record which statements are definitions, commitments, or derived results, which
+physical predicates remain supplied, and which new conclusions were proved.
+A fresh predicate name and a conjunction-projection lemma alone do not complete
+a physical relation. Preserve the existing examples as regression checks while
+building this first slice.
 
 ## Rab transport checks
 
@@ -177,6 +263,19 @@ proofs, inspect axiom dependencies and review both explicit hypotheses and
 commitment structures. Use concrete satisfying models to detect vacuous results.
 For a claim of non-entailment, supply a countermodel at the stated scope where
 possible; absence of a proof is not a proof of negation.
+
+In particular, “coupling does not establish unity” is a claim about the
+insufficiency of that premise, not “coupling implies absence of unity.” An
+unknown membership clause is not a refuted clause. A finite countermodel only
+addresses the implication under its declared definitions and assumptions.
+
+For each batch, require both a proof audit and a modeling audit. The proof audit
+checks the toolchain, unfinished proofs, technical axiom dependencies, explicit
+hypotheses, and imported commitments. The modeling audit checks source fidelity,
+common physical typing, a satisfying instance of the relevant premises, and the
+limits of any countermodel. A satisfying instance establishes the selected
+model's satisfiability relative to the underlying logic; it is not an absolute
+consistency proof for all of IER or evidence that the model is physically realized.
 
 Record toolchain, command, result, source snapshot and limits. Repository checks
 validate integration; Lean checks the encoded proofs; source review assesses
