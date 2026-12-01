@@ -26,7 +26,7 @@ ier:
     - IER-canon
     - IER-nonentailment
     - IER-diagnostics
-  version: 10.12.0
+  version: 10.12.3
   provides:
   - UC108
   - UI027
@@ -37,7 +37,7 @@ ier:
 
 ## Intrinsic Nature, Structural Access, and Epistemic Non-Authority
 
-**Informational Experiential Realism (IER v10.12.0)**\
+**Informational Experiential Realism (IER v10.12.3)**\
 *T2 · BRIDGE · Non-Normative · Canon-Constrained*
 
 ## Status, Scope, and Authority

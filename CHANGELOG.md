@@ -2,8 +2,26 @@
 
 This changelog summarizes version milestones for the public IER
 source selection. Entries group updates within each version series; routine
-edits and individual commits are omitted. Dates mark each version's first
-appearance in this repository, rather than the start of its development.
+edits and individual commits are omitted. Dates identify recorded source-era
+boundaries or explicitly identified public milestones.
+
+## v10.12.4 - Discovery integration in progress
+
+Development era opened 27 November 2026, following the discovery-focused
+v10.12.3 era. The citation version now records that opening date; this entry
+is source-project history, not a new book edition or GitHub Release.
+
+- Carries forward work on relational slack and saturation, constitutive
+  participation, ongoing experience and differentiated qualitative operation.
+- The [Russellian account](IER/IER-russellian-monism.md) distinguishes possible
+  categorical grounding from material contributions to actual qualifying activity.
+  The intrinsic-nature clarification belongs to v10.12.3; it is carried forward here.
+- Updates the public reading routes to distinguish current integration from
+  the mechanism programme completed on 17 November.
+
+Combined formulation, consumer propagation, alignment, empirical qualification
+and particular qualitative correspondences remain open. This navigation update
+does not certify the current corpus or announce a completed integration.
 
 ## v10.12.3 - Unity refactor and mechanism formulation
 

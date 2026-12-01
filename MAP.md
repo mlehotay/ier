@@ -56,6 +56,16 @@ papers develop particular arguments for scholarly discussion:
 Record titles can differ across revisions. A working-paper listing is not a
 claim of peer review or journal publication.
 
+## Current source state
+
+The current development era is v10.12.4, opened 27 November 2026. The
+[root reading routes](README.md#current-questions-and-reading-routes) and
+[public changelog](CHANGELOG.md) distinguish ongoing discovery integration
+from the mechanism programme completed on 17 November. Physical qualification,
+particular qualitative correspondence and current-core review remain separate.
+The [citation metadata](CITATION.cff) records the source version and era date;
+books and working papers keep their own edition and revision identities.
+
 ## Choosing a Starting Point
 
 - For an overview: begin with the

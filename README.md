@@ -1,14 +1,17 @@
 # Informational Experiential Realism (IER)
 
-Current development era: v10.12.3; opened 17 November 2026.
+Current development era: v10.12.4; opened 27 November 2026.
 
-Citation edition: v10.12.3; 17 November 2026, as recorded in [CITATION.cff](CITATION.cff).
+Source citation version: v10.12.4; 27 November 2026, as recorded in
+[CITATION.cff](CITATION.cff). This is the development-era date, not a new book
+edition or a claim of completed integration.
 
-The v10.12.2 source era closed on 17 November 2026. The mechanism formulation
-and canonical propagation are author-accepted, with scoped fourteen-member
-certification and reproducible GoL relation tests. Empirical UEF qualification
-and separate current-core review remain independent. The v10.12.3 opening
-introduces no new theoretical commitments or publication edition.
+v10.12.4 carries forward the discovery-focused v10.12.3 work on relational
+slack, material properties, qualitative operation and ongoing experience.
+Their combined formulation, propagation and alignment remain in progress.
+The five-phase mechanism programme closed at its accepted scope on
+17 November; its completion does not establish empirical UEF qualification
+or complete the separate current-core review.
 
 IER is a physicalist theory of experience. Its central claim is:
 
@@ -48,6 +51,19 @@ qualification question. Shannon information updates alone establish neither
 tension nor its absence; the proposed GoL distinction remains a physical
 research question.
 
+## Current questions and reading routes
+
+- For physical activity, scope and persistence: read [Processes](IER/IER-processes.md),
+  [Closure under Consequence](IER/IER-closure-under-consequence.md),
+  [Ownership](IER/IER-ownership.md) and [Continuity](IER/IER-continuity.md).
+- For intrinsic nature and qualitative character: read
+  [Russellian Monism](IER/IER-russellian-monism.md). Ordinary material properties
+  matter through their contribution to differentiated qualifying activity;
+  ultimate categorical nature remains distinct from intrinsic constraint and closure.
+- For what remains open: read [Non-Goals](IER/IER-non-goals.md) and the
+  [comparison of theories](IER/IER-comparison.md). Particular qualitative
+  correspondences and experiential attribution retain their own evidential burdens.
+
 ## Explore
 
 - [Where IER lives](MAP.md): theory sources, books, papers, teaching materials,
@@ -56,7 +72,7 @@ research question.
 - [Examples](examples/README.md): short, non-canonical illustrations.
 - [Applications](apps/README.md): exploratory projects in philosophy, neuroscience, literature, and toy systems.
 - [Lean relational skeleton](apps/lean/README.md): mathematical consequences within stipulated models, not a proof or empirical validation of IER; a [plan](apps/lean/IER-lean-plan.md) describes further core relations and bounded models.
-- [Changelog](CHANGELOG.md): version milestones from the Seed release through v10.12.3 opening.
+- [Changelog](CHANGELOG.md): version milestones from the Seed release through the v10.12.4 integration era.
 
 ## Project details
 
@@ -65,7 +81,7 @@ instantiation, empirical attribution of experience, particular qualitative ident
 and the abductive defense of identity remain open research questions.
 
 By Michael Lehotay. See [CITATION.cff](CITATION.cff) for the citation
-edition. The text is licensed under [CC BY-NC 4.0](LICENSE); see [NOTICE](NOTICE.md)
+version. The text is licensed under [CC BY-NC 4.0](LICENSE); see [NOTICE](NOTICE.md)
 for attribution and licensing details.
 
 For unrelated theories with similar names, see [the disambiguation guide](NAMING.md).
