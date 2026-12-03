@@ -12,7 +12,7 @@ ier:
   - guardrails_and_orientation
   category: framework_overviews
   filename: IER-model-overview.md
-  version: 10.12.0
+  version: 10.12.4
   requires:
     hard:
     - IER-specification
@@ -43,7 +43,7 @@ ier:
 
 ## The Structural Geometry of Informational Experiential Realism
 
-**Informational Experiential Realism (IER v10.12.0)**\
+**Informational Experiential Realism (IER v10.12.4)**\
 *T2 · Compression · Non-Normative · Canon-Constrained*
 
 ## Status, Scope, and Authority
@@ -74,7 +74,7 @@ This is the outgoing successor fibre at $s$. *Choice Space* (*IER-choice-space*)
 
 ## Ordinary Succession and Conditional Foreclosure
 
-Lawful successor realization can occur while relevant alternative reachability is preserved. *Curvature* (*IER-curvature*), binding and soft bonding describe reversible organization in their stated scopes. *Binding* (*IER-binding*) asks whether removal of participating structure would change admissible continuation; it is not already collapse.
+Lawful successor realization can occur while relevant alternative reachability is preserved. *Curvature* (*IER-curvature*) and soft bonding describe reversible organization in their stated scopes. *Binding* (*IER-binding*) asks whether removal of participating structure would change admissible continuation; it is not already collapse, and does not itself establish that the bound structure can be physically removed reversibly.
 
 When an independently justified collapse occurs, the relevant comparison shows atomic irreversible foreclosure of a connected reachable region. A complete episode can include welding, propagation and sedimentation in their distinct roles. The strict before-after inclusion concerns the same physically comparable root and domain, rather than arbitrary fibres at two different configurations.
 

@@ -12,7 +12,7 @@ reproductions, rather than postponing all formal work until a larger
 bibliography has been exhausted.
 
 The detailed synthesis is in the development repository at
-`_work/unity/review/gol-literature-assessment.md`; the nineteen notes and their
+`provenance/unity/review/gol-literature-assessment.md`; the nineteen notes and their
 page coverage are indexed at `references/references.md`. These paths identify
 private development records and are not assumed to exist in the public export.
 

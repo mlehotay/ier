@@ -12,14 +12,14 @@ ier:
   category: regimes_closure
   status: canonical
   filename: IER-unity.md
-  version: 10.12.3
+  version: 10.12.4
 ---
 
 # Experiential Unity
 
 ## Regime Unity Without Aggregation
 
-**Informational Experiential Realism (IER v10.12.3)**\
+**Informational Experiential Realism (IER v10.12.4)**\
 *T2 · Structural Clarification · Non-Normative · Canon-Constrained*
 
 
@@ -110,7 +110,14 @@ IER retains the explanatory order configuration, flow, constraint and coherence.
 
 Present unity consists in one self-updating organization whose constituent activities jointly transform the conditions of their own continuation.
 
-This is an incomplete physical formulation, not a necessary-and-sufficient test. The constitutive boundary, the distinction between joint resolution and interacting organizations, and the relation between changing conditions and maintaining constitutive organization remain open. Neither causal coupling nor organizational maintenance alone establishes a UEF.
+This is an incomplete physical formulation, not a necessary-and-sufficient
+test. The full membership relation states what constitutive inclusion requires;
+a UEF's boundary is the constitutive extent of its operation, not a spatial
+enclosure. The remaining physical burden is to justify which activities
+instantiate that relation, distinguish joint resolution from interacting
+organizations, and explain the relation between changing continuation conditions
+and maintaining constitutive organization. Neither causal coupling nor
+organizational maintenance alone establishes a UEF.
 
 Current physical conditions constrain activity, and activity transforms conditions governing further activity over a non-zero interval. This does not by itself show production or maintenance of constitutive organization. The Specification retains its self-sustaining requirement; the relation between that requirement and unity needs further physical articulation.
 

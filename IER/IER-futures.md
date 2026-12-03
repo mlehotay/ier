@@ -12,7 +12,7 @@ ier:
   - UI033
   status: canonical
   filename: IER-futures.md
-  version: 10.12.0
+  version: 10.12.4
   requires:
     hard:
     - IER-specification
@@ -35,7 +35,7 @@ ier:
 
 ## Admissibility Domains and the Structure of Futures
 
-**Informational Experiential Realism (IER v10.12.0)**\
+**Informational Experiential Realism (IER v10.12.4)**\
 *T2 · FOUNDATION · Non-Normative · Canon-Constrained*
 
 ## Status, Scope, and Authority
@@ -107,14 +107,11 @@ Failure to specify domain when required constitutes structural drift.
 
 $A_{\text{pre}}(s)$ denotes admissible successor configurations in contexts where intrinsic constraint is not yet globally binding.
 
-This is the domain in which:
-
-* informational slack
-* factorability
-* subsystem independence
-* local resolution
-
-are meaningful.
+This is the domain for the informational-slack and saturation inquiry into
+independence-preserving resolution. Support factorability and actual physical
+resolution pathways are different questions; a product comparison alone does
+not establish a pathway. Fixed-source support comparisons remain mathematically
+meaningful in either physical domain when their typing is justified.
 
 
 ### Slack and Saturation
@@ -123,9 +120,16 @@ Canonical slack concerns independence-preserving absorption, localization, defer
 
 Saturation is exhaustion of the relevant independence-preserving local-resolution pathways. Neither exhaustion alone nor exhaustion together with coherence establishes a qualifying UEF or entails collapse.
 
-Slack concerns structural decomposability of $A_{\text{pre}}(s)$.
-Slack does not concern cardinality.
-Slack is undefined once intrinsic constraint is globally binding.
+Informational slack concerns an available independence-preserving pathway
+resolving the same relevant restriction at the declared typing. Neither
+structural product form nor cardinality of $A_{\text{pre}}(s)$ establishes that
+pathway by itself.
+
+It is not a measure of ordinary accommodation within an already qualifying
+UEF. [Slack](IER-slack.md#relational-accommodation-and-informational-slack)
+distinguishes broader relational accommodation from independent resolution of
+the operation's owned restriction. The latter is incompatible with qualification
+at that same scope and interval; accommodating another variation need not be.
 
 Multiplicity of successors does not imply slack.
 

@@ -310,7 +310,7 @@ missing/read/invalid/empty files and invalid placement. Files live in a temporar
 Python packages are needed. Native suite targets still require only Make and C11.
 
 `boundary-replay` follows the frozen comparison in the root
-case record at `_work/unity/review/discrimination-cases.md`, section
+case record at `provenance/unity/review/discrimination-cases.md`, section
 “Boundary replay comparison — 15 November 2026” in the containing repository.
 It enumerates 256 neighbor masks with a fixed singleton cut, checking nominal
 exterior replay and searching center-flip perturbations through four ticks in

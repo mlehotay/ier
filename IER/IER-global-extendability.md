@@ -1,5 +1,6 @@
 ---
 ier:
+  version: 10.12.4
   provides:
   - UC079
   - UI018
@@ -29,7 +30,7 @@ ier:
 
 ## Global Extendability in Non-Product Admissible-Future Structures
 
-**Informational Experiential Realism (IER v10.11.6)**\
+**Informational Experiential Realism (IER v10.12.4)**\
 *T2 · ELABORATION · Non-Normative · Canon-Constrained*
 
 ## Status, Scope, and Authority
@@ -193,7 +194,7 @@ Some combinations fail to belong to the admissible successor structure even whil
 
 As established in *Non Product State Spaces*:
 
-> a subsystem continuation may appear locally possible while remaining globally inadmissible.
+> Individually projected results need not coexist in one globally admissible successor.
 
 This produces the central distinction:
 
@@ -296,14 +297,17 @@ Only the local continuation fails to participate in any extendable admissible tr
 
 ## Extendability and Settlement
 
-*Settlement* describes settlement as irreversible reduction of admissible futures under intrinsic constraint.
+[Settlement](IER-settlement.md#what-settlement-is-minimal-definition) uses a
+bounded sense: irreversible foreclosure has left a single dynamically supportable
+continuation in a declared comparison domain. Ordinary realization of one
+successor is insufficient; already-singular continuation need not involve a
+new settlement event. General collapse can leave several alternatives.
 
-Within non-product future structures:
+Non-product support alone does not establish that settlement in one region
+affects every other region. The physical extent of actual settlement must be
+justified through the operative relations and comparison.
 
-* settlement occurs globally,
-* not independently per subsystem.
-
-This means:
+Separately, the extendability comparison can establish:
 
 ```text id="6x2m8w"
 some locally coherent descriptions

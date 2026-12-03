@@ -30,14 +30,14 @@ ier:
     guardrails:
     - IER-canon
     - IER-nonentailment
-  version: 10.12.2
+  version: 10.12.4
 ---
 
 # Intrinsic Closure
 
 ## Present Organization and Its Open Physical Criterion
 
-**Informational Experiential Realism (IER v10.12.2)**\
+**Informational Experiential Realism (IER v10.12.4)**\
 *T2 · Structural Clarification · Non-Normative · Canon-Constrained*
 
 ## Reader Notice
@@ -69,7 +69,14 @@ Present unity consists in one self-updating organization whose constituent activ
 
 Synchronic intrinsic closure names the intended joint physical organization of present continuation under intrinsic constraint, rather than the product structure of possible outgoing results. Current physical conditions enable activity; that activity changes conditions governing further activity over a non-zero interval.
 
-This is an incomplete physical formulation, not a necessary-and-sufficient test. The constitutive boundary, the distinction between joint resolution and interacting organizations, and the relation between changing conditions and maintaining constitutive organization remain open. Neither causal coupling nor organizational maintenance alone establishes a UEF.
+This is an incomplete physical formulation, not a necessary-and-sufficient
+test. The full membership relation states what constitutive inclusion requires;
+a UEF's boundary is the constitutive extent of its operation, not a spatial
+enclosure. The remaining physical burden is to justify which activities
+instantiate that relation, distinguish joint resolution from interacting
+organizations, and explain the relation between changing continuation conditions
+and maintaining constitutive organization. Neither causal coupling nor
+organizational maintenance alone establishes a UEF.
 
 Candidate scope, physical variables, grain, interval, operative restriction and admissible comparisons must be declared independently of the desired verdict. These are investigation declarations, not a universal attribution tuple. Their declaration does not establish unity. Whether resistance to every meaningful partition is a justified additional requirement remains unresolved.
 
@@ -142,7 +149,7 @@ physical activities independently produce or resolve their continuation.
 
 In a two-block pedagogical case:
 
-$$ A(s)=A_1(s_1)\times A_2(s_2). $$
+$$ A(s)=F_1(s)\times F_2(s). $$
 
 If each block admits two successors and all four cross-combinations remain
 globally available, the successor support factorizes across that partition.
@@ -310,7 +317,14 @@ Self-updating activity does not imply self-sustenance, saturation, non-externali
 
 Present unity consists in one self-updating organization whose constituent activities jointly transform the conditions of their own continuation.
 
-This is an incomplete physical formulation, not a necessary-and-sufficient test. The constitutive boundary, the distinction between joint resolution and interacting organizations, and the relation between changing conditions and maintaining constitutive organization remain open. Neither causal coupling nor organizational maintenance alone establishes a UEF.
+This is an incomplete physical formulation, not a necessary-and-sufficient
+test. The full membership relation states what constitutive inclusion requires;
+a UEF's boundary is the constitutive extent of its operation, not a spatial
+enclosure. The remaining physical burden is to justify which activities
+instantiate that relation, distinguish joint resolution from interacting
+organizations, and explain the relation between changing continuation conditions
+and maintaining constitutive organization. Neither causal coupling nor
+organizational maintenance alone establishes a UEF.
 
 Same-fibre support mathematics is retained as support mathematics, with no necessary or sufficient unity verdict. Diachronic closure separately concerns production and inheritance under the full continuity relation. Closure under consequence synthesizes those relations; it does not complete their missing physical individuation.
 

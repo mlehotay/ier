@@ -20,7 +20,7 @@ The [follow-up reading list](reading-list-followup.md) records the questions
 sharpened by the first source-reading pass, existing material to revisit, and
 targeted additional works. The development repository's dedicated notes
 are indexed at `references/references.md`; its cross-source review is
-`_work/unity/review/gol-literature-assessment.md`. Reading coverage varies and
+`provenance/unity/review/gol-literature-assessment.md`. Reading coverage varies and
 is recorded in each note; the review is not a completed physical criterion.
 
 ## Glider organization and transition histories

@@ -15,7 +15,7 @@ ier:
   - UI012
   status: canonical
   filename: IER-dynamics.md
-  version: 10.11.6
+  version: 10.12.4
   requires:
     hard:
     - IER-specification
@@ -43,7 +43,7 @@ ier:
 
 ## Dynamics of Experiential Systems
 
-**Informational Experiential Realism (IER v10.11.6)**\
+**Informational Experiential Realism (IER v10.12.4)**\
 *Tier 1 · Foundational · Canon-Constrained · Non-Normative*
 
 ## Status, Scope, and Authority
@@ -242,13 +242,20 @@ Under resolution or cost pressure:
 * salience narrows
 * coherence is preserved by simplification
 
-These are regime-preserving strategies, not failures.
+These are candidate regime-preserving changes, not guaranteed responses to load. Their actual occurrence and effects require a physical account; a cost or recruitment label alone establishes neither preservation nor failure.
 
 #### Clarification: Recruitment vs. Slack Creation
 
 Recruitment of additional processes into participation should not be confused with the creation of new degrees of freedom.
 
-Recruitment here occurs within an already qualifying UEF and concerns operation-mediated changes in constitutive participation. It does not restore independence-preserving local resolution. Slack and saturation describe the pre-UEF domain; the number of reachable UEF successors does not establish slack. A dissolution possibility is not an independence-preserving escape pathway.
+Recruitment here occurs within an independently qualifying UEF and concerns
+operation-mediated changes in participation. General accommodation can remain
+available for a specified local variation while the operation still jointly
+bears its relevant restriction. [Slack](IER-slack.md#relational-accommodation-and-informational-slack)
+distinguishes that relation from informational slack: independently resolving
+the same owned burden at the same physical typing. Neither added recruitment
+nor the number of reachable successors establishes such an independent pathway.
+A dissolution possibility is not successful independence-preserving resolution.
 
 For an explanatory account of how slack is exhausted - via saturation of locally admissible resolution pathways - see *IER saturation*.
 
@@ -328,11 +335,10 @@ UEF dynamics unfold over energetic and organizational cost landscapes.
 * participation recruitment incurs load
 * coherence competes with efficiency
 
-These landscapes:
-
-* bias viable trajectories
-* explain fatigue and narrowing
-* constrain agency without eliminating it
+These landscapes can describe asymmetries in viable continuation and constraints
+on effective agency. Applying them to fatigue or narrowing requires a specified
+physical and qualitative correspondence; the terminology alone supplies no
+clinical explanation or universal response law.
 
 No optimization principle is implied.
 
@@ -405,7 +411,7 @@ It explains how experiential systems behave, conditional on their existence.
 
 ## Summary
 
-Under IER v10.11.6:
+Under the current IER account:
 
 * UEFs are dynamical regimes
 * dominance concerns incompatible ownership of the same independently typed resolution

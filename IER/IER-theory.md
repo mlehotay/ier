@@ -27,14 +27,14 @@ ier:
     - IER-multiscale-uefs
     guardrails:
     - IER-canon
-  version: 10.12.0
+  version: 10.12.4
 ---
 
 # Theory
 
 ## Conceptual Backbone and Explanatory Integration
 
-**Informational Experiential Realism (IER v10.12.0)**\
+**Informational Experiential Realism (IER v10.12.4)**\
 *Tier 1 - Foundational - Non-Normative - Canon-Constrained*
 
 ## Status, Scope, and Authority
@@ -119,7 +119,7 @@ Numerical token identity requires independently individuated stages satisfying c
 
 ## Unity Without Aggregation
 
-Unity under the relation account concerns one self-updating organization whose activities jointly transform continuation conditions. Its physical criterion and constitutive scope remain incomplete. It is not produced by summing local subjects or synchronizing selected descriptions.
+Unity under the relation account concerns one self-updating organization whose activities jointly transform continuation conditions. Membership defines constitutive extent; identifying its physical realization and justifying the present organization remain incomplete. Unity is not produced by summing local subjects or synchronizing selected descriptions.
 
 Physical participants are not presumed to be smaller experiences. Independently qualifying nested or overlapping UEFs remain possible, but each requires its own full qualification; their coexistence does not entail a summed subject or incompatible ownership of the same typed resolution.
 
@@ -142,12 +142,12 @@ Participation change:
 * alters vulnerability
 * alters dynamics
 
-It does not:
+Participation change alone does not establish:
 
-* create new subjects
-* divide subjects
-* merge subjects
-* weaken subjecthood
+* creation of new subjects
+* division of subjects
+* merger of subjects
+* weaker subjecthood
 
 Changes in allocation do not grade subjecthood. Numerical persistence still requires the full canonical stage relation; coherence alone is insufficient.
 
@@ -238,7 +238,7 @@ No ethical conclusions are licensed by explanatory theory alone.
 This document explains why:
 
 * experience is a regime, not an aggregate
-* unity is forced by constraint, not assembled
+* unity is the oneness of the qualifying operation, not an assembly of subjects
 * participation modulates content, not identity
 * coordination does not collectivize experience
 * experiential structure alone supplies no external epistemic certificate

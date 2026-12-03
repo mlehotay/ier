@@ -12,7 +12,7 @@ ier:
   category: foundations
   status: canonical
   filename: IER-constraint.md
-  version: 10.12.0
+  version: 10.12.4
   provides: []
   requires:
     hard:
@@ -36,7 +36,7 @@ ier:
 
 ## Constraint as Lawful Restriction on Admissible Continuation
 
-**Informational Experiential Realism (IER v10.12.0)**\
+**Informational Experiential Realism (IER v10.12.4)**\
 *T1 · Foundational Clarification · Canon-Constrained · Non-Normative*
 
 ## Status, Scope, and Authority
@@ -191,7 +191,7 @@ Constraint exists independently of informational structure.
 
 Consider a declared two-component model with binary successor coordinates. Suppose the physical baseline permits `00`, `01`, `10`, and `11`, while an independently specified coupling prevents `11` at the same frontier and grain. Operative support is then `00`, `01`, `10`. Both components can individually take either value, yet their projected alternatives cannot be freely recombined. The coupling is part of the physical conditions; crossing out an edge on paper would not create it.
 
-If the actual successor is `01`, its occurrence describes lawful continuation under that restriction. It does not demonstrate a new irreversible foreclosure of `00` or `10`. Nor does the missing combination establish ownership or experience. The same-fibre comparison below answers a narrower structural question; a larger candidate requires every independently meaningful partition to be assessed.
+If the actual successor is `01`, its occurrence describes lawful continuation under that restriction. It does not demonstrate a new irreversible foreclosure of `00` or `10`. Nor does the missing combination establish ownership or experience. The same-fibre comparison below answers a narrower structural question. A claim covering a family of partitions requires that declared family to be assessed; neither a larger candidate nor a family-wide support result supplies a unity test.
 
 ## Constraint and Intrinsic Closure
 
@@ -207,11 +207,15 @@ For two physically meaningful subsystem blocks, the following is a pedagogical s
 
 $$ A(s) \neq \pi_A(A(s)) \times \pi_B(A(s)) $$
 
-In such regimes:
+For this support comparison:
 
-* subsystem continuations constrain one another
-* admissible futures form a single integrated structure
-* independently recombining projected successors would admit continuations unavailable to the whole at the tested frontier.
+* each block's projected values have witnesses in the same full outgoing fibre;
+* some joint combinations of those values lack a witness;
+* freely recombining all projected values would add successors unavailable at the tested frontier.
+
+This is a restriction on joint successor combinations, not a conclusion that
+all physical activity forms one integrated operation or that a change must
+propagate to every component.
 
 Constraint therefore permits closure but does not imply it.
 

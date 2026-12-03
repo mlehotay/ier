@@ -100,6 +100,16 @@ independence and completes the relevant burden through localization, indefinite
 deferral, or external resolution. Its physical predicates remain parameters;
 finite delay and external supply do not automatically satisfy them.
 
+The Lean name `HasSlack` therefore refers specifically to **informational
+slack**, not every relational accommodation described in the revised
+[Slack](../../IER/IER-slack.md#relational-accommodation-and-informational-slack)
+article. A participant's ability to accommodate another variation does not
+supply the `ResolutionPath` premise for its operation's owned burden.
+`Saturated` negates that specialized path existence at the same context.
+Dynamic changes in accommodation, recruitment and constitutive scope are not
+implemented or proved by this module; the existing proofs need no broader
+exclusion theorem.
+
 The code proves that saturation is absence of those resolution pathways. Under
 explicit IER commitments about the necessary features of UEF operation and
 experience requiring a UEF, it proves that slack excludes both at the same

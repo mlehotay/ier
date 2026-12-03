@@ -35,14 +35,14 @@ ier:
     guardrails:
     - IER-canon
     - IER-nonentailment
-  version: 10.12.0
+  version: 10.12.4
 ---
 
 # Closure Under Consequence
 
 ## One Operation Producing and Inheriting Its Continuation
 
-**Informational Experiential Realism (IER v10.12.0)**\
+**Informational Experiential Realism (IER v10.12.4)**\
 *T2 · Explanatory · Non-Normative · Canon-Constrained*
 
 ## Reader Notice
@@ -113,7 +113,14 @@ together within one continuing operation.
 
 Present unity consists in one self-updating organization whose constituent activities jointly transform the conditions of their own continuation.
 
-This is an incomplete physical formulation, not a necessary-and-sufficient test. The constitutive boundary, the distinction between joint resolution and interacting organizations, and the relation between changing conditions and maintaining constitutive organization remain open. Neither causal coupling nor organizational maintenance alone establishes a UEF.
+This is an incomplete physical formulation, not a necessary-and-sufficient
+test. The full membership relation states what constitutive inclusion requires;
+a UEF's boundary is the constitutive extent of its operation, not a spatial
+enclosure. The remaining physical burden is to justify which activities
+instantiate that relation, distinguish joint resolution from interacting
+organizations, and explain the relation between changing continuation conditions
+and maintaining constitutive organization. Neither causal coupling nor
+organizational maintenance alone establishes a UEF.
 
 Support non-factorization is not the necessary local condition. Product or singleton outgoing support does not settle disunity, and non-product support does not settle unity. Actual production, local consequence uptake, ownership and full token continuity must not be inferred from a support comparison. Repeating local dependence findings cannot supply the missing constitutive criterion or the full stage relation.
 
@@ -130,8 +137,8 @@ hold together:
    spans the transition without a qualifying gap.
 2. Operational successor production. The organization at $a$ produces the
    regime-defining organization at $b$ through its actual lawful dynamics.
-3. Typed consequence inheritance. Physically instantiated,
-   history-bearing consequences remain effective through the transition and
+3. Typed consequence inheritance. Physically irreversible history-bearing
+   changes remain instantiated and effective through the transition and
    constrain continuation at $b$.
 4. Operation-mediated change. Recruitment, release, turnover, geometry
    change, and boundary migration are enacted through the continuing

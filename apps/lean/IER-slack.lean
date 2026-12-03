@@ -26,6 +26,13 @@ IER-saturation, Definition; IER-boundary-predicates, Pre-UEF Admissibility.
 
 Run with `lean IER-slack.lean`. Lean 4.19.0; no Mathlib dependencies.
 Physical pathway predicates and qualification commitments remain parameters.
+
+Terminology after the discovery integration: `HasSlack` names the specialized
+informational slack of independent resolution of the same typed burden. It does
+not name general relational accommodation, recruitment margin, or accommodation
+of another variation within a qualifying operation. `Saturated` negates that
+specialized path existence; it is not a universal physical saturation test.
+The dynamic participation proposal has no new implementation in this module.
 -/
 
 set_option warningAsError true

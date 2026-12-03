@@ -94,9 +94,9 @@ individuating the continuing UEF operation also determine its constitutive
 scope and ownership boundary. Under the identity claim, experiential unity
 follows without an additional unity condition. The adequacy of the physical
 conditions remains open. In the development repository, the current conceptual
-contract (`_work/unity/propagation/conceptual-contract.md`) states this research
+contract (`provenance/unity/propagation/conceptual-contract.md`) states this research
 direction; the continuation-domain hypothesis
-(`_work/unity/discovery/unity-as-continuation-domain.md`) records its exploratory
+(`provenance/unity/discovery/unity-as-continuation-domain.md`) records its exploratory
 background. These development references are not included in the public export.
 
 The constitutive scope concerns processes belonging to that operation over the

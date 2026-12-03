@@ -12,7 +12,7 @@ ier:
   category: pre_experiential
   status: canonical
   filename: IER-below-hello-world.md
-  version: 10.12.2
+  version: 10.12.4
   requires:
     hard:
     - IER-specification
@@ -33,7 +33,7 @@ ier:
 
 ## Why Rich Structure Alone Does Not Establish Experience
 
-**Informational Experiential Realism (IER v10.12.2)**\
+**Informational Experiential Realism (IER v10.12.4)**\
 *T2 · Elaboration · Non-Normative · Canon-Constrained*
 
 ## Status, Scope, and Authority
@@ -64,7 +64,7 @@ A failed candidate at one scope does not exclude independently qualifying operat
 
 This failure mode is an invalid inference, not a demonstrated failure of the candidate.
 
-For example, probability weights can be correlated even while every recombination remains physically available. Statistical dependence then supplies no non-product support verdict. Likewise, an unavailable recombination for one partition illustrates a local result without completing the exhaustive test.
+For example, probability weights can be correlated even while every recombination remains physically available. Statistical dependence then supplies no non-product support verdict. Likewise, an unavailable recombination for one partition illustrates a local support result without establishing a claim over an entire justified partition family. Neither result is a unity or qualification test.
 
 ## Failure Mode II — An Actual Independence-Preserving Resolution Pathway
 

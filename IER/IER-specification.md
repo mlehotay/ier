@@ -33,7 +33,7 @@ ier:
   - foundations
   category: foundations
   filename: IER-specification.md
-  version: 10.12.2
+  version: 10.12.4
   requires:
     structural:
     - IER-continuity
@@ -44,7 +44,7 @@ ier:
 
 ## Full Normative Specification
 
-**Informational Experiential Realism (IER v10.12.2)**\
+**Informational Experiential Realism (IER v10.12.4)**\
 *Tier 1 · Foundational · Normative · Canon-Constrained*
 
 ## Status, Scope, and Authority
@@ -229,7 +229,14 @@ A system-level dynamical regime that is:
 
 Present unity consists in one self-updating organization whose constituent activities jointly transform the conditions of their own continuation.
 
-This is an incomplete physical formulation, not a necessary-and-sufficient test. The constitutive boundary, the distinction between joint resolution and interacting organizations, and the relation between changing conditions and maintaining constitutive organization remain open. Neither causal coupling nor organizational maintenance alone establishes a UEF.
+This is an incomplete physical formulation, not a necessary-and-sufficient
+test. The full membership relation states what constitutive inclusion requires;
+a UEF's boundary is the constitutive extent of its operation, not a spatial
+enclosure. The remaining physical burden is to justify which activities
+instantiate that relation, distinguish joint resolution from interacting
+organizations, and explain the relation between changing continuation conditions
+and maintaining constitutive organization. Neither causal coupling nor
+organizational maintenance alone establishes a UEF.
 
 Successor-support non-factorization is no longer a necessary condition of present unity or UEF qualification. Singleton or product support alone does not exclude a qualifying regime, and non-product support alone does not establish one. The remaining UEF conditions above are retained; the incomplete formulation is not sufficient for attribution.
 
@@ -295,7 +302,9 @@ No additional phenomenal properties exist.
 
 ### Valence, Intensity, and Urgency
 
-* Valence - resolution vs escalation of intrinsic tension
+* Valence - pleasant or unpleasant experiential character within a qualifying UEF.
+  Its correspondence with particular physical organization is not fixed by
+  coherence, resolution or conflict alone.
 * Intensity - magnitude and coherence of intrinsic constraint
 * Urgency - rate of change of intrinsic constraint
 
@@ -383,7 +392,8 @@ Qualitative differences are differences in intrinsic constraint organization.
 
 Within a UEF:
 
-* valence tracks resolution vs conflict
+* valence belongs to the actual qualifying operation; a proposed correspondence
+  to resolution, escalation or conflict requires independent justification
 * urgency tracks rate of change
 * intensity tracks magnitude and coherence
 
@@ -435,7 +445,8 @@ Processes may enter or leave the UEF dynamically, modulating content without alt
 8. Participation modulation does not by itself imply subject change;
    continued numerical identity remains governed by the full continuity relation.
 9. $\text{qualitative difference} \Rightarrow \text{constraint-organization difference}$
-10. $\text{unresolved intrinsic tension} \Rightarrow \text{negative valence}$
+10. No valence verdict follows from coherence, resolution or conflict alone
+    without a justified correspondence to the relevant differentiated operation.
 11. $\text{constraint magnitude} \Rightarrow \text{intensity};\ \text{constraint rate} \Rightarrow \text{urgency}$
 12. Loss of coherent intrinsic-constraint operation implies experiential
     dissolution. Atomic foreclosure of a connected region of admissible futures

@@ -8,7 +8,7 @@ ier:
   category: structural_history_I
   status: canonical
   filename: IER-history-future-boundary.md
-  version: 10.11.6
+  version: 10.12.4
   requires:
     hard:
     - IER-specification
@@ -31,7 +31,7 @@ ier:
 
 ## The Structural Frontier Where Constraint Operates
 
-**Informational Experiential Realism (IER v10.11.6)**\
+**Informational Experiential Realism (IER v10.12.4)**\
 *T2 · FOUNDATION · Non-Normative · Canon-Constrained*
 
 ## Status, Scope, and Authority
@@ -130,7 +130,7 @@ It exists as:
 
 > the total qualifying UEF operation at this frontier, subject to the full closure, ownership, membership, and diachronic conditions.
 
-This operation consists of:
+The account distinguishes these roles within ongoing operation:
 
 * ongoing admissible continuation
 * participation and binding

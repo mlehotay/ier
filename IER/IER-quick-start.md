@@ -1,9 +1,5 @@
 ---
 ier:
-  aligned_with:
-  - certification: 10.11.6-core-theory-r2
-    reviewed_on: '2026-10-17'
-    review: b8fada6a831d790d66f1c65b33ed8877577575f1:traceability/reviews/philpeople-teaching.md#member-2
   tier: T4
   role: ORIENTATION
   status: draft
@@ -14,7 +10,7 @@ ier:
   - guardrails_and_orientation
   category: framework_overviews
   filename: IER-quick-start.md
-  version: 10.12.0
+  version: 10.12.4
   provides: []
   requires:
     hard:
@@ -40,7 +36,7 @@ ier:
 
 ## Identity, Structure, and Continuity
 
-**Informational Experiential Realism (IER v10.12.0)**\
+**Informational Experiential Realism (IER v10.12.4)**\
 *T4 · Orientation · Draft · Non-Normative · Canon-Constrained*
 
 ## Status, Scope, and Authority
@@ -106,7 +102,7 @@ Complexity, feedback, recurrence, computation, intelligence, integration, or cau
 
 UEF boundaries are structural rather than assumed anatomical or spatial boundaries. Bilateral contribution and bearing summarize two necessary aspects of constitutive membership. The full relation also requires joint non-externalizable resolution, diachronic uptake, and common physical typing. All five conditions concern the same operation and restriction; reciprocal influence alone is insufficient. See [Processes](https://github.com/mlehotay/ier/blob/main/IER/IER-processes.md#the-full-membership-relation).
 
-Present unity concerns one self-updating organization whose constituent activities jointly transform the conditions of their own continuation. Its physical boundary and criterion remain incomplete. The former successor-support non-factorization requirement is withdrawn; neither product support nor singleton support alone settles disunity. See [Intrinsic Closure](https://github.com/mlehotay/ier/blob/main/IER/IER-intrinsic-closure.md).
+Present unity concerns one self-updating organization whose constituent activities jointly transform the conditions of their own continuation. Membership defines constitutive extent; its concrete physical individuation and the present-unity formulation remain incomplete. The former successor-support non-factorization requirement is withdrawn; neither product support nor singleton support alone settles disunity. See [Intrinsic Closure](https://github.com/mlehotay/ier/blob/main/IER/IER-intrinsic-closure.md).
 
 One independently individuated UEF operation is one subject.
 
@@ -169,7 +165,7 @@ After irreversible resolution, its consequences may become part of the organizat
 
 Ordinary successor realization requires no fresh collapse. Previously inherited irreversible consequences can remain physically effective through reversible continuation. The [Futures](https://github.com/mlehotay/ier/blob/main/IER/IER-futures.md#successor-realization) and [Collapse](https://github.com/mlehotay/ier/blob/main/IER/IER-collapse.md#canonical-definition-the-only-unqualified-meaning) articles control these compressed descriptions.
 
-Prior change therefore persists not as a copy of the past but as sedimented physical deformation of what can happen next.
+Physically effective history can condition later continuation without being a copy of past experience. Sedimentation specifically concerns stabilized inherited deformation under its governing account; not every prior change or physical record is sedimentation.
 
 This self-inheriting relation is central to IER's account of continuity, memory, agency, and identity.
 

@@ -8,7 +8,7 @@ ier:
   - boundary_and_futures
   category: constraint_geometry
   filename: IER-causation.md
-  version: 10.11.6
+  version: 10.12.4
   requires:
     hard:
     - IER-specification
@@ -32,7 +32,7 @@ ier:
 
 ## Causation, Constraint, and Resolution Without Inflation
 
-**Informational Experiential Realism (IER v10.11.6)**\
+**Informational Experiential Realism (IER v10.12.4)**\
 *T2 · ELABORATION · Non-Normative · Canon-Constrained*
 
 ## Status, Scope, and Authority
@@ -146,11 +146,11 @@ Propagation is:
 
 > The redistribution of constraint structure through lawful transition over time.
 
-No content is sent.
-
-No representation is carried.
-
-No message travels.
+Propagation adds no transmission channel for phenomenal contents. Ordinary
+physical signaling, message-bearing activity and representational traces can
+nevertheless occur within the operation. Their efficacy belongs to their
+physical realization; describing content adds no independent semantic cause
+or recipient behind that activity.
 
 There is only:
 
