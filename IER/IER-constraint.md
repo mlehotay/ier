@@ -1,9 +1,9 @@
 ---
 ier:
   aligned_with:
-  - certification: 10.11.6-core-theory-r2
-    reviewed_on: '2026-10-17'
-    review: b8fada6a831d790d66f1c65b33ed8877577575f1:traceability/reviews/philpeople-pubs.md#member-1
+  - certification: 10.12.5-core-theory
+    reviewed_on: '2026-12-05'
+    review: 0fb364ab2f317eb9e12dd7408589983f3ad23cdf:traceability/reviews/core-theory-10.12.5-annotations.md#member-constraint
   tier: T1
   role: FOUNDATION
   layer: dodecagon

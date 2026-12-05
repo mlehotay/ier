@@ -1,5 +1,9 @@
 ---
 ier:
+  aligned_with:
+  - certification: 10.12.5-core-theory
+    reviewed_on: '2026-12-05'
+    review: 0fb364ab2f317eb9e12dd7408589983f3ad23cdf:traceability/reviews/core-theory-10.12.5-annotations.md#member-pipeline
   tier: T2
   role: BRIDGE
   layer: pipeline

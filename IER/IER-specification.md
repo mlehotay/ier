@@ -1,12 +1,12 @@
 ---
 ier:
   aligned_with:
+  - certification: 10.12.5-core-theory
+    reviewed_on: '2026-12-05'
+    review: 0fb364ab2f317eb9e12dd7408589983f3ad23cdf:traceability/reviews/core-theory-10.12.5-annotations.md#member-specification
   - certification: 10.12.2-unity-formulation
     reviewed_on: '2026-11-17'
     review: bc6835b49a5d68dd27edbe06854b884f695b3c0e:traceability/reviews/unity-formulation-10.12.2-alignment.md#member-4
-  - certification: 10.11.6-core-theory-r2
-    reviewed_on: '2026-10-17'
-    review: b8fada6a831d790d66f1c65b33ed8877577575f1:traceability/reviews/philpeople-pubs.md#member-6
   tier: T1
   role: FOUNDATION
   provides:

@@ -1,6 +1,9 @@
 ---
 ier:
   aligned_with:
+  - certification: 10.12.5-core-theory
+    reviewed_on: '2026-12-05'
+    review: 0fb364ab2f317eb9e12dd7408589983f3ad23cdf:traceability/reviews/core-theory-10.12.5-annotations.md#member-processes
   - certification: 10.12.2-unity-formulation
     reviewed_on: '2026-11-17'
     review: bc6835b49a5d68dd27edbe06854b884f695b3c0e:traceability/reviews/unity-formulation-10.12.2-alignment.md#member-8
