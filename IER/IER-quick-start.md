@@ -102,7 +102,7 @@ Complexity, feedback, recurrence, computation, intelligence, integration, or cau
 
 UEF boundaries are structural rather than assumed anatomical or spatial boundaries. Bilateral contribution and bearing summarize two necessary aspects of constitutive membership. The full relation also requires joint non-externalizable resolution, diachronic uptake, and common physical typing. All five conditions concern the same operation and restriction; reciprocal influence alone is insufficient. See [Processes](https://github.com/mlehotay/ier/blob/main/IER/IER-processes.md#the-full-membership-relation).
 
-Present unity concerns one self-updating organization whose constituent activities jointly transform the conditions of their own continuation. Membership defines constitutive extent; its concrete physical individuation and the present-unity formulation remain incomplete. The former successor-support non-factorization requirement is withdrawn; neither product support nor singleton support alone settles disunity. See [Intrinsic Closure](https://github.com/mlehotay/ier/blob/main/IER/IER-intrinsic-closure.md).
+Present unity concerns one self-updating organization whose constituent activities jointly transform the conditions of their own continuation. Membership defines constitutive extent; the formulation is stated, while concrete physical individuation requires independent evidence. The former successor-support non-factorization requirement is withdrawn; neither product support nor singleton support alone settles disunity. See [Intrinsic Closure](https://github.com/mlehotay/ier/blob/main/IER/IER-intrinsic-closure.md).
 
 One independently individuated UEF operation is one subject.
 

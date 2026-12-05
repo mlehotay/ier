@@ -97,7 +97,7 @@ IER uses *closure* for several different relata. They must remain distinct.
 
 | Term | Relatum and role |
 | --- | --- |
-| Synchronic intrinsic closure | Joint present organization under intrinsic constraint; physical criterion incomplete |
+| Synchronic intrinsic closure | Joint present organization under intrinsic constraint; concrete attribution requires evidence |
 | Diachronic closure | Physical continuity across independently individuated stages |
 | Closure under consequence | Explanatory compression for successor production and inheritance within one continuing operation |
 | Structural closure | The framework-internal terminus of explanation, not an organizational continuity relation |
@@ -113,14 +113,15 @@ together within one continuing operation.
 
 Present unity consists in one self-updating organization whose constituent activities jointly transform the conditions of their own continuation.
 
-This is an incomplete physical formulation, not a necessary-and-sufficient
-test. The full membership relation states what constitutive inclusion requires;
-a UEF's boundary is the constitutive extent of its operation, not a spatial
-enclosure. The remaining physical burden is to justify which activities
-instantiate that relation, distinguish joint resolution from interacting
-organizations, and explain the relation between changing continuation conditions
-and maintaining constitutive organization. Neither causal coupling nor
-organizational maintenance alone establishes a UEF.
+This states the constitutive organization; it is not a necessary-and-sufficient
+attribution test. The full membership relation states what constitutive inclusion
+requires; a UEF's boundary is the constitutive extent of its operation, not a
+spatial enclosure. A concrete attribution must justify which activities instantiate
+that relation, distinguish joint resolution from interacting organizations, and
+establish how activity maintains constitutive organization while changing its
+continuation conditions. Neither causal coupling nor organizational maintenance
+alone establishes a UEF. These are requirements on physical application of the
+supplied account, not an additional mechanism left to complete the theory.
 
 Support non-factorization is not the necessary local condition. Product or singleton outgoing support does not settle disunity, and non-product support does not settle unity. Actual production, local consequence uptake, ownership and full token continuity must not be inferred from a support comparison. Repeating local dependence findings cannot supply the missing constitutive criterion or the full stage relation.
 
@@ -345,7 +346,7 @@ after cessation.
 ### Unity
 
 The present-unity formulation targets one organization of jointly transformed
-continuation conditions. Its physical individuation remains incomplete.
+continuation conditions. Its concrete physical individuation requires independent evidence.
 Diachronic closure explains how that bounded unity can continue as one token
 rather than a sequence connected only by resemblance.
 
@@ -366,7 +367,7 @@ is not the whole of diachronic closure. Continuous closure, operational
 successor production, operation-mediated change, and unique one-to-one
 continuation remain separately required.
 
-## Open Empirical Burdens
+## Empirical Application and Continuing Inquiry
 
 The relation architecture is intensionally specified, but concrete
 investigations retain several burdens:

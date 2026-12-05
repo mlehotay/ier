@@ -116,7 +116,7 @@ constitutive membership concerns the full bilateral interval relation.
 Diachronic continuity concerns produced and inherited succession across
 independently individuated stages. Closure under consequence synthesizes these
 roles without adding a third qualification condition. None substitutes for
-another, and concrete operationalization remains an open physical burden.
+another, and concrete operationalization remains an empirical research question.
 
 ## General Succession and Qualifying Continuity
 
@@ -136,7 +136,7 @@ of a physical experiential operation or the qualification of its host.
 
 ## Physical Stage Continuity
 
-The present-unity premise is physically incomplete. The relations below retain their separate obligations; they do not fill that gap by referring to an already unified operation. Successor-support non-factorization is no longer a necessary unity or continuity condition.
+The present-unity relation requires independent physical justification in each application. The relations below retain their separate conditions; an attribution cannot establish them by referring to an already unified operation. Successor-support non-factorization is no longer a necessary unity or continuity condition.
 
 Fix adjacent non-zero-duration stages $a$ and $b$ at a declared physical grain,
 with independently individuated ownership scopes, typed participant domains,

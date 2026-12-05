@@ -136,10 +136,10 @@ Trace successor production and physically effective inherited consequences
 through the actual transition. Local uptake describes a process role before
 the numerical identity verdict; it cannot assume that verdict as its premise.
 Producing a similar endpoint, retaining a record or persisting alongside
-another organization does not supply the full relation. The intended present
-organization remains physically incomplete under
-[Intrinsic Closure](IER-intrinsic-closure.md). Persistence language cannot fill
-that gap by presupposing an already unified subject.
+another organization does not supply the full relation. The present
+organization specified by [Intrinsic Closure](IER-intrinsic-closure.md) requires
+independent physical justification in a concrete application. Persistence
+language cannot establish that application by presupposing an already unified subject.
 
 Available activity, a retained enabling structure, internally renewed structure
 and actual produced or inherited operation are different findings. A maintained

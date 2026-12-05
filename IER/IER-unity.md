@@ -96,12 +96,12 @@ its content.
 
 ## Unity and the Fourth Order of Information
 
-IER retains the explanatory order configuration, flow, constraint and coherence. Coherence classifies present organization under intrinsic constraint; unity is not a fifth information order. The physical characterization of that organization remains incomplete.
+IER retains the explanatory order configuration, flow, constraint and coherence. Coherence classifies present organization under intrinsic constraint; unity is not a fifth information order. Its concrete physical attribution requires independently justified application of the stated relations.
 
 | Term | Role in IER |
 | --- | --- |
 | Support factorization | Recombination property of possible successors; not a unity criterion |
-| Intrinsic closure | Intended joint present organization; physical criterion open |
+| Intrinsic closure | Intended joint present organization; concrete attribution requires evidence |
 | Coherence | Fourth-order classification of that organization |
 | Regime unity | The proposed operation as one |
 | Experiential unity | Oneness of a qualifying experiential field under the identity claim |
@@ -110,16 +110,17 @@ IER retains the explanatory order configuration, flow, constraint and coherence.
 
 Present unity consists in one self-updating organization whose constituent activities jointly transform the conditions of their own continuation.
 
-This is an incomplete physical formulation, not a necessary-and-sufficient
-test. The full membership relation states what constitutive inclusion requires;
-a UEF's boundary is the constitutive extent of its operation, not a spatial
-enclosure. The remaining physical burden is to justify which activities
-instantiate that relation, distinguish joint resolution from interacting
-organizations, and explain the relation between changing continuation conditions
-and maintaining constitutive organization. Neither causal coupling nor
-organizational maintenance alone establishes a UEF.
+This states the constitutive organization; it is not a necessary-and-sufficient
+attribution test. The full membership relation states what constitutive inclusion
+requires; a UEF's boundary is the constitutive extent of its operation, not a
+spatial enclosure. A concrete attribution must justify which activities instantiate
+that relation, distinguish joint resolution from interacting organizations, and
+establish how activity maintains constitutive organization while changing its
+continuation conditions. Neither causal coupling nor organizational maintenance
+alone establishes a UEF. These are requirements on physical application of the
+supplied account, not an additional mechanism left to complete the theory.
 
-Current physical conditions constrain activity, and activity transforms conditions governing further activity over a non-zero interval. This does not by itself show production or maintenance of constitutive organization. The Specification retains its self-sustaining requirement; the relation between that requirement and unity needs further physical articulation.
+Current physical conditions constrain activity, and activity transforms conditions governing further activity over a non-zero interval. This does not by itself show production or maintenance of constitutive organization. The Specification retains its self-sustaining requirement; a concrete application must establish how its candidate maintains that organization rather than infer this from changing conditions alone.
 
 The former requirement of successor-support non-factorization is withdrawn. For $A(s)=\{s'\in S\mid(s,s')\in R\}$, product structure concerns possible outgoing results, not the complete physical organization producing them. A singleton factorizes regardless of differences in update dependence. Product or singleton support alone does not establish disunity; non-product support alone does not establish unity.
 
@@ -520,14 +521,15 @@ These features may accompany, support, express, or fail to track a UEF. None is
 substitutable for regime unity.
 
 
-## Explanatory Limits and Remaining Burdens
+## Explanatory Scope and Continuing Research
 
-The persistence-first order locates unity's physical work within qualification
-and individuation. It does not remove that work or complete the physical account.
+The persistence-first account supplies unity's place within qualification and
+individuation. [Theoretical Completion](IER-theoretical-completion.md) separates
+that formulation from the evidence needed for particular physical applications.
 
-IER still owes:
+Applications and further assessment must justify their claims concerning:
 
-* an account of how activity produces or maintains constitutive organization,
+* how the selected activity produces or maintains constitutive organization,
   distinguished from changing continuation conditions and passive persistence
 * sufficiently precise physical individuation of candidate UEF boundaries
 * evidence that the proposed intrinsic-constraint structure is instantiated in
@@ -536,7 +538,7 @@ IER still owes:
   resumption cases
 * detailed correspondence between variations in physical organization and
   variations in phenomenal organization
-* an abductive defense of the identity claim against the objection that
+* the comparative force of the abductive identity argument against the objection that
   the proposed physical organization is merely integration rather than phenomenal
   unity.
 

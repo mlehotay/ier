@@ -1,17 +1,17 @@
 # Informational Experiential Realism (IER)
 
-Current development era: v10.12.4; opened 27 November 2026.
+Current development era: v10.12.5; opened 2 December 2026.
 
-Source citation version: v10.12.4; 27 November 2026, as recorded in
+Source citation version: v10.12.5; 2 December 2026, as recorded in
 [CITATION.cff](CITATION.cff). This is the development-era date, not a new book
 edition or a claim of completed integration.
 
-v10.12.4 carries forward the discovery-focused v10.12.3 work on relational
-slack, material properties, qualitative operation and ongoing experience.
-Their combined formulation, propagation and alignment remain in progress.
-The five-phase mechanism programme closed at its accepted scope on
-17 November; its completion does not establish empirical UEF qualification
-or complete the separate current-core review.
+v10.12.5 follows the accepted v10.12.4 discovery closeout. The subsequent
+minimal-experience adoption is complete: felt character is actual differentiated
+constitutive continuation. The theory supplies its account of experiential
+subjecthood; physical case studies, empirical attribution, and publication work
+continue at their respective scopes. The earlier mechanism programme and
+historical certifications retain their recorded boundaries.
 
 IER is a physicalist theory of experience. Its central claim is:
 
@@ -41,8 +41,8 @@ For the current philosophical account of identity and unity, read the
 It starts with a continuing physical operation and explains experiential unity
 through identity with that operation. The physical proposal is that the
 conditions qualifying and individuating the operation also determine its
-constitutive scope and ownership boundary. Their adequacy remains open; the
-account is a non-canonical exposition, not a completed qualification test.
+constitutive scope and ownership boundary. Concrete physical applications require evidence; the
+account is a non-canonical exposition, not a consciousness detector.
 
 The direction carried forward from v10.12.1 uses [Game of Life](apps/game-of-life/research/README.md)
 as a testbed for real general organizational membership, boundary change and
@@ -60,7 +60,8 @@ research question.
   [Russellian Monism](IER/IER-russellian-monism.md). Ordinary material properties
   matter through their contribution to differentiated qualifying activity;
   ultimate categorical nature remains distinct from intrinsic constraint and closure.
-- For what remains open: read [Non-Goals](IER/IER-non-goals.md) and the
+- For completion and continuing inquiry: read
+  [Theoretical Completion](IER/IER-theoretical-completion.md), [Non-Goals](IER/IER-non-goals.md) and the
   [comparison of theories](IER/IER-comparison.md). Particular qualitative
   correspondences and experiential attribution retain their own evidential burdens.
 
@@ -72,13 +73,13 @@ research question.
 - [Examples](examples/README.md): short, non-canonical illustrations.
 - [Applications](apps/README.md): exploratory projects in philosophy, neuroscience, literature, and toy systems.
 - [Lean relational skeleton](apps/lean/README.md): mathematical consequences within stipulated models, not a proof or empirical validation of IER; a [plan](apps/lean/IER-lean-plan.md) describes further core relations and bounded models.
-- [Changelog](CHANGELOG.md): version milestones from the Seed release through the v10.12.4 integration era.
+- [Changelog](CHANGELOG.md): version milestones from the Seed release through the current v10.12.5 era.
 
 ## Project details
 
-IER is an active research project. Physical
-instantiation, empirical attribution of experience, particular qualitative identifications under identity,
-and the abductive defense of identity remain open research questions.
+IER supplies its theoretical account of experiential subjecthood. Physical
+instantiation, empirical attribution, particular qualitative identifications,
+and comparison of its defeasible identity argument remain research questions.
 
 By Michael Lehotay. See [CITATION.cff](CITATION.cff) for the citation
 version. The text is licensed under [CC BY-NC 4.0](LICENSE); see [NOTICE](NOTICE.md)

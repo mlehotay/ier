@@ -228,16 +228,17 @@ At the coherence order, intrinsic constraint concerns the present organization o
 
 Present unity consists in one self-updating organization whose constituent activities jointly transform the conditions of their own continuation.
 
-This is an incomplete physical formulation, not a necessary-and-sufficient
-test. The full membership relation states what constitutive inclusion requires;
-a UEF's boundary is the constitutive extent of its operation, not a spatial
-enclosure. The remaining physical burden is to justify which activities
-instantiate that relation, distinguish joint resolution from interacting
-organizations, and explain the relation between changing continuation conditions
-and maintaining constitutive organization. Neither causal coupling nor
-organizational maintenance alone establishes a UEF.
+This states the constitutive organization; it is not a necessary-and-sufficient
+attribution test. The full membership relation states what constitutive inclusion
+requires; a UEF's boundary is the constitutive extent of its operation, not a
+spatial enclosure. A concrete attribution must justify which activities instantiate
+that relation, distinguish joint resolution from interacting organizations, and
+establish how activity maintains constitutive organization while changing its
+continuation conditions. Neither causal coupling nor organizational maintenance
+alone establishes a UEF. These are requirements on physical application of the
+supplied account, not an additional mechanism left to complete the theory.
 
-The earlier identification with all-partitions successor-support non-factorization is withdrawn. The fourth-order classification remains an explanatory commitment with an incomplete physical characterization, not a mathematical test for experience. Ownership, membership, continuity and the identity proposal remain distinct.
+The earlier identification with all-partitions successor-support non-factorization is withdrawn. The fourth-order classification remains an explanatory commitment whose concrete physical instantiation requires independent evidence, not a mathematical test for experience. Ownership, membership, continuity and the identity proposal remain distinct.
 
 ### Structural Character of the Orders
 
@@ -633,7 +634,7 @@ $$ (s,s') \in R \iff \forall i,\ (\pi_i(s),\pi_i(s')) \in R_i $$
 
 A frontier-specific support comparison instead uses the outgoing fibre at a fixed source and its block projections at the same physical typing. Relation-level decomposability and fixed-source support factorization are different questions. A declared exhaustive partition claim requires exhaustive evidence for that mathematical claim, not for a unity verdict.
 
-Failure across a specified cut establishes missing recombinations across that cut only. Neither that result nor an exhaustive non-product result establishes present unity, ownership, constitutive membership, numerical persistence or experience. Singleton or product support alone does not establish disunity. The physical criterion of present organization remains incomplete.
+Failure across a specified cut establishes missing recombinations across that cut only. Neither that result nor an exhaustive non-product result establishes present unity, ownership, constitutive membership, numerical persistence or experience. Singleton or product support alone does not establish disunity. Concrete attribution of the stated present organization requires independent physical evidence.
 
 
 ### Admissible Futures

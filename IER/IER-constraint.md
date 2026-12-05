@@ -199,7 +199,7 @@ Constraint exists wherever physical law restricts continuation.
 
 Intrinsic closure is a stronger condition.
 
-As clarified in *IER intrinsic-closure*, present unity concerns one self-updating organization whose constituent activities jointly transform the conditions of their own continuation. Its physical criterion remains incomplete; the earlier necessary support-factorization condition is withdrawn.
+As clarified in *IER intrinsic-closure*, present unity concerns one self-updating organization whose constituent activities jointly transform the conditions of their own continuation. Its concrete physical attribution requires independent evidence; the earlier necessary support-factorization condition is withdrawn.
 
 For two physically meaningful subsystem blocks, the following is a pedagogical support comparison, not the intrinsic-closure condition:
 

@@ -65,7 +65,7 @@ Several uses of *closure* answer different questions.
 
 | Term | Question answered |
 | --- | --- |
-| Synchronic intrinsic closure | What constitutes the joint present organization? Its physical criterion remains open. |
+| Synchronic intrinsic closure | What constitutes the joint present organization? Its concrete physical attribution requires independent evidence. |
 | Diachronic closure | Do independently individuated stages belong to one uniquely continuing operation? |
 | Closure under consequence | How do successor production and inherited consequence form one continuing operation? |
 | Structural closure | Where does explanation terminate within IER's ontology? |

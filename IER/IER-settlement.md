@@ -27,14 +27,11 @@ ier:
     - IER-canon
 ---
 
-# *IER settlement* - Settlement Without Choosing
+# Settlement
+## Foreclosure Without Choosing
 
 **Informational Experiential Realism (IER v10.11.6)**\
-*T2 - ELABORATION - Non-Normative - Canon-Constrained*
-
-## Abstract
-
-Singular settlement names a bounded foreclosure outcome leaving one dynamically supportable continuation in a physically declared comparison domain. Ordinary realization of one successor is insufficient, and choice can foreclose a region while several alternatives remain. Already-singular continuation requires no fresh settlement event. Fixation adds no selector, does not stop motion or predetermine every later frontier, and supplies no token-identity test.
+*T2 · ELABORATION · Non-Normative · Canon-Constrained*
 
 ## Status, Scope, and Authority
 
@@ -63,6 +60,10 @@ IER-canon
 
 This document explains a structural phenomenon presupposed by those articles but not previously isolated: how possible futures become fixed without selection, decision, or control.
 
+
+## Abstract
+
+Singular settlement names a bounded foreclosure outcome leaving one dynamically supportable continuation in a physically declared comparison domain. Ordinary realization of one successor is insufficient, and choice can foreclose a region while several alternatives remain. Already-singular continuation requires no fresh settlement event. Fixation adds no selector, does not stop motion or predetermine every later frontier, and supplies no token-identity test.
 
 ## Orientation: The Missing Verb
 

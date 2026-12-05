@@ -64,7 +64,7 @@ Band slip is a candidate analogy for localized accommodation. But one would need
 
 The flyer and bobbin make the point especially clearly: identical rotational speed can prevent winding, whereas different speeds enable it. Unity cannot be reduced to a common velocity, phase, rhythm, or uniform state.
 
-The stronger IER question concerns whether differentiated activities jointly constitute a continuing operation, bearing and transforming its continuation conditions. The current project formulation distinguishes causal coupling, membership, ownership, qualification, and continuity. Its physical account of constitutive scope remains incomplete; neither rigid coupling, reciprocal influence, nor organizational maintenance alone establishes UEF qualification.
+The stronger IER question concerns whether differentiated activities jointly constitute a continuing operation, bearing and transforming its continuation conditions. The current project formulation distinguishes causal coupling, membership, ownership, qualification, and continuity. Membership defines constitutive scope; its concrete physical instantiation requires independent evidence, and neither rigid coupling, reciprocal influence, nor organizational maintenance alone establishes UEF qualification.
 
 ## Scope and intervention questions
 

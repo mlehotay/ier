@@ -8,6 +8,7 @@ ier:
   category: cognition_I
   status: canonical
   filename: IER-participation.md
+  version: 10.12.5
   provides:
   - UC050
   - UI026
@@ -34,7 +35,7 @@ ier:
 
 ## Graded Recruitment Without Graded Subjecthood
 
-**Informational Experiential Realism (IER v10.11.6)**\
+**Informational Experiential Realism (IER v10.12.5)**\
 *T2 · ELABORATION · Non-Normative · Canon-Constrained*
 
 ## Status, Scope, and Authority
@@ -146,6 +147,23 @@ restored capacity, or recurring content cannot bridge their failure.
 Suppose a qualifying operation reproduces a familiar route pattern. Under one present organization it is lived as remembering a journey; under another it contributes to planning a possible journey. The past or future anchoring concerns the current organization, rather than moving participation to another time. Neither label establishes episodic memory or all four cognition conditions by itself.
 
 A quiet carried obligation might alter admissible continuation under the justified restriction comparison while a vivid image does not. Recruitment, salience, and binding must therefore be compared separately. An impossible imagined journey can still have a presently binding planning process. None of these descriptions establishes constitutive membership without its full bilateral interval relation.
+
+## Ongoing Contribution and Uptake
+
+Current participation is physically temporally extended. Its differentiated
+contribution can alter the conditions under which further activity proceeds;
+consequences of contribution and bearing can enter production of later
+organization. This connection does not identify participation with diachronic
+uptake, all five membership clauses, or subject continuity. A channel can
+remain available while its actual recruitment changes.
+
+`IER-diachronic-participation.md` develops this
+connection as an explanation of actual differentiated continuation under
+identity. Uptake is within the operation, rather than a later conversion into
+feeling. `IER-dynamic-slack.md` explains how changed accommodation
+can alter recruitment or, where the full relation changes, constitutive scope.
+Weak recruitment is not release; independent resolution of the same owned
+restriction has different consequences from accommodation of another variation.
 
 ## Intermission - Structural Fact
 

@@ -101,9 +101,9 @@ Recruitment does not restore independent local resolution of the operation's own
 
 The abbreviated formula “saturation plus coherence gives a UEF” omits required relations. Exhaustion alone establishes neither synchronic closure nor owned operation, membership, continuity, experience, or atomic foreclosure.
 
-A concrete candidate still requires a justified present organization, appropriate ownership scope, bilateral membership and full continuity. The local physical criterion is incomplete; successor-support non-factorization no longer supplies a necessary condition. Under the canonical identity proposal, a qualifying token UEF operation is total experience-as-process and subject. The identity warrant remains abductive and concrete attribution remains open.
+A concrete candidate still requires a justified present organization, appropriate ownership scope, bilateral membership and full continuity. Local physical attribution requires independent evidence; successor-support non-factorization no longer supplies a necessary condition. Under the canonical identity proposal, a qualifying token UEF operation is total experience-as-process and subject. The identity warrant remains abductive and concrete attribution remains open.
 
-Failure of the qualifying operation is not an independence-preserving resolution of that operation. Its dissolution possibility does not reintroduce slack inside a UEF. Saturation and the incomplete coherence formulation alone do not decide whether a new operation exists or an earlier token continues.
+Failure of the qualifying operation is not an independence-preserving resolution of that operation. Its dissolution possibility does not reintroduce slack inside a UEF. Saturation and the coherence formulation alone do not decide whether a new operation exists or an earlier token continues.
 
 ## Formal Sketch
 
@@ -121,7 +121,7 @@ $$ A(s)=\prod_{i=1}^{k}F_i(s). $$
 
 This identifies independently satisfiable successor combinations at the fixed frontier. A slack claim must also justify an available independence-preserving resolution of the relevant burden; factorization of an arbitrary description or a freely edited abstract relation does not create a physical pathway.
 
-Saturation denies availability of such a pathway under the stated physical comparison. A support-product comparison remains a separate recombination question; it does not establish saturation, present unity or ownership. The general physical criterion for joint organization is open, not replaced by a singleton heuristic, a coupling graph or a chosen trajectory.
+Saturation denies availability of such a pathway under the stated physical comparison. A support-product comparison remains a separate recombination question; it does not establish saturation, present unity or ownership. The stated joint organization requires independent evidence in application; a singleton heuristic, coupling graph or chosen trajectory does not establish it.
 
 The formal sketch introduces no measurement, magnitude, universal investigation tuple, or additional successor space. The absence of local escape is not a proof of consciousness.
 

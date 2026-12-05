@@ -10,14 +10,18 @@ ier:
   status: canonical
   filename: IER-spoons.md
 ---
-# **IER-Spoons (Cross-Domain Revision)**
+# Spoons
 
-## **Spoon Theory as a Descriptive Model of Intrinsic Constraint Load**
+## Spoon Theory as a Descriptive Model of Intrinsic Constraint Load
 
 **Informational Experiential Realism (IER v10.12.4)**\
 *T2 · Explanatory case · Non-Normative · Canon-Constrained*
 
-## **Abstract**
+## Status, Scope, and Authority
+
+This explanatory case is non-normative and canon-constrained. The Specification
+retains normative authority; this interpretation supplies no new qualification
+condition or clinical rule.
 
 This article interprets spoon language as a **coarse description of remaining
 recruitment margin** within an independently qualifying experiential operation.
@@ -30,7 +34,7 @@ independently available resolution pathways, and the proposed distributed
 pathway enablers discussed in [Semaphores](IER-semaphores.md). It does not
 introduce a conserved currency or an additional qualification condition.
 
-## **1. Interpreting Capacity Reports**
+## Interpreting Capacity Reports
 
 A report of being “out of spoons” can motivate questions about what further
 activity can be sustained. Energy use, fatigue, motivation, access conditions,
@@ -43,7 +47,7 @@ its candidate boundary, or a particular physiological cause. Features such as
 delayed exhaustion or different costs for apparently similar tasks require
 independent evidence in any empirical application.
 
-## **2. Experiential Systems and Intrinsic Constraint (Minimal IER Background)**
+## Experiential Systems and Intrinsic Constraint (Minimal IER Background)
 
 The [Specification](IER-specification.md) governs UEF qualification.
 [Participation](IER-participation.md) concerns recruitment; the full membership
@@ -55,12 +59,12 @@ Capacity for further recruitment can vary within a qualifying operation without
 fractional subjecthood. A reduced margin does not by itself establish cessation,
 functional shutdown, or a lower experiential standing.
 
-## **3. What a “Spoon” Tracks Under IER**
+## What a “Spoon” Tracks Under IER
 
 In this interpretation, a spoon tracks:
 
-> **Remaining margin for additional integrated participation that can be
-> sustained without destabilizing the qualifying operation.**
+> Remaining margin for additional integrated participation that can be
+> sustained without destabilizing the qualifying operation.
 
 The scope, kind of recruitment, other conditions and interval matter. A change
 in activity can alter costs, available accommodation and later recruitment.
@@ -73,7 +77,7 @@ would be unsustainable. Reconfiguration, substitution and release may alter the
 comparison. No discrete spoon count, universal threshold or capacity law is
 provided here.
 
-## **4. Why Task Difficulty Is a Poor Predictor of Spoon Cost**
+## Why Task Difficulty Is a Poor Predictor of Spoon Cost
 
 External task labels alone do not specify the participating organization.
 Apparently similar tasks can involve different recruitment, coordination,
@@ -84,11 +88,11 @@ These are reasons to investigate the actual organization rather than infer a
 capacity value from task class. They do not establish a clinical prediction
 or prove that energy use, effort or motivation is irrelevant to physical cost.
 
-## **5. Buffering Capacity vs. Informational Slack**
+## Buffering Capacity vs. Informational Slack
 
 [Slack](IER-slack.md) distinguishes relational accommodation from
 ownership-specific informational slack. Informational slack concerns a pathway
-that independently resolves the **same relevant restriction**, at the same
+that independently resolves the same relevant restriction, at the same
 candidate scope and interval, through localization, deferral or external
 resolution. That is different from tolerating another variation while jointly
 bearing the operation's owned restriction.
@@ -104,7 +108,7 @@ hypothesis. Such loci are not automatically units of recruitment margin.
 Access, throughput, reusable sites and consumed material require their own
 physical descriptions.
 
-## **6. Deferred Cost and Delayed Instability**
+## Deferred Cost and Delayed Instability
 
 An activity can change conditions that matter later. A physical account must
 trace those changes and their continued effectiveness before attributing a
@@ -118,7 +122,7 @@ foreclosure. A capacity report, a delayed change or a sudden outward failure
 does not establish that event. Neither ordinary succession nor continued use
 of inherited organization requires fresh collapse at every step.
 
-## **7. Motivation, Effort, and Capacity**
+## Motivation, Effort, and Capacity
 
 Willingness, effective control and ability to sustain a particular recruitment
 are different relations. Motivation does not establish that sufficient capacity
@@ -129,7 +133,7 @@ This account supplies no general verdict about the effectiveness or harm of
 encouragement, effort or other interventions. Such claims require appropriately
 scoped empirical evidence; they do not follow from calling a limit structural.
 
-## **8. Predictive Limits and Structural Privacy**
+## Predictive Limits and Structural Privacy
 
 A capacity estimate needs a justified relation between observable indicators,
 current organization and the proposed further demand. Structural privacy does
@@ -141,7 +145,7 @@ Differences between an estimate and later performance remain explanatory
 questions. They cannot be resolved merely by labeling the underlying constraint
 global or nonlinear.
 
-## **9. What This Model Does and Does Not Claim**
+## What This Model Does and Does Not Claim
 
 The account offers an IER interpretation of recruitment limits. It does not:
 
@@ -156,7 +160,7 @@ A worked application must specify the candidate operation, further demand,
 relevant interval, physical changes and evidence for the proposed limit. The
 interpretation remains distinct from validation of any particular application.
 
-## **10. Structural Summary**
+## Structural Summary
 
 Spoon margin describes tolerance for specified additional participation in an
 already qualifying operation. It can vary as activity changes its conditions.

@@ -495,7 +495,7 @@ in the same globally organized successor problem.
 
 ## The Full Membership Relation
 
-The present-unity premise is physically incomplete. The relations below retain their separate obligations; they do not fill that gap by referring to an already unified operation. Successor-support non-factorization is no longer a necessary unity or continuity condition.
+The present-unity relation requires independent physical justification in each application. The relations below retain their separate conditions; an attribution cannot establish them by referring to an already unified operation. Successor-support non-factorization is no longer a necessary unity or continuity condition.
 
 Here the full relation concerns an owned, intrinsically constrained operation.
 For a physical process to count as a constitutive participant over a stated

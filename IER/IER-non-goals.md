@@ -4,7 +4,7 @@ ier:
   role: CONSTRAINT
   provides:
   - explicit non-goal boundary for IER
-  - distinction between refused demands and unfinished theoretical burdens
+  - distinction between refused demands and continuing research
   status: canonical
   layer: framework
   domain:
@@ -44,11 +44,14 @@ It proposes that one qualifying, temporally continuing physical operation is num
 - one total experience-as-process; and
 - one experiential subject.
 
-IER aims to characterize the unity, ownership boundary, constitutive participation, qualitative differentiation, continuation, and cessation of that operation without adding a phenomenal product, inner bearer, semantic substance, or second causal pathway.
+IER characterizes the unity, ownership boundary, constitutive participation, qualitative differentiation, continuation, and cessation of that operation without adding a phenomenal product, inner bearer, semantic substance, or second causal pathway.
 
 Its positive case is abductive and a posteriori. The physical regime can be specified without using experience as a physical input, but physical specifiability does not deductively prove the identity claim.
 
 The non-goals below preserve that project’s form and boundary.
+[Theoretical Completion](IER-theoretical-completion.md) explains why continuing
+physical attribution and critical evaluation do not make the central account
+an unfinished theory.
 
 ## IER Will Not Derive Physicalism for a Non-Physicalist
 
@@ -124,7 +127,7 @@ IER does not aim to vindicate an antecedently preferred boundary such as:
 - a functional module; or
 - the largest causally connected network.
 
-The subject boundary is structural and regime-relative. Organismic processes may support, condition, perturb, or sustain a UEF while remaining outside its owned operation. A process belongs constitutively only when it participates bilaterally in the same present organization under intrinsic constraint, whose physical criterion remains incomplete.
+The subject boundary is structural and regime-relative. Organismic processes may support, condition, perturb, or sustain a UEF while remaining outside its owned operation. A process belongs constitutively only when it participates bilaterally in the same present organization under intrinsic constraint, whose concrete physical instantiation requires independent justification.
 
 The theory is not required to make the subject coincide with ordinary biological, anatomical, computational, or social units.
 
@@ -249,7 +252,7 @@ IER can constrain accounts of these phenomena where they occur within or couple 
 
 The non-goal boundary must not become a shelter for avoidable weakness.
 
-IER still owes:
+The supplied account remains answerable to these standards:
 
 - a coherent and non-circular statement of its identity candidate;
 - sufficiently precise individuation, participation, ownership, and continuity conditions;
@@ -260,11 +263,13 @@ IER still owes:
 - explicit treatment of counterexamples and failure cases; and
 - an honest, defeasible abductive case for preferring identity.
 
-Formalization, physical modeling, biological application, and empirical comparison remain legitimate development goals when they sharpen or test the proposal. They are not consciousness diagnostics merely by existing, and their present incompleteness cannot be relabeled a non-goal.
+Formalization, physical modeling, biological application, and empirical comparison remain legitimate development goals when they sharpen or test the proposal. They are not consciousness diagnostics merely by existing, and their particular claims require evidence. Continuing research is not a
+missing central explanation, and an unsupported application cannot be rescued
+by relabeling it a non-goal.
 
 The distinction is:
 
-| Non-goal | Continuing burden |
+| Non-goal | Continuing standard or inquiry |
 | --- | --- |
 | Persuade from metaphysically neutral premises | State assumptions and compare explanatory costs honestly |
 | Deductively prove experience from physics | Make the abductive identity case as strong and defeasible as possible |

@@ -58,11 +58,13 @@ claim of peer review or journal publication.
 
 ## Current source state
 
-The current development era is v10.12.4, opened 27 November 2026. The
+The current development era is v10.12.5, opened 2 December 2026. The
 [root reading routes](README.md#current-questions-and-reading-routes) and
-[public changelog](CHANGELOG.md) distinguish ongoing discovery integration
-from the mechanism programme completed on 17 November. Physical qualification,
-particular qualitative correspondence and current-core review remain separate.
+[public changelog](CHANGELOG.md) record the completed discovery integration and
+minimal-experience adoption. [Theoretical Completion](IER/IER-theoretical-completion.md)
+distinguishes the supplied account from continuing physical applications,
+empirical attribution, and critical evaluation. Publication and scoped review
+retain their own status.
 The [citation metadata](CITATION.cff) records the source version and era date;
 books and working papers keep their own edition and revision identities.
 
@@ -79,8 +81,10 @@ books and working papers keep their own edition and revision identities.
   [Metaphysical Account](apps/philosophy/metaphysical-account-of-the-uef-process-subject.md).
   It presents the proposal that physical qualification and individuation
   determine constitutive scope and ownership boundary, with experiential unity
-  following under identity. The physical conditions remain incomplete; this
-  exposition does not establish a UEF in a particular system.
+  following under identity. The supplied relations require evidence in a
+  concrete application; this exposition establishes no particular UEF.
+  [Theoretical Completion](IER/IER-theoretical-completion.md) distinguishes
+  completion of the account from attribution and continuing evaluation.
 - For a stable book edition: download the seed book, buy it, or consult the
   library record. Cite the edition actually read.
 - For a source passage: record the file and a Git commit or tag, rather than

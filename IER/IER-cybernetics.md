@@ -73,7 +73,7 @@ Cybernetics replaced the image of an inert mechanism moved through a predetermin
 
 Informational Experiential Realism belongs near this tradition, but it does not equate cybernetic organization with experience. Feedback can remain local. Regulation can be externally imposed. Control can be modular. Information can be processed without being intrinsically borne. A system can preserve a variable, pursue a set point, repair disturbances, learn, calculate, or maintain itself while its relevant constraints remain independently resolvable.
 
-IER proposes a stronger physical condition. Experience is identical to the continuous operation of a Unified Experiential Field under coherent intrinsic constraint at the history - future boundary. In such a regime, the activities jointly transform continuation conditions, with physical individuation still incomplete; constraint cannot be indefinitely localized, deferred, or exported; and the successor burden is borne by one temporally continuous physical operation. Foreclosure remains conditional; ordinary succession need not include collapse.
+IER proposes a stronger physical condition. Experience is identical to the continuous operation of a Unified Experiential Field under coherent intrinsic constraint at the history - future boundary. In such a regime, the activities jointly transform continuation conditions, with concrete physical individuation requiring independent evidence; constraint cannot be indefinitely localized, deferred, or exported; and the successor burden is borne by one temporally continuous physical operation. Foreclosure remains conditional; ordinary succession need not include collapse.
 
 Cybernetics supplies the indispensable question of how a system organizes its own continuation. IER adds a proposed identity condition: when that organization becomes globally integrated, internally borne, non-externalizable, and temporally continuous in the specified way, its operation does not merely cause or accompany experience. Its operation is experience.
 
@@ -185,7 +185,7 @@ The following correspondences are useful only if their differences are preserved
 | Set point or goal state | Viability region, attractor, or stabilized continuation | IER does not require a represented goal or preferred outcome. |
 | Memory | Sedimented substrate | Sedimentation is the carried-forward deformation of later reachability, not necessarily stored content. |
 | Information | Structured exclusion produced by organization | IER information is neither a message nor a quantity of uncertainty by definition. |
-| Operational closure | Intrinsic closure | Synchronic intrinsic closure concerns present organization, whose physical criterion remains incomplete; non-externalizable resolution belongs to the separate ownership relation. |
+| Operational closure | Intrinsic closure | Synchronic intrinsic closure concerns present organization, whose concrete physical instantiation requires independent justification; non-externalizable resolution belongs to the separate ownership relation. |
 | System boundary | Boundary of constitutive participation | Causal contact and spatial enclosure do not by themselves determine the boundary. |
 | Disturbance | Perturbation of constraint organization | A perturbation matters through how it changes admissible continuation. |
 | Breakdown | Loss of regulation or viability | UEF dissolution specifically concerns loss of globally integrated intrinsic constraint. |
@@ -244,15 +244,15 @@ Later cybernetic and biological traditions developed concepts of closure to desc
 
 IER’s intrinsic closure should not be treated as a synonym for every such form of closure.
 
-Synchronic intrinsic closure concerns the present self-updating organization, whose physical criterion remains incomplete. No outgoing-support product comparison establishes that organization. The candidate may still exchange matter, energy, and causal influence with its environment. Closure does not mean insulation. Whether the relevant burden of continuation is internally borne and non-externalizable is the separate ownership question.
+Synchronic intrinsic closure concerns the present self-updating organization, whose concrete physical instantiation requires independent justification. No outgoing-support product comparison establishes that organization. The candidate may still exchange matter, energy, and causal influence with its environment. Closure does not mean insulation. Whether the relevant burden of continuation is internally borne and non-externalizable is the separate ownership question.
 
 This distinction matters because recursive enablement can coexist with considerable slack. A production network may contain mutually dependent processes while still allowing failures to be isolated, work to be deferred, components to be replaced, or resolution to be transferred elsewhere. Recursive enablement alone establishes neither synchronic intrinsic closure nor ownership in the IER sense; each requires its own physical assessment.
 
 The accepted relation order is candidate physical operation, synchronic closure, ownership, bilateral constitutive membership, and diachronic continuity. These are separate conditions, not three meanings folded into intrinsic closure.
 
-Present unity concerns one self-updating organization whose activities jointly transform continuation conditions. The physical criterion remains incomplete. Candidate scope, grain, interval, restriction and comparisons need independent justification. The former necessary support-nonfactorization condition is withdrawn.
+Present unity concerns one self-updating organization whose activities jointly transform continuation conditions. Concrete physical attribution requires independent evidence. Candidate scope, grain, interval, restriction and comparisons need independent justification. The former necessary support-nonfactorization condition is withdrawn.
 
-The formulation does not yet establish an independently individuated constitutive organization. Ownership determines internally borne, non-externalizable resolution; membership identifies which processes belong to that operation. Full `Adj_dia` continuity determines unique token continuation in both temporal directions. A recurrent circuit or operationally closed network does not supply the downstream relations by itself.
+The formulation alone does not establish a concrete independently individuated constitutive organization. Ownership determines internally borne, non-externalizable resolution; membership identifies which processes belong to that operation. Full `Adj_dia` continuity determines unique token continuation in both temporal directions. A recurrent circuit or operationally closed network does not supply the downstream relations by itself.
 
 ## Interlocking Processes and the Boundary Problem
 
@@ -312,7 +312,7 @@ IER therefore distinguishes a system that shapes constraint for subjects from a 
 
 Feedback, regulation, memory, adaptation, self-maintenance, complexity, and intelligence identify systems worthy of investigation. They do not identify experience.
 
-> Cybernetic descriptions can identify candidate systems. The physical present-unity criterion remains incomplete; successor-support structure alone establishes neither unity nor disunity. Ownership, bilateral membership, and full continuity remain required before the identity proposal applies.
+> Cybernetic descriptions can identify candidate systems. Concrete present-unity attribution requires independent evidence; successor-support structure alone establishes neither unity nor disunity. Ownership, bilateral membership, and full continuity remain required before the identity proposal applies.
 
 ## Information After Shannon and Cybernetics
 
@@ -339,7 +339,7 @@ IER identifies experience with the operation of a physical system as a Unified E
 - unavailable for indefinite deferral or external resolution;
 - binding on the continuation of the system as a whole.
 
-Cybernetic language helps explain how such a regime could be physically organized. Recurrent coupling carries consequences forward. Regulation stabilizes continuing relations. Sedimentation incorporates history into present organization. Viability structures the trajectories along which the regime can continue. Closure targets the incompletely specified present organization; ownership, membership, and continuity further qualify how the operation bears and produces continuation. Self-production and recurrence alone are insufficient.
+Cybernetic language helps explain how such a regime could be physically organized. Recurrent coupling carries consequences forward. Regulation stabilizes continuing relations. Sedimentation incorporates history into present organization. Viability structures the trajectories along which the regime can continue. Closure specifies the present constitutive organization; ownership, membership, and continuity further qualify how the operation bears and produces continuation. Self-production and recurrence alone are insufficient.
 
 Yet none of those notions separately entails a UEF. IER’s proposal depends on their organization under the stronger conditions of intrinsic closure, ownership, global integration, and temporal continuity.
 
@@ -408,15 +408,15 @@ Cybernetics is the broad theory of organized regulation. IER is a narrow identit
 
 ### Is intrinsic closure merely stronger feedback?
 
-No amount of feedback alone guarantees intrinsic closure. Feedback concerns causal return. Intrinsic closure concerns present constitutive organization, whose concrete physical formulation remains incomplete. Outgoing-support factorization is a different question from independently resolving the relevant owned burden. Dense feedback, modular labels and buffering descriptions alone do not settle either physical relation.
+No amount of feedback alone guarantees intrinsic closure. Feedback concerns causal return. Intrinsic closure concerns present constitutive organization, whose concrete physical instantiation requires independent evidence. Outgoing-support factorization is a different question from independently resolving the relevant owned burden. Dense feedback, modular labels and buffering descriptions alone do not settle either physical relation.
 
-The remaining burden is physical: identify the activities, their membership, the burden they jointly bear and how they produce further organization at justified typing. Same-fibre projections remain necessary for a valid fixed-source support comparison, but neither one cut nor an exhaustive family supplies the withdrawn unity criterion.
+For a concrete physical application, the evidential requirement is to identify the activities, their membership, the burden they jointly bear and how they produce further organization at justified typing. Same-fibre projections remain necessary for a valid fixed-source support comparison, but neither one cut nor an exhaustive family supplies the withdrawn unity criterion.
 
 ### Is IER simply autopoiesis plus consciousness?
 
 No. Self-production and self-maintenance concern the reproduction of an organization. Intrinsic closure concerns how admissible continuation is jointly constrained and borne. A system might reproduce itself through distributed or replaceable processes while retaining relevant slack.
 
-The remaining burden is comparative: IER must show whether and how its closure condition differs in application from established accounts of autonomy and operational closure.
+The comparative research question is whether and how its closure condition differs in application from established accounts of autonomy and operational closure.
 
 ### Does constitution conceal emergence?
 
@@ -426,7 +426,10 @@ The move blocks one form of emergence but creates an identity burden. Structural
 
 ### Is the UEF boundary measurable?
 
-The ontological condition does not by itself provide an observational test. The positive physical individuation criterion itself remains incomplete; this is not only a difficulty measuring an otherwise settled condition.
+The ontological condition does not by itself provide an observational test.
+The stated qualification, membership, and continuity relations supply the
+account; identifying their concrete instantiation requires independent physical
+evidence. Neither a label nor a measurement of coupling establishes them.
 
 IER should therefore distinguish:
 
@@ -525,7 +528,7 @@ Cybernetics showed how physical systems can regulate their continuation without 
 
 IER accepts that inheritance but draws a sharper line. Feedback is not experience. Regulation is not experience. Information processing is not experience. Self-maintenance is not experience. Even extensive causal interdependence does not establish the full qualifying relations. An available pathway independently resolving the same relevant restriction through localization, indefinite deferral or external completion excludes that ownership at the stated scope; support factorization alone does not establish such a pathway.
 
-The proposal requires distinct relations: present organization with an open physical criterion, internally borne ownership, bilateral constitutive membership, and full unique continuity. Intrinsic closure alone supplies no experiential threshold or complete relation stack. When such a regime exists under the full conditions specified by IER, the theory identifies its operation with a Unified Experiential Field.
+The proposal requires distinct relations: present organization requiring independently warranted concrete attribution, internally borne ownership, bilateral constitutive membership, and full unique continuity. Intrinsic closure alone supplies no experiential threshold or complete relation stack. When such a regime exists under the full conditions specified by IER, the theory identifies its operation with a Unified Experiential Field.
 
 The cybernetic tradition asks how a system continues. IER asks when that continuation has become one system’s own unavoidable future.
 

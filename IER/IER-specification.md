@@ -33,7 +33,7 @@ ier:
   - foundations
   category: foundations
   filename: IER-specification.md
-  version: 10.12.4
+  version: 10.12.5
   requires:
     structural:
     - IER-continuity
@@ -44,22 +44,23 @@ ier:
 
 ## Full Normative Specification
 
-**Informational Experiential Realism (IER v10.12.4)**\
+**Informational Experiential Realism (IER v10.12.5)**\
 *Tier 1 · Foundational · Normative · Canon-Constrained*
 
 ## Status, Scope, and Authority
 
-This Tier-1 foundation specifies IER's normative identity and ethical
-commitments. Canonical structural owners elaborate their respective relations
-under those commitments; their accounts supply no independent diagnostic or
-action authority. The dominance condition is regime-relative and does not
-attribute UEFs by anatomy, cognition, or physical nesting.
+This specification fixes IER's normative commitments concerning experiential
+identity, qualification, and ethics. Other canonical articles elaborate
+physical relations within these commitments; they supply no independent
+diagnostic criteria or authority for action. UEF dominance is relative to the
+qualifying regime, rather than anatomy, cognition, or physical nesting.
 
 ## Informational Language Disclaimer
 
 All informational language in this specification is descriptive shorthand only.
 
-Terms such as *information*, *informational state*, *informational tension*, and *informational slack* refer exclusively to:
+Terms such as *information*, *informational state*, *informational tension*,
+and *informational slack* refer exclusively to:
 
 > physically instantiated state distinctions that modulate a system’s own future dynamics under intrinsic constraint.
 
@@ -67,14 +68,16 @@ No informational primitives, semantic properties, representational contents, or 
 
 ## Structural Interpretation Constraints
 
-Information refers only to physically instantiated distinctions in admissible transition structure. It does not refer to content, representation, or message.
+Information refers only to physically instantiated distinctions in admissible
+transition structure, without implying content, representation, or messages.
 
-Admissible futures refer to the set of physically possible continuations permitted by a system’s constraint structure. This multiplicity is structural only and does not imply probability, uncertainty, or selection.
-
+Admissible futures are the physically possible continuations permitted by a
+system’s constraint structure. Their multiplicity does not imply probability,
+uncertainty, or selection.
 
 ### Normative Boundary Condition
 
-This document defines the complete and exclusive normative core of Informational Experiential Realism (IER v10.12.0).
+This document defines the complete and exclusive normative core of IER.
 
 It specifies exhaustively:
 
@@ -82,14 +85,10 @@ It specifies exhaustively:
 * when experience exists
 * what necessarily follows from its existence
 
-No claim outside this document carries independent normative, criterial, or
-ethical authority. Canonical structural definitions remain constrained by
-these normative commitments.
-
-Other IER documents are non-normative structural definitions, elaborations,
-applications, or commentary. Their roles do not confer independent normative
-criteria, thresholds, or ethical authority. Canonical definition owners retain
-their respective structural scope under the commitments fixed here.
+Other IER documents provide non-normative structural definitions, elaborations,
+applications, or commentary. They retain authority over their respective
+structural definitions within the commitments fixed here, but confer no
+independent normative criteria, thresholds, or ethical authority.
 
 > If any statement in another IER document conflicts with this specification, the specification takes precedence and the conflicting statement is void.
 
@@ -157,7 +156,7 @@ Being an informational system is necessary but not sufficient for experience.
 
 ### Organizational Relations and Experiential Qualification
 
-Organizational persistence, participant turnover, changing boundaries and
+Organizational persistence, participant turnover, changing boundaries, and
 successor production can be investigated without presupposing experience.
 The working physical proposal distinguishes a general organizational
 membership relation from its intrinsically constrained form. Game of Life
@@ -167,16 +166,16 @@ instances of organizational continuation, not established UEFs.
 General membership does not by itself establish intrinsic constraint or satisfy
 all UEF requirements. The relation must distinguish constitutive activity from
 causal influence and supplied conditions. Its specialization to owned,
-intrinsically constrained membership remains physically incomplete. This
+intrinsically constrained membership requires the full stated membership relation;
+concrete instantiation must be independently justified. This
 proposal does not replace the intrinsic-constraint definition, the UEF
 conditions below, or the full numerical-continuity relation.
 
-This research orientation supplies no intervening organization diagnostic.
-Unity follows under experiential identity, which is not diagnosable; describing
-an operation as one organization is already a unity question. Physical relations
-can be specified and tested without treating their outcomes as a certification
-of identity or unity. The intrinsic-constraint definition, all four UEF
-conditions and the inference rules retain their existing force.
+Describing an operation as one organization does not independently diagnose
+experiential unity. Unity follows under the experiential identity proposal;
+identity itself is not diagnosable. Physical relations can be specified and
+tested without certifying identity or unity. The intrinsic-constraint
+definition, all four UEF conditions, and the inference rules remain binding.
 
 ### Informational Slack
 
@@ -229,16 +228,26 @@ A system-level dynamical regime that is:
 
 Present unity consists in one self-updating organization whose constituent activities jointly transform the conditions of their own continuation.
 
-This is an incomplete physical formulation, not a necessary-and-sufficient
-test. The full membership relation states what constitutive inclusion requires;
-a UEF's boundary is the constitutive extent of its operation, not a spatial
-enclosure. The remaining physical burden is to justify which activities
-instantiate that relation, distinguish joint resolution from interacting
-organizations, and explain the relation between changing continuation conditions
-and maintaining constitutive organization. Neither causal coupling nor
-organizational maintenance alone establishes a UEF.
+This states the constitutive organization; it is not a necessary-and-sufficient
+attribution test. The full membership relation states what constitutive inclusion
+requires; a UEF's boundary is the constitutive extent of its operation, not a
+spatial enclosure. A concrete attribution must justify which activities instantiate
+that relation, distinguish joint resolution from interacting organizations, and
+establish how activity maintains constitutive organization while changing its
+continuation conditions. Neither causal coupling nor organizational maintenance
+alone establishes a UEF. These are requirements on physical application of the
+supplied account, not an additional mechanism left to complete the theory.
 
-Successor-support non-factorization is no longer a necessary condition of present unity or UEF qualification. Singleton or product support alone does not exclude a qualifying regime, and non-product support alone does not establish one. The remaining UEF conditions above are retained; the incomplete formulation is not sufficient for attribution.
+Successor-support non-factorization is not a necessary condition of present
+unity or UEF qualification. Singleton or product support alone does not
+exclude a qualifying regime, and non-product support alone does not establish
+one. Qualification requires all four UEF conditions; the present-organization
+description alone is insufficient for concrete attribution.
+
+No minimum anatomical scale, cognitive capacity, complexity, or number of
+differentiated aspects is imposed by this definition. Physical simplicity
+neither establishes nor excludes qualification. All four conditions retain
+their force; the distribution of qualifying operations remains open.
 
 A UEF is not a component, module, workspace, or substance.
 
@@ -296,7 +305,18 @@ It includes:
 
 ### Qualia
 
-Differences in the organization of intrinsic constraint within a UEF.
+Qualitative differentiation within the constitutive physical activity of a UEF.
+
+Qualification requires intrinsic constraint together with the other UEF
+conditions. Qualitative differentiation concerns how the qualifying operation
+actually unfolds, including differences in its intrinsic constraint
+organization. An abstract constraint model need not capture its particular
+phenomenal character.
+
+Differentiated constitutive activity belongs to the one experience of the
+operation. It is not an independently existing experience, a product delivered
+to a subject, or a property added to the activity. External causes, supplied
+conditions, and measurements are not thereby constitutive activity.
 
 No additional phenomenal properties exist.
 
@@ -304,7 +324,7 @@ No additional phenomenal properties exist.
 
 * Valence - pleasant or unpleasant experiential character within a qualifying UEF.
   Its correspondence with particular physical organization is not fixed by
-  coherence, resolution or conflict alone.
+  coherence, resolution, or conflict alone.
 * Intensity - magnitude and coherence of intrinsic constraint
 * Urgency - rate of change of intrinsic constraint
 
@@ -354,12 +374,12 @@ Experience exists only within a bounded regime of coherent intrinsic constraint.
 ### Principle 4 - Temporal Continuity
 
 Experiential continuity requires ongoing produced and inherited operation
-under shared intrinsic constraint. The structural elaboration in
-*IER-continuity* preserves continuous owned closure, operational successor
-production, typed consequence inheritance, operation-mediated change, and
-unique two-sided continuation together. An embodied system or retained capacity
-can persist after an experiential token ends; later re-instantiation does not
-restore that numerical identity.
+under shared intrinsic constraint. [Continuity](IER-continuity.md) elaborates
+the joint requirements of
+continuous owned closure, operational successor production, typed consequence
+inheritance, operation-mediated change, and unique two-sided continuation.
+An embodied system or retained capacity can persist after an experiential
+token ends; later re-instantiation does not restore that numerical identity.
 
 ### Principle 5 - Categorical Onset
 
@@ -379,21 +399,33 @@ regime organization, not a ban on physical nesting, shared matter, environmental
 governance, or cross-scale process overlap.
 
 Lower- and higher-scale UEFs may coexist where each independently qualifies and
-their roles are coherent, as elaborated in *IER-multiscale-uefs*. Physical or
+their roles are coherent, as elaborated in
+[Multiscale UEFs](https://github.com/mlehotay/ier/blob/main/IER/IER-multiscale-uefs.md). Physical or
 process parthood does not entail phenomenal containment, shared first-person
 access, content inheritance, or subject fusion. No anatomical scale is
 privileged and no actual cellular or organism-level UEF is certified here.
 
-### Principle 7 - Qualia as Structure
+### Principle 7 - Qualitative Differentiation
 
-Qualitative differences are differences in intrinsic constraint organization.
+Qualitative differences are differences in the constitutive physical activity
+of a qualifying UEF.
+
+Variation within a continuing operation need not change its regime type,
+constitutive membership, or the support of its admissible futures. Neither
+coarse structural equivalence nor matching selected frontier relations
+establishes phenomenal equivalence. A qualitative comparison requires a
+justified correspondence to the relevant differentiated activity.
+
+This principle does not imply that every physical difference yields a distinct
+phenomenal quality. It does not decide whether a complete relational account
+exhausts the intrinsic nature of physical activity.
 
 ### Principle 8 - Affect and Intensity
 
 Within a UEF:
 
 * valence belongs to the actual qualifying operation; a proposed correspondence
-  to resolution, escalation or conflict requires independent justification
+  to resolution, escalation, or conflict requires independent justification
 * urgency tracks rate of change
 * intensity tracks magnitude and coherence
 
@@ -444,8 +476,11 @@ Processes may enter or leave the UEF dynamically, modulating content without alt
 7. $\Delta \text{participation} \Rightarrow \Delta \text{experiential content}$
 8. Participation modulation does not by itself imply subject change;
    continued numerical identity remains governed by the full continuity relation.
-9. $\text{qualitative difference} \Rightarrow \text{constraint-organization difference}$
-10. No valence verdict follows from coherence, resolution or conflict alone
+9. $\text{qualitative difference} \Rightarrow \text{constitutive physical difference}$
+   within the relevant qualifying operation or comparison of qualifying
+   operations. The converse is not licensed; equality of selected structural
+   descriptions does not establish qualitative equivalence.
+10. No valence verdict follows from coherence, resolution, or conflict alone
     without a justified correspondence to the relevant differentiated operation.
 11. $\text{constraint magnitude} \Rightarrow \text{intensity};\ \text{constraint rate} \Rightarrow \text{urgency}$
 12. Loss of coherent intrinsic-constraint operation implies experiential
@@ -455,9 +490,9 @@ Processes may enter or leave the UEF dynamically, modulating content without alt
     moral harm. Geometry change alone does not establish damage.
 14. $\text{UEF with resolution capacity} \Rightarrow \text{locus of responsibility}$
 
-## Ethical Commitments (v10.11.5)
+## Ethical Commitments
 
-The ethical consequences of Informational Experiential Realism follow necessarily from the identity claim:
+The ethical commitments follow necessarily from experiential identity:
 
 > Experience is identical to the operation of a physical system as a Unified Experiential Field (UEF).
 
@@ -508,7 +543,9 @@ Experiential moral harm exists only where experience exists, because it is defin
 
 IER defines and constrains experiential moral harm only.
 
-IER does not claim that experiential moral harm exhausts moral harm, nor does it theorize, rank, or adjudicate non-experiential forms of moral violation, including but not limited to:
+IER does not claim to exhaust moral harm through its experiential definition.
+It does not theorize, rank, or adjudicate non-experiential forms of moral
+violation, including:
 
 * social or relational harm
 * economic harm
@@ -516,7 +553,8 @@ IER does not claim that experiential moral harm exhausts moral harm, nor does it
 
 Nothing in this specification implies that the absence of experiential moral harm renders an action morally permissible, justified, or insignificant.
 
-Extended analysis of the forms, mechanisms, and examples of experiential moral harm is provided in *IER harm* (explanatory, non-normative).
+[Harm](https://github.com/mlehotay/ier/blob/main/IER/IER-harm.md) provides non-normative analysis of the forms, mechanisms,
+and examples of experiential moral harm.
 
 ### E4 - Responsibility Scales; Standing Does Not
 
@@ -573,7 +611,7 @@ All further moral reasoning requires principles not contained in this specificat
 
 ## Normative Closure
 
-IER v10.12.0 introduces no primitives beyond:
+IER introduces no primitives beyond:
 
 * physical systems
 * intrinsic constraint
@@ -583,7 +621,9 @@ All informational, agential, qualitative, and ethical notions are derived.
 
 ## Interpretive Compression
 
-Experience may be described as a physical regime in which intrinsic constraint is globally unavoidable, internally borne, temporally continuous, and self-sustaining, producing a system-relative world organized by structured tension.
+Experience is a physical regime of globally unavoidable, internally borne,
+temporally continuous, self-sustaining intrinsic constraint. Its operation
+constitutes a system-relative world organized by structured tension.
 
 This restatement introduces no additional criteria and is equivalent to the definition of a Unified Experiential Field above.
 

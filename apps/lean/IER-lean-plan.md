@@ -104,7 +104,7 @@ experience, identity or unity.
 ## Scope and source baseline
 
 The development repository's `data/file-sets.yml` registry and
-`data/paper-01-core-scope.txt` manifest own membership. These files, the `_work/`
+`data/core-theory-scope.txt` manifest own membership. These files, the `_work/`
 records and the example sources named below are development references, not
 included in this public Lean export. Resolve membership in the development
 repository with:
@@ -113,10 +113,12 @@ repository with:
 make file-set FILE_SET=core-theory
 ```
 
-On 22 November this resolves to 33 articles, but the author identifies the
-selection as out of date. The
-core membership work in `_work/v10.12-objectives.md`, section 2,
-must be completed before freezing formalization coverage. Preliminary work on
+On 4 December the author approved the 40-file constitutive theory selection,
+independently of Paper 01. The development record
+`traceability/core-theory-selection.md` preserves its scope, evidence and
+remaining alignment obligations under `todo-227`. Freeze formalization coverage
+against that explicit member list and a source snapshot; membership approval
+does not certify the members or their combined account. Preliminary work on
 the preserved proof and individual relations can proceed meanwhile.
 
 Record the revised member list, repository revision and source hashes when

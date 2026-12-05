@@ -87,7 +87,7 @@ how that activity continues, changes, and relates to the world.
    it is. Uncertainty about which beings have experience calls for care suited
    to the case.
 
-![IER overview: ordinary physical operation, experiential identity, relational dynamics, explanatory reach, and ethical consequences](../figures/IER-tldr.svg)
+![IER overview: ordinary physical operation, experiential identity, relational dynamics, explanatory reach, and ethical consequences](../figures/theory/IER-tldr.svg)
 
 ## Non-Goals and Assessment
 

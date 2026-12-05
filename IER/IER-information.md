@@ -194,7 +194,7 @@ It simply identifies the portion of admissible continuation that has become unav
 
 Intrinsic closure is clarified in *IER intrinsic-closure*.
 
-Present unity concerns one self-updating organization whose constituent activities jointly transform the conditions of their own continuation. Its constitutive boundary and physical criterion remain incomplete.
+Present unity concerns one self-updating organization whose constituent activities jointly transform the conditions of their own continuation. Membership defines its constitutive boundary; concrete physical instantiation requires independent evidence.
 
 Intrinsic closure is not identical to information.
 

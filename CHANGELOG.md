@@ -5,10 +5,30 @@ source selection. Entries group updates within each version series; routine
 edits and individual commits are omitted. Dates identify recorded source-era
 boundaries or explicitly identified public milestones.
 
-## v10.12.4 - Discovery integration in progress
+## v10.12.5 - Completed qualitative account and theoretical completion
+
+Development era opened 2 December 2026 after the accepted v10.12.4 discovery
+closeout. The source citation records `10.12.5` with era date `2026-12-02`;
+this identifies the source project, not a new book edition or GitHub Release.
+
+- Adopts the Specification's qualitative-differentiation amendment and completes
+  the minimal-experience integration: felt character is actual differentiated
+  constitutive continuation, without a later receiver or act making it felt.
+- Installs Relational Aspects, Dynamic Slack, and Diachronic Participation in
+  the canonical corpus, with coordinated source and registry maintenance,
+  a stipulated gate illustration, and bounded thermostat model comparisons.
+  Canonical adoption and public export selection have distinct scopes.
+- Adds the public [Theoretical Completion](IER/IER-theoretical-completion.md)
+  orientation: the theoretical account is supplied, while physical applications,
+  particular qualitative identifications, and critical evaluation continue.
+- Updates current repository reading routes and citation metadata. Historical
+  certifications, published editions, and individual source revisions retain
+  their recorded identities.
+
+## v10.12.4 - Discovery integration
 
 Development era opened 27 November 2026, following the discovery-focused
-v10.12.3 era. The citation version now records that opening date; this entry
+v10.12.3 era. The citation version at that stage recorded the opening date; this entry
 is source-project history, not a new book edition or GitHub Release.
 
 - Carries forward work on relational slack and saturation, constitutive
@@ -19,9 +39,10 @@ is source-project history, not a new book edition or GitHub Release.
 - Updates the public reading routes to distinguish current integration from
   the mechanism programme completed on 17 November.
 
-Combined formulation, consumer propagation, alignment, empirical qualification
-and particular qualitative correspondences remain open. This navigation update
-does not certify the current corpus or announce a completed integration.
+At the era opening, combined formulation, consumer propagation, and alignment
+were in progress. The author accepted the bounded discovery closeout before
+v10.12.5 opened. Concrete physical attribution and particular qualitative
+identifications are separate from that completed integration.
 
 ## v10.12.3 - Unity refactor and mechanism formulation
 

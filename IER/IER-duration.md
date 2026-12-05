@@ -92,6 +92,6 @@ Music, conversational rhythm, ritual and narrative pacing can physically affect 
 
 Organization can be compared at perceptual, action and narrative scales. These are no fixed universal hierarchy and no measured threshold of subjecthood. A felt interval cannot prove continuous closure or unique produced-and-inherited token continuation.
 
-## Summary and Remaining Burden
+## Summary and Further Investigation
 
 Registration and reconstruction provide a possible account of duration differences, while activity and boundary counts alone are insufficient. Establishing a quantitative or qualitative correspondence, comparing alternative timing models and testing cases remain research work. No empirical result is admitted here simply because the account uses physical vocabulary.

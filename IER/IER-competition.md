@@ -259,21 +259,21 @@ release elsewhere may remain reachable. Current ratification concerns
 post-foreclosure stabilization; competition introduces no additional
 commitment stage or selector.
 
-## Explanatory Contribution and Open Burdens
+## Explanatory Contribution and Research Questions
 
 The hypothesis makes internal competition a possible expression of unity:
 activities constrain one another because their conditions of continuation are
 organized together. It permits differentiated and conflicting activity within
 one qualifying field without a further assembly operation.
 
-The physical distinction between constitutive competition and access
-dependence among separately continuing activities remains incomplete. The
+Applying the distinction between constitutive competition and access
+dependence among separately continuing activities requires case-specific evidence. The
 account also leaves open whether competition is universally necessary for
 qualifying unity, which physical mechanisms realize the proposed relation,
 and whether the correspondence explains more than a change of vocabulary.
 Neither shared scarcity nor successful coordination establishes experiential
 identity. The hypothesis does not discharge the qualification, boundary,
-maintenance, or continuity burdens retained by [Unity](IER-unity.md).
+maintenance, or continuity relations required by [Unity](IER-unity.md).
 
 ## Intermission — Structural Fact
 

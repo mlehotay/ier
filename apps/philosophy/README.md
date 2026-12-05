@@ -12,6 +12,13 @@ Source and literature review status is stated in each document.
 These materials explain and assess IER. The
 [Specification](../../IER/IER-specification.md) governs the theory's criteria.
 
+## Current formulation — v10.12.5
+
+The repository era opened 2 December 2026 after the accepted discovery closeout.
+The minimal-experience adoption and theoretical-completion reconciliation are
+delivered; particular applications and physical attributions retain their own
+evidence.
+
 ## Where to begin
 
 For philosophical context, use [IER in Philosophical Context: A Reading Map](IER-philosophy-of-mind-curriculum.md),
@@ -25,7 +32,7 @@ The account uses a persistence-first order: identify the continuing physical
 operation, then explain experiential unity through identity with that operation.
 Its physical proposal is that qualification and individuation also determine
 constitutive scope and ownership boundary, without an additional unity
-condition. The physical adequacy of those conditions remains open. The entire
+condition. Particular physical attributions require independent evidence. The entire
 sedimented substrate is not automatically the operation's constitutive scope.
 The account promises neither phenomenal assembly nor a universal qualitative
 decoder or consciousness certification.
@@ -36,14 +43,17 @@ qualification. Shannon state descriptions alone establish neither tension nor
 its absence. The proposed distinction is not an entropy threshold or a
 categorical exclusion of computation.
 
-The v10.12.2 development era opened on 15 November 2026 without new
-theoretical commitments. The v10.12.1 source era closed with its bounded formulation and historical
-explanation accepted. GoL physical membership and qualification remain
-unfinished; source-era closure supplies no experiential attribution.
+The earlier v10.12.1 source era closed with its bounded formulation and
+historical explanation accepted. Later mechanism work and the v10.12.4
+integration also closed at their recorded scopes. Particular GoL physical
+qualification requires evidence; source-era closure supplies no experiential
+attribution.
 
 Read [Experiential Unity](../../IER/IER-unity.md) for the canonical distinctions
-among phenomenal, experiential and regime unity, and the incomplete physical
+among phenomenal, experiential and regime unity, and the supplied physical
 formulation under the Specification.
+[Theoretical Completion](../../IER/IER-theoretical-completion.md) explains
+concrete attribution and continuing research.
 
 | Document | What it offers |
 | --- | --- |

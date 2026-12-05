@@ -135,7 +135,7 @@ sufficiency test for experience.
 IER identifies experience with the operation of a physical system as a
 Unified Experiential Field (UEF).
 
-A qualifying UEF operation must be independently physically individuated. Present unity targets a joint self-updating organization, whose physical criterion remains incomplete. Support factorization alone supplies neither disunity nor a pathway of independent resolution; non-product support supplies neither unity nor ownership or experience.
+A qualifying UEF operation must be independently physically individuated. Present unity targets a joint self-updating organization, whose concrete physical instantiation requires independent justification. Support factorization alone supplies neither disunity nor a pathway of independent resolution; non-product support supplies neither unity nor ownership or experience.
 
 Ownership asks where the relevant restriction is non-externalizably borne. Constitutive membership requires contribution, global bearing, joint resolution, diachronic uptake, and common physical typing together. Temporal identity requires all five `Adj_dia` clauses: continuous owned closure, operational successor production, typed consequence inheritance, operation-mediated change, and unique successor and predecessor.
 

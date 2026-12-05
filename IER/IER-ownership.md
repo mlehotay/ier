@@ -53,7 +53,7 @@ or provide privileged access to external truth.
 
 ## Core Relation: Where the Restriction Is Borne
 
-The present-unity premise is physically incomplete. The relations below retain their separate obligations; they do not fill that gap by referring to an already unified operation. Successor-support non-factorization is no longer a necessary unity or continuity condition.
+The present-unity relation requires independent physical justification in each application. The relations below retain their separate conditions; an attribution cannot establish them by referring to an already unified operation. Successor-support non-factorization is no longer a necessary unity or continuity condition.
 
 Ownership is non-externalizable bearing and resolution of globally binding
 restriction within the operation. It is operation-relative, not a possession,
@@ -63,7 +63,7 @@ this is not ownership conferred by a report or an observer's classification.
 
 State the candidate boundary, variables, grain, interval, operative restriction,
 and interventions before assessing the relation. Present unity concerns the organization jointly transforming continuation conditions;
-its physical criterion is incomplete. A successor-support comparison establishes
+its concrete physical instantiation requires independent justification. A successor-support comparison establishes
 neither unity nor ownership, membership, continuity or experience. Those remain separate physical relations.
 
 The distinction can be expressed through a conditional boundary comparison.

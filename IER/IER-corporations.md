@@ -53,7 +53,7 @@ A collective corporate candidate with an actual independence-preserving resoluti
 
 In this article, experiential subjecthood means a qualifying UEF operation under IER's identity proposal. Legal personhood is a separate juridical category. No inference about rights, duties or practical accountability follows merely from choosing the experiential vocabulary.
 
-The full physical qualification is not a checklist of high integration, internal cost and unchanging regime organization. Present organization with an incomplete physical criterion, non-externalizable ownership, all five constitutive membership conditions and produced-and-inherited continuity retain distinct scopes. Qualifying operation can change its matter, boundary and local organizational regime.
+The full physical qualification is not a checklist of high integration, internal cost and unchanging regime organization. Present organization with concrete physical attribution requiring independent evidence, non-externalizable ownership, all five constitutive membership conditions and produced-and-inherited continuity retain distinct scopes. Qualifying operation can change its matter, boundary and local organizational regime.
 
 ## The Corporate Candidate and Its Boundary
 

@@ -60,7 +60,7 @@ A failed candidate at one scope does not exclude independently qualifying operat
 
 ## Failure Mode I — Factorable Outgoing Support
 
-[Intrinsic Closure](IER-intrinsic-closure.md) now concerns present organization with an incomplete physical criterion. The former all-partitions non-product requirement is withdrawn. A factorable partition does not by itself establish disunity; weak coupling, low correlation and a modular description likewise do not establish the constitutive boundary.
+[Intrinsic Closure](IER-intrinsic-closure.md) now concerns present organization with concrete physical attribution requiring independent evidence. The former all-partitions non-product requirement is withdrawn. A factorable partition does not by itself establish disunity; weak coupling, low correlation and a modular description likewise do not establish the constitutive boundary.
 
 This failure mode is an invalid inference, not a demonstrated failure of the candidate.
 

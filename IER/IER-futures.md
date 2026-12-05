@@ -40,7 +40,7 @@ ier:
 
 ## Status, Scope, and Authority
 
-The physical criterion for present unity is incomplete. Successor-support factorization, singleton cardinality and causal coupling alone establish neither a constitutive unity verdict nor UEF qualification. Support and transition mathematics used here retain their stated descriptive meaning.
+Concrete physical attribution of present unity requires independent evidence. Successor-support factorization, singleton cardinality and causal coupling alone establish neither a constitutive unity verdict nor UEF qualification. Support and transition mathematics used here retain their stated descriptive meaning.
 
 Experiential structure confers no epistemic authority about mind-independent reality.
 
@@ -418,7 +418,7 @@ Lawful continuation need not contain a fresh collapse, welding, propagation, or 
 
 ## Appendix A - Future Types and Conditional History
 
-![Future types and conditional history](../figures/future-types-and-conditional-history.svg)
+![Future types and conditional history](../figures/theory/future-types-and-conditional-history.svg)
 
 Plans and imagination are cognitive organizations, not further physical
 successor sets. Their content can misdescribe reachability; their current

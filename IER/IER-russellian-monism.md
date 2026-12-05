@@ -103,7 +103,7 @@ reality from the fact that its physical explanations use relational descriptions
 Strawson's intrinsic nature concerns categorical or qualitative being.
 IER intrinsic constraint concerns physically borne restrictions on the
 continuation of an operation. IER intrinsic closure specifies a synchronic
-present-organization relation at a physically justified scope; its criterion remains incomplete.
+present-organization relation at a physically justified scope; its concrete attribution requires independent evidence.
 
 The latter two do not disclose the former. Nor does the adjective “intrinsic”
 convert a relation into privileged acquaintance with ultimate constitution.
@@ -257,9 +257,11 @@ physical monism and rejection of additional nonphysical causal domains.
 
 ## Internal Burdens and External Disagreement
 
-IER still owes worked physical instantiation, operational individuation,
-qualitative correspondence, empirical attribution, and an abductive defense
-of identity. Those obligations can be pursued within its accepted ontology.
+Worked physical instantiation, operational individuation, particular
+qualitative correspondence, empirical attribution, and comparison of the
+abductive identity argument remain legitimate research within the accepted
+ontology. They assess and apply the supplied theoretical account; they are
+not all unfinished central explanations.
 
 Three demands must remain distinct: explaining the physical organization of
 an operation, warranting its identification with experience, and establishing

@@ -93,7 +93,7 @@ Integration, feedback, recurrence, complexity, information processing, computati
 
 The central structural question is whether relevant constraint remains independently resolvable or has become globally unavoidable within one continuing physical operation.
 
-The physical formulation of present unity is incomplete. It concerns one self-updating organization whose constituent activities jointly transform the conditions of their own continuation. Successor-support non-factorization is no longer its necessary condition; a product or singleton support alone supplies no disunity verdict. Candidate scope, grain and comparisons need independent justification. See [Intrinsic Closure](https://github.com/mlehotay/ier/blob/main/IER/IER-intrinsic-closure.md).
+The formulation of present unity supplies a constitutive account; concrete attribution requires independent physical evidence. It concerns one self-updating organization whose constituent activities jointly transform the conditions of their own continuation. Successor-support non-factorization is no longer its necessary condition; a product or singleton support alone supplies no disunity verdict. Candidate scope, grain and comparisons need independent justification. See [Intrinsic Closure](https://github.com/mlehotay/ier/blob/main/IER/IER-intrinsic-closure.md).
 
 ## Constraint, Information, and Slack
 
@@ -277,7 +277,7 @@ Qualification and qualitative correspondence answer separate questions.
 
 IER treats familiar features of experience as consequences or explanatory aspects of the same continuing physical operation:
 
-- unity — constraint is borne by one present organization whose physical individuation remains open;
+- unity — constraint is borne by one present organization whose concrete physical individuation requires independent evidence;
 - ownership — constraint and resolution cannot be externalized from that organization;
 - continuity — successive stages belong to one self-producing history-bearing process;
 - temporality — sedimented history and admissible continuation meet at an active frontier;

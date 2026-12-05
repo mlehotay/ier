@@ -60,14 +60,15 @@ neither intrinsic closure nor subjecthood.
 
 Present unity consists in one self-updating organization whose constituent activities jointly transform the conditions of their own continuation.
 
-This is an incomplete physical formulation, not a necessary-and-sufficient
-test. The full membership relation states what constitutive inclusion requires;
-a UEF's boundary is the constitutive extent of its operation, not a spatial
-enclosure. The remaining physical burden is to justify which activities
-instantiate that relation, distinguish joint resolution from interacting
-organizations, and explain the relation between changing continuation conditions
-and maintaining constitutive organization. Neither causal coupling nor
-organizational maintenance alone establishes a UEF.
+This states the constitutive organization; it is not a necessary-and-sufficient
+attribution test. The full membership relation states what constitutive inclusion
+requires; a UEF's boundary is the constitutive extent of its operation, not a
+spatial enclosure. A concrete attribution must justify which activities instantiate
+that relation, distinguish joint resolution from interacting organizations, and
+establish how activity maintains constitutive organization while changing its
+continuation conditions. Neither causal coupling nor organizational maintenance
+alone establishes a UEF. These are requirements on physical application of the
+supplied account, not an additional mechanism left to complete the theory.
 
 A common description, feedback circuit or support-recombination comparison does not identify a constitutive whole. A singleton successor support factorizes regardless of productive dependence; it supplies no disunity verdict. The rest of UEF qualification remains independently required.
 

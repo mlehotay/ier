@@ -27,7 +27,7 @@ independent ontological primitive.
 | Source | Role and status |
 | --- | --- |
 | [Specification](../../IER/IER-specification.md) | Normative authority; its commitments prevail over this exposition. |
-| [Intrinsic closure](../../IER/IER-intrinsic-closure.md) | Present-organization formulation; necessary support non-factorization withdrawn, replacement physical criterion incomplete. |
+| [Intrinsic closure](../../IER/IER-intrinsic-closure.md) | Present-organization formulation; necessary support non-factorization withdrawn, concrete attribution requires independent evidence. |
 | [Unity](../../IER/IER-unity.md) | Persistence-first account retaining unity's physical work within qualification and individuation; experiential oneness follows under identity. |
 | [Processes](../../IER/IER-processes.md) | Implemented five-clause constitutive membership. |
 | [Continuity](../../IER/IER-continuity.md) | Implemented five-condition stage relation and token cessation. |
@@ -299,9 +299,10 @@ The account remains compatible in principle with deterministic, stochastic, quan
 The [intrinsic-closure owner](../../IER/IER-intrinsic-closure.md) describes
 present unity as one self-updating organization whose constituent activities
 jointly transform the conditions of their own continuation. Synchronic closure
-names the intended joint organization under intrinsic constraint. This is an
-incomplete physical formulation: its constitutive boundary, joint resolution,
-and relation to organizational maintenance remain open.
+names the intended joint organization under intrinsic constraint. The membership relation
+defines constitutive extent. A concrete application must independently justify
+joint resolution and the relation between changing continuation conditions
+and maintained constitutive organization.
 
 The v10.12.0 correction withdrew successor-support non-factorization as a
 necessary unity condition. A singleton `A(s)` factorizes regardless of the
@@ -447,7 +448,7 @@ The relation among the terms is:
 
 | Concept | Metaphysical role |
 | --- | --- |
-| Synchronic intrinsic closure | Intended joint present organization under intrinsic constraint; physical criterion incomplete |
+| Synchronic intrinsic closure | Intended joint present organization under intrinsic constraint; concrete attribution requires evidence |
 | Ownership | The scope of the operation within which the frontier is borne and resolved |
 | Bilateral participation | The process-relative condition of belonging to that ownership scope |
 | Embodiment | How and where the burden and cost of closure are physically realized |
@@ -624,8 +625,8 @@ These are consequences of the proposed identity and boundary relations. They are
 ## What is complete and what remains open
 
 This exposition states an identity commitment, retained physical relations and
-conditional consequences. The replacement physical unity formulation remains
-incomplete; a completed historical review does not close that question.
+conditional consequences. The supplied physical unity formulation requires independent evidence in
+concrete applications; a historical review does not establish those instances.
 Conditional on a UEF, it states:
 
 - what the experience is;
@@ -724,7 +725,7 @@ No downstream article should use an effect at one level as an unargued criterion
 
 ## Final compression
 
-> General organizational membership and persistence are the proposed common relations investigated through GoL; intrinsic constraint and full UEF qualification remain further physical questions. One qualifying continuing physical operation is the total experience and its subject. The identity proposal requires no additional experiential product or bearer; its unity account requires no assembly of antecedent experiences. Contents differentiate that same occurrence. Unity's physical work concerns the activity, maintained organization, joint scope, owned resolution and produced and inherited continuation through which the operation is qualified and individuated. The physical proposal is that these conditions also determine its constitutive scope and ownership boundary. The positive task is to specify and test those conditions and develop defeasible warrant for the identification. Their physical adequacy remains open. Physical incompleteness does not reinstate a production bridge, phenomenal bond, detector or universal qualitative decoder.
+> General organizational membership and persistence are the proposed common relations investigated through GoL; intrinsic constraint and full UEF qualification remain further physical questions. One qualifying continuing physical operation is the total experience and its subject. The identity proposal requires no additional experiential product or bearer; its unity account requires no assembly of antecedent experiences. Contents differentiate that same occurrence. Unity's physical work concerns the activity, maintained organization, joint scope, owned resolution and produced and inherited continuation through which the operation is qualified and individuated. The physical proposal is that these conditions also determine its constitutive scope and ownership boundary. The conditions are specified; their concrete application requires physical evidence, and the identity argument remains defeasible. Continuing investigation does not reinstate a production bridge, phenomenal bond, detector or universal qualitative decoder.
 
 ## Established lineages and contribution
 

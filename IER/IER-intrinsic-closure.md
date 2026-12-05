@@ -35,14 +35,14 @@ ier:
 
 # Intrinsic Closure
 
-## Present Organization and Its Open Physical Criterion
+## Present Organization and Concrete Physical Attribution
 
 **Informational Experiential Realism (IER v10.12.4)**\
 *T2 · Structural Clarification · Non-Normative · Canon-Constrained*
 
 ## Reader Notice
 
-Present unity concerns the organization producing continuation. Successor-support non-factorization is no longer its necessary condition or its formal definition. The replacement physical criterion remains incomplete; support mathematics alone supplies no unity or disunity verdict.
+Present unity concerns the organization producing continuation. Successor-support non-factorization is no longer its necessary condition or its formal definition. Concrete application of the retained organization relation requires independent evidence; support mathematics alone supplies no unity or disunity verdict.
 
 ## Status, Scope, and Authority
 
@@ -69,14 +69,15 @@ Present unity consists in one self-updating organization whose constituent activ
 
 Synchronic intrinsic closure names the intended joint physical organization of present continuation under intrinsic constraint, rather than the product structure of possible outgoing results. Current physical conditions enable activity; that activity changes conditions governing further activity over a non-zero interval.
 
-This is an incomplete physical formulation, not a necessary-and-sufficient
-test. The full membership relation states what constitutive inclusion requires;
-a UEF's boundary is the constitutive extent of its operation, not a spatial
-enclosure. The remaining physical burden is to justify which activities
-instantiate that relation, distinguish joint resolution from interacting
-organizations, and explain the relation between changing continuation conditions
-and maintaining constitutive organization. Neither causal coupling nor
-organizational maintenance alone establishes a UEF.
+This states the constitutive organization; it is not a necessary-and-sufficient
+attribution test. The full membership relation states what constitutive inclusion
+requires; a UEF's boundary is the constitutive extent of its operation, not a
+spatial enclosure. A concrete attribution must justify which activities instantiate
+that relation, distinguish joint resolution from interacting organizations, and
+establish how activity maintains constitutive organization while changing its
+continuation conditions. Neither causal coupling nor organizational maintenance
+alone establishes a UEF. These are requirements on physical application of the
+supplied account, not an additional mechanism left to complete the theory.
 
 Candidate scope, physical variables, grain, interval, operative restriction and admissible comparisons must be declared independently of the desired verdict. These are investigation declarations, not a universal attribution tuple. Their declaration does not establish unity. Whether resistance to every meaningful partition is a justified additional requirement remains unresolved.
 
@@ -86,7 +87,7 @@ The following support comparisons retain their mathematical meaning. They are no
 
 $$ A(s)=\{s'\in S\mid(s,s')\in R\}. $$
 
-The incomplete physical account is not a promise of a future unity diagnostic.
+The supplied physical account does not promise a future unity diagnostic.
 Unity follows under the identity proposal, which is not diagnosable; calling
 an operation one organization is already a unity claim. Specified production,
 access, compatibility, interface and maintenance relations can be investigated
@@ -231,7 +232,7 @@ interventions; it does not classify the organization producing it.
 
 A support comparison establishes which recombinations of projected successors are admitted at the declared frontier and grain. It does not establish present unity or disunity.
 
-The incomplete formulation of present organization also does not establish:
+The formulation of present organization alone also does not establish:
 
 - that the provisional candidate is the correct ownership scope;
 - that every process inside the candidate is a constitutive member;
@@ -240,13 +241,13 @@ The incomplete formulation of present organization also does not establish:
 - that the operation is a UEF or experiential; or
 - that the same result holds at another grain, scale, regime or intervention family.
 
-Repeating local dependence findings does not supply the unresolved physical criterion, successor production, typed inheritance or numerical identity.
+Repeating local dependence findings does not supply the required physical organization, successor production, typed inheritance or numerical identity.
 
 ## Ownership After Synchronic Closure
 
 Ownership asks where a restriction is non-externalizably borne and resolved. This is distinct from the present-organization question and cannot be derived from product or non-product successor support.
 
-External matter, energy, forcing, perturbation and support need not defeat a candidate organization or become constitutive members. Conversely, reciprocal influence and indispensable support do not establish membership. A responsive interface reproducing removed dynamics is not automatically independent resolution. The general physical distinction remains to be specified without assuming the operation it is meant to identify.
+External matter, energy, forcing, perturbation and support need not defeat a candidate organization or become constitutive members. Conversely, reciprocal influence and indispensable support do not establish membership. A responsive interface reproducing removed dynamics is not automatically independent resolution. The full membership relation specifies the constitutive distinction; concrete applications must establish it without assuming the operation they are meant to identify.
 
 ## Diachronic Closure
 
@@ -309,7 +310,7 @@ does not bridge the failed adjacency.
 
 ## Relation to a Unified Experiential Field
 
-Present organization is part of the intended physical account of a UEF, whose complete qualification still requires the Specification, ownership, constitutive membership, continuity and the identity proposal. The revised local criterion remains open; no abstract controller, chemical example, organism or artificial system is certified by this formulation.
+Present organization is part of the intended physical account of a UEF, whose complete qualification still requires the Specification, ownership, constitutive membership, continuity and the identity proposal. Concrete application of the stated relations requires independent evidence; no abstract controller, chemical example, organism or artificial system is certified by this formulation.
 
 Self-updating activity does not imply self-sustenance, saturation, non-externalizable bearing, numerical persistence or experience. The identity proposal is not a deduction from either a support equation or generic feedback.
 
@@ -317,14 +318,15 @@ Self-updating activity does not imply self-sustenance, saturation, non-externali
 
 Present unity consists in one self-updating organization whose constituent activities jointly transform the conditions of their own continuation.
 
-This is an incomplete physical formulation, not a necessary-and-sufficient
-test. The full membership relation states what constitutive inclusion requires;
-a UEF's boundary is the constitutive extent of its operation, not a spatial
-enclosure. The remaining physical burden is to justify which activities
-instantiate that relation, distinguish joint resolution from interacting
-organizations, and explain the relation between changing continuation conditions
-and maintaining constitutive organization. Neither causal coupling nor
-organizational maintenance alone establishes a UEF.
+This states the constitutive organization; it is not a necessary-and-sufficient
+attribution test. The full membership relation states what constitutive inclusion
+requires; a UEF's boundary is the constitutive extent of its operation, not a
+spatial enclosure. A concrete attribution must justify which activities instantiate
+that relation, distinguish joint resolution from interacting organizations, and
+establish how activity maintains constitutive organization while changing its
+continuation conditions. Neither causal coupling nor organizational maintenance
+alone establishes a UEF. These are requirements on physical application of the
+supplied account, not an additional mechanism left to complete the theory.
 
 Same-fibre support mathematics is retained as support mathematics, with no necessary or sufficient unity verdict. Diachronic closure separately concerns production and inheritance under the full continuity relation. Closure under consequence synthesizes those relations; it does not complete their missing physical individuation.
 

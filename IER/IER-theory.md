@@ -119,7 +119,7 @@ Numerical token identity requires independently individuated stages satisfying c
 
 ## Unity Without Aggregation
 
-Unity under the relation account concerns one self-updating organization whose activities jointly transform continuation conditions. Membership defines constitutive extent; identifying its physical realization and justifying the present organization remain incomplete. Unity is not produced by summing local subjects or synchronizing selected descriptions.
+Unity under the relation account concerns one self-updating organization whose activities jointly transform continuation conditions. Membership defines constitutive extent; identifying its physical realization requires independently justified application of the stated relations. Unity is not produced by summing local subjects or synchronizing selected descriptions.
 
 Physical participants are not presumed to be smaller experiences. Independently qualifying nested or overlapping UEFs remain possible, but each requires its own full qualification; their coexistence does not entail a summed subject or incompatible ownership of the same typed resolution.
 
