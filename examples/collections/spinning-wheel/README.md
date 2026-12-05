@@ -15,7 +15,7 @@ as a Unified Experiential Field (UEF).
    and differential coupling in a Scotch-tension wheel. It distinguishes
    productive differences in motion, local accommodation, and failure of the
    selected operation.
-2. [The spinning wheel and the cosmic tapestry](spinning-wheel-cosmic-tapestry.md)
+2. [The spinning wheel and the cosmic tapestry](cosmic-tapestry.md)
    develops an informal metaphor for a continuing subject, its experience, and
    its history. Its magical qualification and qualitative correspondences are
    speculative stipulations.

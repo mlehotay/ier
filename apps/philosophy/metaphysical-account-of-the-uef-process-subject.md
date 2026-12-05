@@ -641,7 +641,7 @@ Conditional on a UEF, it states:
 - what follows immediately from those commitments.
 
 Remaining work follows the theoretical burdens and scope boundary
-(`_work/theoretical-burdens.md` in the development repository):
+(`_work/theory/theoretical-burdens.md` in the development repository):
 
 - use GoL to specify the proposed general membership and boundary relation,
   distinguish intrinsic from supplied resolution, and reconcile the result with
