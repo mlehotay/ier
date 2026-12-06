@@ -7,7 +7,7 @@ Authority: non-canonical; canon-constrained
 
 This document explains experience, subject, unity, ownership, membership and
 continuity using the persistence-first order in the maintained core argument,
-`traceability/claims-summary.md` (development repository). It follows the
+`traceability/summaries/claims-summary.md` (development repository). It follows the
 current canonical formulation, retained in the accepted v10.12.5 core: GoL investigates general organizational
 relations, while intrinsic constraint and full UEF
 qualification remain further physical questions. The accepted mechanism

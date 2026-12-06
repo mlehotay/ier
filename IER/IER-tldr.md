@@ -9,7 +9,7 @@ ier:
   - guardrails_and_orientation
   category: reader_orientation
   filename: IER-tldr.md
-  version: 10.12.3
+  version: 10.12.5
   requires:
     hard:
     - IER-specification
@@ -35,7 +35,7 @@ ier:
 
 ## Physical Identity and the Relational Framework
 
-**Informational Experiential Realism (IER v10.12.3)**\
+**Informational Experiential Realism (IER v10.12.5)**\
 *T4 · Orientation · Non-Normative · Canon-Constrained*
 
 ## Status, Scope, and Authority

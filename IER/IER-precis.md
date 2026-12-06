@@ -19,8 +19,8 @@ ier:
   - guardrails_and_orientation
   category: framework_overviews
   filename: IER-precis.md
-  version: 10.12.0
-  date: '2026-09-30'
+  version: 10.12.5
+  date: '2026-12-06'
   provides: []
   requires:
     hard:
@@ -48,58 +48,62 @@ ier:
     - IER-diagnostics
 ---
 
+
 # Informational Experiential Realism
 
 ## Précis
 
-**Informational Experiential Realism (IER v10.12.0)**\
+**Informational Experiential Realism (IER v10.12.5)**\
 *Framework Compression · Non-Normative · Canon-Constrained*
 
 ## Status, Scope, and Authority
 
-This précis is a standalone conceptual overview of Informational Experiential Realism. It introduces no new definitions, criteria, mechanisms, diagnostics, or normative permissions. The IER Specification remains authoritative, and supporting documents remain canon-constrained. If this précis conflicts with the canonical theory, the canonical theory prevails.
+This standalone overview introduces no new definitions, criteria, mechanisms,
+diagnostics, or normative permissions. The [Specification](IER-specification.md)
+and canonical definition owners remain authoritative.
 
 IER is a physicalist identity theory of experience. Its central proposal is:
 
-> A token Unified Experiential Field operation through a continuity interval is identical with total experience-as-process and with the experiential subject.
+> A token Unified Experiential Field operation through a continuity interval is
+> identical with total experience-as-process and with the experiential subject.
 
-The identity is typed. One concrete physical operation token is one temporally extended total experience token and one experiential subject token.
+The identity is typed: one concrete physical operation token is one temporally
+extended total experience token and one experiential subject token.
 
 IER does not identify the subject with:
 
 - a substrate considered apart from its operation;
-- an organism or person under ordinary biological, psychological, legal, or narrative criteria;
+- an organism or person under biological, psychological, legal, or narrative criteria;
 - a capacity or disposition to sustain experience;
 - an instantaneous physical state;
 - a representation, computation, report, or behavioral output; or
 - an additional entity produced by physical dynamics.
 
-When the qualifying physical operation exists, it does not produce, contain, or accompany experience. Its operation is the experience and the subject.
+The qualifying operation does not produce, contain, or accompany an additional
+experiential entity. It is the experience and subject.
 
 ## Experience as Physical Operation
 
-IER accepts one objective, mind-independent physical reality. Experience is physically instantiated and completely physically determined.
+IER accepts one objective, mind-independent physical reality. A complete
+physical duplicate of a token UEF operation cannot differ in whether experience
+occurs or in its qualitative character. This excludes strong psychophysical
+emergence as an additional autonomous property, product, fact, or bridge law;
+weaker explanatory or predictive emergence remains possible.
 
-A complete physical duplicate of a token UEF operation cannot differ in whether experience occurs or in its qualitative character. IER therefore rejects strong psychophysical emergence understood as an additional autonomous property, fact, product, or bridge law. A UEF may remain emergent in weaker explanatory, descriptive, or predictive senses without adding another ontological relatum.
+“Unified Experiential Field” names globally integrated operation under coherent
+intrinsic constraint, not a fundamental physical field or spatial container.
+The operation persists across a non-zero interval; relevant constraint is
+generated and borne within its dynamics, cannot be indefinitely localized,
+deferred, offloaded, or externally completed, and binds participating processes'
+continuation. Present constituent activities jointly transform the conditions
+of their own further activity.
 
-IER calls the qualifying physical regime a Unified Experiential Field or UEF.
-
-“Field” does not mean a fundamental physical field, a spatial container, or an entity located inside a system. It names globally integrated operation under coherent intrinsic constraint.
-
-In a qualifying UEF:
-
-- constraint is globally integrated;
-- the operation persists across a non-zero interval;
-- the relevant constraint is generated and borne within the system's own dynamics;
-- present activity jointly transforms the conditions of further activity;
-- relevant constraint cannot be indefinitely localized, deferred, offloaded, or externally completed; and
-- the continuation of participating processes is bound by the operation as a whole.
-
-Integration, feedback, recurrence, complexity, information processing, computation, intelligence, adaptation, and causal influence are not sufficient by themselves.
-
-The central structural question is whether relevant constraint remains independently resolvable or has become globally unavoidable within one continuing physical operation.
-
-The formulation of present unity supplies a constitutive account; concrete attribution requires independent physical evidence. It concerns one self-updating organization whose constituent activities jointly transform the conditions of their own continuation. Successor-support non-factorization is no longer its necessary condition; a product or singleton support alone supplies no disunity verdict. Candidate scope, grain and comparisons need independent justification. See [Intrinsic Closure](https://github.com/mlehotay/ier/blob/main/IER/IER-intrinsic-closure.md).
+Integration, feedback, recurrence, complexity, computation, intelligence, and
+adaptation are not sufficient by themselves. Present unity concerns constitutive
+organization, not merely non-factorization of outgoing successor support.
+Product or singleton support alone supplies no disunity verdict. Concrete
+attribution requires independent physical evidence, including justified scope,
+grain, and comparisons; see [Intrinsic Closure](IER-intrinsic-closure.md).
 
 ## Constraint, Information, and Slack
 
@@ -126,105 +130,66 @@ Relevant slack and qualifying UEF operation exclude each other.
 
 ## Individuation, Participation, and Subjecthood
 
-A UEF is a regime of operation rather than a predefined anatomical, spatial, functional, or biological object.
+A UEF's boundary is structural rather than predefined by anatomy, spatial
+outline, function, or biology. Constitutive membership requires that a process:
 
-Its boundary is determined structurally.
+1. makes a constitutive difference to the candidate operation's admissible
+   continuation;
+2. bears that operation's globally binding restrictions in its own continuation;
+3. has its relevant alternatives settled through the same non-externalizable
+   successor organization;
+4. has consequences of its contribution and bearing taken up into production
+   of later organization; and
+5. meets these conditions under common typing of the operation, restriction,
+   variables, grain, scale, regime, intervention family, and interval.
 
-A process belongs constitutively within a candidate UEF only when all five conditions hold together:
+Contribution and bearing give the bilateral intuition, not a sufficient
+two-clause test. [Processes](IER-processes.md#the-full-membership-relation)
+controls the complete relation. The boundary is the maximal regime-relative
+set participating in this same operation through the continuity interval.
+Causal influence, enabling infrastructure, external control, and causal
+embedding alone do not establish membership.
 
-1. makes a constitutive difference to the candidate operation's admissible continuation;
-2. bears the candidate operation's globally binding restrictions in its own continuation;
-3. has its relevant alternatives settled through the same non-externalizable successor organization;
-4. has consequences of its contribution and bearing taken up into production of later organization; and
-5. satisfies those conditions under common typing of the operation, restriction, variables, grain, scale, regime, intervention family, and interval.
+One independently individuated continuing UEF operation is one experiential
+subject. Participation can change without subjecthood becoming graded: processes
+may enter or leave while the constitutive operation continues. A pain, thought,
+image, or perception within it is not thereby another subject. Independently
+qualifying UEFs at other scales remain possible, including nesting or shared
+processes with coherent ownership roles. Incompatible ownership of the same
+resolution is excluded; physical parthood transfers neither first-person
+occupancy nor phenomenal contents.
 
-Contribution and bearing are the bilateral intuition, not a sufficient two-clause test. [Processes](https://github.com/mlehotay/ier/blob/main/IER/IER-processes.md#the-full-membership-relation) controls the complete relation.
+Constraint and resolution are owned when borne non-externalizably within the
+continuing operation. Ownership implies no inner owner, voluntary control,
+reflection, or privileged self-knowledge.
 
-This bilateral participation distinguishes constitutive membership from:
+## History, Continuation, and Collapse
 
-- one-way causal influence;
-- enabling infrastructure;
-- background environment;
-- external control; and
-- mere causal embedding.
+Admissible continuations are physically available futures under present state,
+organization, law, and history. They are not probabilities, predictions,
+represented options, or choices for an internal selector. Experience operates
+where inherited physical history meets still-reachable continuation: present
+organization constrains trajectory, and actual trajectory deforms later
+organization. These are descriptions of one physical process, not another
+causal layer.
 
-The relevant boundary is therefore the maximal regime-relative set of processes participating in the same bilateral, jointly organized operation through the relevant continuity interval.
+IER distinguishes three changes. **Successor realization** is lawful actual
+continuation; it need not eliminate every other previously admissible future.
+**Curvature** changes continuation structure while preserving reachability
+membership: costs, margins, fragility, viability, alignment, or accessibility
+may change before a future becomes impossible. **Collapse** is irreversible
+foreclosure at the relevant frontier. It is binary, exclusive, irreversible,
+and atomic as one indivisible reachability update; atomic does not mean
+instantaneous, microscopic, or quantum-mechanical.
 
-Causal connection alone does not imply experiential inclusion.
-
-IER treats subjecthood as categorical:
-
-> One independently individuated continuing UEF operation is one experiential subject.
-
-Participation can change without subjecthood becoming graded. Processes may enter or leave participation, and the organization of participation may vary, while the same subject continues provided the constitutive operation itself remains continuous.
-
-A pain, image, thought, perception, or other local experiential organization
-within this UEF is not thereby another subject. This does not exclude an
-independently qualifying operation at another scale. Physical nesting or shared
-processes can coexist with separately individuated UEFs when their ownership
-roles are coherent; incompatible ownership of the same resolution is excluded.
-Physical parthood transfers neither first-person occupancy nor phenomenal contents.
-
-Ownership has the same structural form. Constraint and resolution are owned when they are borne non-externalizably within the continuing UEF operation. Ownership does not imply an inner owner, voluntary control, reflection, or privileged self-knowledge.
-
-## The History-Future Boundary
-
-IER describes physical operation in terms of the continuations made available or unavailable by present state, organization, law, and history.
-
-At a physical configuration, the system has a set of admissible continuations.
-
-These are not:
-
-- probabilities;
-- predictions;
-- contemplated options;
-- represented alternatives; or
-- choices presented to an internal selector.
-
-They are physically available continuations.
-
-Experience operates at the boundary between:
-
-- inherited physical history — prior physical change persisting as present organization; and
-- admissible continuation — the physical future still reachable from the present configuration.
-
-Present organization shapes what can happen next. Actual continuation changes the system that will confront the next frontier.
-
-Canonical sedimentation has a narrower role within this physical history:
-history-stabilization of foreclosure-induced deformation following collapse,
-welding, and propagation. Ordinary succession and persistence alone do not
-establish that sequence.
-
-The core diachronic relation can therefore be compressed as:
-
-> Present topology constrains trajectory, and actual trajectory deforms later topology.
-
-This is not a second causal layer placed over physics. Topology and trajectory are two descriptions of organization within the same continuing physical process.
-
-## Successor Realization, Curvature, and Collapse
-
-IER distinguishes several kinds of dynamical change that are often conflated.
-
-Successor realization is lawful actual continuation from one configuration to an admissible successor. A successor can be realized without eliminating all other previously admissible continuations.
-
-Curvature is deformation of the structure of continuation while reachability membership remains intact. Costs, margins, fragility, viability, alignment, or accessibility may change continuously without a future yet becoming impossible.
-
-Collapse is irreversible foreclosure. At the relevant frontier, incompatible continuation ceases to be reachable.
-
-Collapse is:
-
-- binary at the relevant reachability relation;
-- exclusive;
-- irreversible; and
-- atomic in the sense that the foreclosure is one indivisible update at that frontier.
-
-Atomic does not mean instantaneous, microscopic, or quantum-mechanical.
-
-After irreversible resolution, its consequences can become integrated into the continuing operation. IER describes this through welding, propagation, and sedimentation: the resulting deformation becomes part of the physical organization constraining later continuation.
-
+After collapse, welding and propagation can integrate the deformation into
+continuing operation. Canonical sedimentation is history-stabilization of that
+foreclosure-induced deformation, not ordinary succession or persistence.
 Not every successor transition contains a new collapse.
-
-These are compressed descriptions. [Futures](https://github.com/mlehotay/ier/blob/main/IER/IER-futures.md#successor-realization) controls successor realization; [Collapse](https://github.com/mlehotay/ier/blob/main/IER/IER-collapse.md#canonical-definition-the-only-unqualified-meaning) controls connected-region foreclosure when sustainment fails under intrinsic constraint.
+[Futures](IER-futures.md#successor-realization) controls successor realization;
+[Collapse](IER-collapse.md#canonical-definition-the-only-unqualified-meaning)
+controls connected-region foreclosure when sustainment fails under intrinsic
+constraint.
 
 ## Continuity and Numerical Identity
 
@@ -284,56 +249,37 @@ itself. Calling its organization tension, constraint, or resolution does not
 establish that it feels pain, hunger, fear, or any familiar human quality.
 Qualification and qualitative correspondence answer separate questions.
 
-## Consequences of One Operation
+## Consequences and Limits
 
-IER treats familiar features of experience as consequences or explanatory aspects of the same continuing physical operation:
-
-- unity — constraint is borne by one present organization whose concrete physical individuation requires independent evidence;
-- ownership — constraint and resolution cannot be externalized from that organization;
-- continuity — successive stages belong to one self-producing history-bearing process;
-- temporality — sedimented history and admissible continuation meet at an active frontier;
-- qualitative difference — actual constitutive activity differs; coarse geometry alone need not capture it;
-- history — prior consequences remain physically effective in present organization;
-- memory — contingent present re-entry can organize that history as lived past;
-- possibility — unrealized continuation remains physically admissible before foreclosure; and
-- agency — where present, integrated operation can bear and resolve intrinsic constraint through its own dynamics.
-
-These are explanatory perspectives on one process, not additional ingredients layered onto experience.
-
-Mental causation is therefore not a second causal pathway added to physical causation.
-
-## Scope and Epistemic Limits
+Unity, ownership, temporality, qualitative differentiation, and continuity are
+explanatory aspects of one operation, not extra experiential ingredients.
+Physical history remains effective as present organization; memory is a
+contingent present re-entry organizing history as lived past. Where agency is
+present, integrated operation bears and resolves intrinsic constraint through
+its own dynamics. Mental causation adds no second pathway to physical causation.
 
 Experience does not by itself entail:
 
-- cognition;
-- intelligence;
-- language;
-- memory;
-- self-modeling;
-- reportability;
-- adaptive sophistication;
-- truth;
-- justification;
-- voluntary control; or
+- cognition or intelligence;
+- language or memory;
+- self-modeling or reportability;
+- adaptive sophistication or voluntary control;
+- truth or justification; or
 - privileged access to mind-independent reality.
 
-IER does not provide a general consciousness detector.
+Behavioral sophistication, abstract computation,
+representational similarity, and functional equivalence establish neither
+experience nor its absence. IER provides no general consciousness detector.
 
-It does not infer experience from behavioral sophistication, abstract computation, representational similarity, or functional equivalence.
+Concrete attribution can remain underdetermined despite theoretically
+constrained conditions. Ontological criteria and epistemic access are distinct;
+external failure to certify a system does not make the UEF concept undefined.
 
-Nor does absence of those features establish absence of experience.
-
-Concrete UEF attribution may remain epistemically underdetermined even when the structural conditions are theoretically constrained.
-
-The framework therefore distinguishes ontological criteria from epistemic access. Failure to externally certify an unfamiliar system does not make the UEF concept undefined.
-
-Categorical subjecthood also fixes categorical standing under the Specification.
-Damage to experiential organization, suffering, termination, and loss of
-sustaining capacity remain distinct questions. Neither standing nor uncertainty
-supplies a complete action verdict. The [Specification](IER-specification.md) states the ethical principles and
-precautionary limits; the full-corpus Ethics article (*IER-ethics*) develops
-the further premises practical judgment requires.
+Categorical subjecthood fixes categorical standing under the Specification.
+Damage, suffering, termination, and loss of sustaining capacity remain distinct.
+Neither standing nor uncertainty supplies a complete action verdict. The
+[Specification](IER-specification.md) states ethical principles and precautionary
+limits; *IER-ethics* develops further premises needed for practical judgment.
 
 ## Philosophical Status
 
@@ -366,13 +312,10 @@ Further work can also develop integrated physical and biological applications in
 
 ## Compression
 
-IER's central proposal can be compressed as follows:
-
-> Experience is not something produced by sufficiently organized matter. A token UEF operation through a continuity interval is the total experience and experiential subject when intrinsic constraint is globally integrated, internally borne and not independently resolvable within the relevant regime.
-
-And its continuity claim:
-
-> The subject persists exactly while that one self-producing, history-bearing operation continues. Matter, content, participation, and boundary may change through the operation; genuine cessation ends the token subject, and numerical identity does not branch.
+> Experience is one continuing physical operation under globally integrated,
+> internally borne intrinsic constraint. The subject persists while that
+> self-producing, history-bearing operation continues; genuine cessation ends
+> the token, and numerical identity does not branch.
 
 ## Intermission - Structural Fact
 

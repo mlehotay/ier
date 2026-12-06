@@ -20,8 +20,8 @@ ier:
 
 ## A Physical Analogy for Continuing Drive, Load-Bearing, Reversible Deformation, and Ongoing Operation
 
-**Informational Experiential Realism (IER v10.11.6)**\
-**Date:** 16 October 2026\
+**Informational Experiential Realism (IER v10.12.5)**\
+**Date:** 6 December 2026\
 *Tier-2 · Explanatory · Illustrative · Non-Normative · Canon-Constrained*
 
 ## Status, Scope, and Authority

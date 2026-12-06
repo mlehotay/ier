@@ -17,15 +17,16 @@ ier:
   - guardrails_and_orientation
   category: reading_guides
   filename: IER-philosophy-of-mind-curriculum.md
-  version: 10.11.6
-  date: 2026-10-16
+  version: 10.12.5
+  date: 2026-12-06
 ---
 
 # IER in Philosophical Context: A Reading Map
 
 ## Identity, Individuation, Organization and Objections
 
-**Informational Experiential Realism (IER v10.11.6)**\
+**Informational Experiential Realism (IER v10.12.5)**\
+**Date:** 6 December 2026\
 *T4 · Orientation · Non-Normative · Canon-Constrained*
 
 ## Purpose and Use
