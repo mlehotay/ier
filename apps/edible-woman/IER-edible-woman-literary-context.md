@@ -57,7 +57,7 @@ It is not a claim that literary scholars have agreed on one official meaning. It
 - oversimplifications that should not be presented as scholarly consensus;
 - the explanatory claims introduced or sharpened by the IER application.
 
-The novel remains the primary authority for what happens in the text. Scholarship supplies arguments about the significance, organization, and historical meaning of those events. The factual chronology used here is controlled by the [claims ledger](edible-woman-claims-ledger.md). The IER comparison uses the article’s [current premises and literary limits](IER-edible-woman.md#current-ier-premises-and-literary-limits); textual continuity and practical authorship are not physical attribution tests.
+The novel remains the primary authority for what happens in the text. Scholarship supplies arguments about the significance, organization, and historical meaning of those events. The factual chronology used here is controlled by the [claims ledger](edible-woman-claims-ledger.md). The IER comparison uses the article’s [current premises and literary limits](IER-edible-woman.md#current-ier-premises-and-literary-limits); textual continuity and practical authorship are not physical attribution tests. Its wider-concept account states the meanings applied here without treating agreement with IER as verification of the literary interpretation.
 
 ## 1. Is There an Accepted Interpretation?
 

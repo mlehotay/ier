@@ -1,9 +1,12 @@
 ---
 ier:
   aligned_with:
-  - certification: 10.12.5-core-theory
+  - certification: 10.12.5-core-theory-r2
     reviewed_on: '2026-12-05'
-    review: 0fb364ab2f317eb9e12dd7408589983f3ad23cdf:traceability/reviews/core-theory-10.12.5-annotations.md#member-causation
+    review: df9aa54a1eee461a81844ea3f22746886d4e76bc:traceability/reviews/core-theory-10.12.5-current-annotations.md#member-2
+  - certification: 10.12.5-public-repo-canon
+    reviewed_on: '2026-12-05'
+    review: df9aa54a1eee461a81844ea3f22746886d4e76bc:traceability/reviews/public-repo-canon-10.12.5-current-annotations.md#member-6
   tier: T2
   role: ELABORATION
   status: canonical

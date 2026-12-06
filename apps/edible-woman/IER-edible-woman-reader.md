@@ -138,6 +138,14 @@ This lets the article ask questions that are slightly different from “What doe
 
 This emphasis on continuation is the bridge between IER’s ontology and its literary application.
 
+Here “available,” “impossible” and “refusal” first describe the depicted practical
+organization. They do not measure physical successor exclusion or prove refusal
+proper. The main article’s [current premises and wider concepts](IER-edible-woman.md#current-ier-premises-and-literary-limits)
+retain all four UEF conditions, independent ownership and the full membership
+and continuity relations. Present organization is jointly self-updating;
+successor-support factorization is not a unity test. Marian’s subjecthood is a
+fictional stipulation, not an inference from pronouns, symptoms or action.
+
 ## 3. Translating the Article’s Vocabulary
 
 The terms below are best read as precise questions about organization, not as names for hidden faculties.

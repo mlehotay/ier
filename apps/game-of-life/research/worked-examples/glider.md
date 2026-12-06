@@ -74,9 +74,11 @@ to pause, then `n` to step. Startup begins running, so restart if you miss
 generation 0. Keep terminal geometry fixed: resize changes the actual world.
 
 The existing `make test-unit TEST_CASE=glider-translation` checks recurrence,
-translation and per-tick counts using the implementation. Arbitrary cell edits
-and provenance recording remain proposed features. The intervention results
-above can be checked from their separate starting fixtures.
+translation and per-tick counts using the implementation. Arbitrary interactive
+cell edits remain absent. The separate fixed-world recorder preserves native
+steps and external installs; see the [recorder contract](../persistence-statistics-plan.md).
+The interactive intervention results above use separate starting fixtures,
+which do not themselves record an edit during the original trajectory.
 
 ## Next comparisons
 
@@ -84,7 +86,7 @@ Erase-and-redraw can preserve every subsequent grid while changing how the
 checkpoint was produced. A glider–still-life collision can produce cells with
 neighbors from both incoming patterns. Neither outgoing shape nor contribution
 counts alone decides ownership or token continuation. The
-[research overview](../README.md#proposed-sequence-of-investigations)
+[research overview](../README.md#examples-and-apparatus)
 separates those follow-up questions from this reconstructed example.
 
 Source: `2-gol-chat.md` and `Game-of-Life-Machine.md` from the original

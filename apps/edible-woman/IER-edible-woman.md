@@ -99,9 +99,14 @@ Neither a pronoun, a food refusal, a dream nor a depicted act establishes the
 physical organization required by IER's identity proposal.
 
 [Intrinsic Closure](../../IER/IER-intrinsic-closure.md)
-requires non-factorization across an exhaustive family of physically meaningful
-partitions, with all local projections drawn from the same outgoing successor
-fibre at an independently declared boundary, grain and interval.
+describes one self-updating organization whose constituent activities jointly
+transform the conditions of their own continuation. This is not a support-
+factorization test: product and non-product successor supports supply neither
+unity nor disunity, and non-factorization is not a necessary UEF condition.
+The [Specification](../../IER/IER-specification.md) still requires global
+integration, temporal continuity, self-sustenance and coherent intrinsic
+constraint. Neither a literary pattern nor generic feedback establishes that
+physical organization.
 [Ownership](../../IER/IER-ownership.md)
 then asks where the inseparable burden is internally borne and cannot be
 externalized through an independence-preserving resolver. Social influence,
@@ -131,6 +136,27 @@ flexibility remain distinct from physical successor exclusion. Canonical
 narrowing preserves reachability while changing its organization; canonical
 collapse requires independently justified irreversible foreclosure. The novel's
 depicted food aversion does not establish either physical event by itself.
+
+### Wider concepts used in the reading
+
+These bounded descriptions state the additional theory premises needed by the
+literary interpretation. The development sources named below retain their own
+standing and review limits; not all are included in the public export. They do not turn the
+novel's depicted events into measurements of physical qualification.
+
+| Concept and development owners | Use in this article | Limit on the literary inference |
+| --- | --- | --- |
+| Situation / affordance — `IER-situations.md`, `IER-affordances.md` | Integrated organization of participation, interpretation, bias and locally admissible continuation within an environment. | Depicted inability and social difficulty do not establish physical exclusion of a successor. |
+| Interpretation / salience / dominance — `IER-interpretation.md`, `IER-salience.md`, `IER-situation-and-experience-dominance.md` | An explanatory organization can stabilize and recruit participation across changing situations. | A recurring relation is not an extra agent or an independently demonstrated mechanism. |
+| Autonomia / self-model / narrative self — `IER-autonomia.md`, `IER-self-model.md`, `IER-narrative-self.md` | Autonomia concerns autonomic constraint becoming experientially dominant; self-model and narrative organization concern coordination within the stipulated subject. | Bodily activity alone is not autonomia. Third-person narration and bodily protest do not establish another subject or token cessation. |
+| Refusal / disengagement / transfer — `IER-refusal.md`, `IER-disengagement.md` | Owned non-entry or release is distinct from mere non-realization; a governing organization can continue across changed activity and domains. | Food aversion alone proves no owned foreclosure. Behavioural substitution adds a proposed positional reversal and remains a local bridge hypothesis. |
+| Model / representation — `IER-models-and-situations.md`, `IER-representation.md` | Selected relations can be preserved in a material construction and used to project consequence within a situation. | The cake preserves a consumption relation, not Marian's subjecthood or complete organization. |
+| Trajectory authorship / reorganizability — `IER-trajectory-authorship.md`, `IER-reorganizability.md` | Authorship concerns owned organization across continuation; organization may change enough to permit other activity. | A depicted act does not independently establish physical ownership, complete recovery or an irreversible collapse lineage. |
+| Empathy / harm / ethical constraint — `IER-empathy.md`, `IER-harm.md`, `IER-ethical-constraint.md` | Reproduced vulnerability can reorganize one's own participation; experiential harm concerns damage within a qualifying UEF. | Biological livingness does not establish experience, all consumption as experiential harm, or an absolute preservation rule. |
+
+Each application below is conditional on these meanings and the fictional
+subject stipulation. The [claims ledger](edible-woman-claims-ledger.md) keeps
+the textual, interpretive and theory-application warrants separate.
 
 ## Abstract
 

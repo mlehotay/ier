@@ -4,6 +4,14 @@ Status: draft reconstruction protocol; not preregistered\
 Authority: non-canonical\
 Date: 2026-11-13
 
+Current-use note — 6 December 2026: the readiness and proposed-apparatus
+statements below preserve this original draft's context. Fixed-world recording,
+whole-board measurements and event/production records have since been
+implemented; see the [current relation reference](../relations.md) and
+[recorder contract](../persistence-statistics-plan.md). This is not a claim
+that the original draft became preregistered, or that later apparatus/evidence
+establishes full membership, ownership or subject continuity.
+
 ## Bounded question and readiness
 
 For the specified glider and toad, can their measured recurrence coexist with

@@ -338,9 +338,9 @@ It merely moves the problem from substance individuation to process individuatio
 
 IER therefore asks:
 
-> **Where is intrinsic constraint borne as one non-factorizable, temporally continuous physical regime?**
+> **Which continuing physical organization jointly transforms its continuation conditions, where is its constraint borne and resolved, and which activities constitute it?**
 
-[Intrinsic Closure](../../IER/IER-intrinsic-closure.md) assesses outgoing support across an independently fixed exhaustive meaningful partition family using projections from the same global fibre. [Ownership](../../IER/IER-ownership.md) concerns non-externalizable bearing and resolution of that restriction, including ordinary continuation without fresh foreclosure. Anatomy, probability covariance and irreversible traversal alone do not establish either relation.
+[Intrinsic Closure](../../IER/IER-intrinsic-closure.md) describes joint self-updating organization. Product and non-product successor supports concern possible recombinations; neither determines unity or disunity, and non-factorization is not a necessary UEF condition. [Ownership](../../IER/IER-ownership.md) concerns non-externalizable bearing and resolution of that restriction, including ordinary continuation without fresh foreclosure. Anatomy, probability covariance and irreversible traversal alone do not establish either relation.
 
 Informational slack supplies an exclusion principle. If the relevant restriction has an actual independence-preserving local, deferred or external resolution pathway at the same candidate, grain, interval and intervention context, that ownership scope fails. An irrelevant local freedom or enabling supply does not exclude another independently qualifying operation.
 
@@ -435,10 +435,10 @@ IIT has constructed one explicit solution to that problem.
 IER proposes a different basis:
 
 * globally intrinsic constraint;
-* non-factorizability;
+* independently justified joint self-updating organization;
 * non-externalizable ownership;
 * absence of relevant informational slack;
-* temporal continuity of one regime.
+* self-sustaining operation under coherent intrinsic constraint and the full continuity relation.
 
 IER therefore has a genuine formal research burden parallel to, but distinct from, IIT's exclusion problem:
 
@@ -570,17 +570,17 @@ Researchers can investigate independently typed candidate operations and test th
 
 A more disciplined research programme would ask how candidate physical boundaries behave under intervention.
 
-For a proposed system $\Sigma$ and a candidate partition into subsystems, the useful questions include:
+For a proposed system $\Sigma$, specify its activities, grain, interval and the comparisons needed by the particular question. A partition may help a bounded comparison; it is not a universal support-factorization gate. The useful questions include:
 
 ### Can relevant constraint remain local?
 
 A perturbation absorbed locally can motivate a decomposition hypothesis. To establish canonical slack, the independently resolved restriction and matching physical typing must be identified; one harmless perturbation does not prove that every relevant burden is localizable.
 
-Under IER, genuine localizability is incompatible with treating the larger system as one globally intrinsic UEF.
+Only an available independence-preserving pathway completing that same owned burden supplies the relevant informational slack. A participant may accommodate another variation within a continuing UEF; such relational accommodation does not establish independent resolution of the operation’s burden.
 
 ### Does resolution propagate globally?
 
-If locally introduced perturbations necessarily alter the admissible continuation of the entire candidate system, this constrains decomposition hypotheses.
+If a local intervention changes later admissible continuation elsewhere, trace its production, uptake and maintained conditions. A spread of effects constrains causal explanations but does not by itself show global bearing or joint non-externalizable resolution.
 
 It still does not prove experience.
 

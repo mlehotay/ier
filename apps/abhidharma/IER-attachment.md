@@ -22,7 +22,7 @@ The manual is used because it states unusually explicit relations among *lobha*,
 
 ## Current Physical and Comparative Scope
 
-The [current relation-stack explanation](IER-abhidharma.md#current-ier-premises) keeps independently typed support closure, ownership, all five membership conditions and all five produced-and-inherited continuity conditions separate. Mere causal sequence, co-arising or recurrent organization supplies none of them by itself. Ordinary continuation need not contain fresh collapse; numerical identity can end without a system-wide experiential gap. A traditional moment, an interpretive category and a subject token therefore remain different objects.
+The [current relation-stack explanation](IER-abhidharma.md#current-ier-premises) keeps independently justified present organization, ownership, all five membership conditions and all five produced-and-inherited continuity conditions separate. Mere causal sequence, co-arising or recurrent organization supplies none of them by itself. Ordinary continuation need not contain fresh collapse; numerical identity can end without a system-wide experiential gap. A traditional moment, an interpretive category and a subject token therefore remain different objects.
 
 The physical identity proposal is abductive and a posteriori. This comparison neither identifies a concrete UEF nor establishes qualitative correspondence, doctrinal truth or liberation from a physical geometry.
 
@@ -167,7 +167,7 @@ The earlier article moved too quickly from a vague English gloss to a particular
 | Attachment is coupling of future viability to an object | This includes many dependencies and commitments not classified together by the source |
 | Attachment is a repeatedly traversed trajectory | A trajectory is a realized sequence; recurrence requires an additional account of the organization that produces similar sequences |
 | Attachment is a deep or narrow attractor | No state variables, basin boundaries, recurrence conditions, or discriminating contrast were specified |
-| Attachment progressively narrows admissible futures | Many experiences narrow local reachability; narrowing alone does not identify *lobha*, *taṇhā*, *upādāna*, or *diṭṭhi* |
+| Attachment progressively narrows admissible futures | Practical narrowing and changing costs do not establish physical reachability loss; neither description alone identifies *lobha*, *taṇhā*, *upādāna*, or *diṭṭhi* |
 | Clinging occurs when alternatives remain possible but inaccessible | IER distinguishes physically admissible continuation from merely conceivable or abstract possibility; the sentence did not specify which alternatives belonged to which space |
 | Attachment persists because continuation is cheaper than reorganization | No physical cost function or comparison class was supplied, and a cost comparison does not establish a separate optimizer selecting continuations |
 | The object becomes part of an identity basin | Narrative or doctrinal organization around an object is not numerical identity of either a UEF or an embodied system |

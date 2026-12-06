@@ -23,6 +23,13 @@ ier:
     - IER-diachronic-freedom
     guardrails:
     - IER-canon
+  aligned_with:
+  - certification: 10.12.5-core-theory
+    reviewed_on: '2026-12-05'
+    review: 55458023b75725b5c1042da7b6eb119975e197e2:traceability/reviews/public-repo-canon-10.12.5.md#member-29
+  - certification: 10.12.5-public-repo-canon
+    reviewed_on: '2026-12-05'
+    review: df9aa54a1eee461a81844ea3f22746886d4e76bc:traceability/reviews/public-repo-canon-10.12.5-current-annotations.md#member-29
 ---
 
 # Gymnast
@@ -34,430 +41,215 @@ ier:
 
 ## Status, Scope, and Authority
 
-This document is explanatory only.
+This structural analogy distinguishes ongoing correction, a changing correction
+bound and actual loss of reachable landing configurations. It introduces no
+UEF criterion, selector, control law for an actual gymnast, clinical claim or
+new account of collapse. The Specification and canonical Math, Collapse,
+Ownership and Continuity owners retain their conditions.
 
-It:
-
-* introduces no new ontological primitives,
-* does not redefine collapse, traversal, propagation, or ownership,
-* does not introduce indeterminism or probabilistic branching,
-* does not soften atomic collapse discipline,
-* does not introduce a selector, controller, or decision mechanism.
-
-The Specification retains normative authority. The canonical owners of
-collapse, admissibility, margins, and continuity retain their respective
-authority. This analogy supplies no UEF or token-identity verdict.
-
-Purpose:
-
-To demonstrate how atomic collapse is fully compatible with continuous physical motion by analyzing a ballistic gymnast in terms of reachability margin.
-
-This article is a worked structural example. It introduces no new theory.
+Smooth physical motion can coexist with a binary reachability comparison.
+That compatibility does not establish that every jump contains canonical
+foreclosure or that every correction margin decreases monotonically.
 
 ## Orientation - Continuous Motion, Discrete Loss
 
-A gymnast leaps into the air.
+A gymnast can change body configuration during flight. In an ideal ballistic
+center-of-mass model without air resistance, internal rearrangement alone does
+not supply horizontal center-of-mass acceleration. Orientation, angular
+momentum, contact conditions and any external forces must therefore be specified
+before a claim about which landing configurations are reachable.
 
-From an external perspective:
-
-* Motion is smooth.
-* Trajectory evolves continuously.
-* There is no visible boundary crossing.
-* No discrete physical event appears to mark loss of alternatives.
-
-Yet:
-
-* Certain landing configurations are initially reachable.
-* At specific instants, some become physically unreachable.
-* Those alternatives are irreversibly lost.
-* The system continues along what remains possible.
-
-This example clarifies a core IER claim:
-
-Continuous deformation of reachability margin precedes atomic collapse.
+Different bodily configurations or corrections can motivate different landing
+families. Their availability is a question for a declared physical model, not
+an inference from imagining several outcomes. Losing a family requires showing
+that no permitted continuation reaches it, rather than observing a narrower
+range of motion or a smaller displayed margin.
 
 ## Initial Condition - Multiple Landing Families
 
-At takeoff:
+Stipulate a model in which several target families are initially reachable.
+Fix the candidate, variables, forces, interval, target conditions and permitted
+interventions. A family can concern position, orientation, velocity or a
+combination; those are different target sets.
 
-* The gymnast has angular momentum.
-* Body configuration is adjustable.
-* Corrections remain possible.
-* Multiple landing families are reachable.
-
-Examples include:
-
-* Slight over-rotation with upright recovery.
-* Under-rotation with correction.
-* Lateral adjustment to either side.
-* Small twist correction.
-
-Each landing family corresponds to a connected region of admissible continuation under intrinsic constraint.
-
-At this moment:
-
-* All such families have positive reachability margin.
-* None have been foreclosed.
-* Collapse has not occurred.
-
-Traversal is continuous. Geometry is graded.
+A connected family in a kinematic model is not automatically a connected region
+of canonical UEF admissibility. The relationship requires a justified physical
+mapping and the independent intrinsic-constraint and ownership premises.
+Neither the body's outline nor the landing label supplies them.
 
 ## Continuous Deformation of Reachability Margin
 
-As the gymnast rises and descends:
+Let time remaining to the declared impact be $\tau(t)=t_f-t$. It decreases
+along the stipulated flight. An upper bound on possible remaining correction
+can shrink with it. The correction still required for a particular target
+can also change, including decreasing after a successful adjustment.
 
-* Time-to-impact decreases.
-* Angular momentum is conserved.
-* Correction capacity narrows.
-* Switching costs increase.
+The descriptive scalar
 
-Let time-to-impact be $\tau(t) = t_f - t$, where $t_f$ is impact time.
+$$ m_i(s)=\frac{v_i}{v_i+c_i} $$
 
-For each admissible continuation $e_i$:
-
-$m_i(s) = \dfrac{v_i}{v_i + c_i}$.
-
-Here:
-
-* $v_i$ is the structural viability of landing family $e_i$,
-* $c_i$ is the switching cost required to redirect toward that family,
-* $m_i(s)$ is its directional reachability margin.
-
-As $\tau(t)$ decreases:
-
-* correction capacity decreases,
-* required corrective effort increases,
-* $c_i$ increases,
-* $m_i(s)$ decreases.
-
-This shrinkage is continuous.
-
-No collapse has yet occurred.
+requires nonnegative viability and cost and a positive denominator. It is not a
+universal measurement of actual corrective effort, target distance or physical
+reachability. A changing $m_i$ does not itself prove foreclosure. Even if a
+model stipulates increasing cost, that is an additional assumption, not a
+consequence of decreasing time alone.
 
 ## Corrective Activity and Diachronic Freedom
 
-The account need not place a chooser between the gymnast's changing condition
-and each correction. In a stipulated recurrent control case, bodily condition
-affects the ongoing response through present physical organization. Adjustment
-changes body configuration and available correction margins; the changed
-condition then affects further adjustment. Training and earlier activity matter
-where their effects remain physically effective in that organization.
+In a stipulated recurrent correction case, present bodily and environmental
+conditions affect ongoing activity through current organization. The activity
+changes the conditions of further response. Training can matter through its
+physically effective inherited consequences; another executive need not
+activate each response.
 
-If the operation independently qualifies as a continuing UEF, its owned
-time-extended trajectory formation is [Diachronic Freedom](IER-diachronic-freedom.md).
-The corrective activity is part of that process. Freedom is not a second
-mechanism causing the body to correct itself.
+Where the full UEF and numerical-continuity conditions independently hold,
+that owned trajectory formation is [Diachronic Freedom](IER-diachronic-freedom.md).
+Freedom describes the same physical activity under its ownership and temporal
+relations. It adds no force generating a second correction process.
 
-While the relevant landing families remain reachable, their geometry can
-change reversibly. [Curvature](IER-curvature.md) describes that shaping aspect.
-Choice proper occurs only where live multiplicity undergoes owned irreversible
-foreclosure. The actual correction and the later loss of a landing family must
-not be compressed into one instantaneous selection.
-
-The centrifugal-governor analogy in [Cybernetics](IER-cybernetics.md) locates the
-regulation: coupled physical activity changes the conditions of its own later
-activity. The gymnast's history-future boundary is where that continuation
-occurs. It is not a controller component. The analogy identifies a functional
-organization without establishing experiential ownership or requiring a
-separate executive. [Free Will](IER-free-will.md) explains the corresponding
-micro-adjustment account.
-
-[Ship Steering](IER-ship-steering.md) adds delayed redirection under inherited
-momentum: effective adjustment need not produce an immediate visible turn.
-[Skydiving](IER-skydiving.md) develops the complementary steering analogy.
-It places ongoing adjustment within inherited physical conditions and keeps
-touchdown distinct from conditional foreclosure and historical incorporation.
-
-The example's remaining modeling burden is concrete: specify the lawful
-corrective dynamics and physically permitted variations, establish which
-landing families are reachable, and show actual loss where claimed. The
-appendix stipulates a correction bound; it does not derive the organism's
-response or prove the existence of every earlier landing alternative. Full
-ownership and continuity remain separate physical assessments.
+[Curvature](IER-curvature.md) describes reversible shaping while relevant
+continuations remain reachable. Choice proper requires the additional event
+of owned irreversible foreclosure under live multiplicity. Neither every
+adjustment nor every realized successor supplies that event. [Free Will](IER-free-will.md),
+[Ship Steering](IER-ship-steering.md), [Skydiving](IER-skydiving.md) and
+[Cybernetics](IER-cybernetics.md) explain complementary correction and regulation
+comparisons without making functional control a UEF criterion.
 
 ## Directional Coupling
 
-Landing families are not independent.
+A change that helps one landing configuration can hinder another under a
+specified physical model. Body configuration can couple orientation, timing
+and contact conditions. There is no universal sign or magnitude for those
+relations without the actual dynamics.
 
-Examples:
-
-* Increasing leftward rotation reduces right-rotation correction capacity.
-* Tucking changes angular correction margins across families.
-* Body asymmetry couples lateral and rotational adjustments.
-
-Thus:
-
-* Reachability margins are anisotropic.
-* Margins are coupled.
-* Instability may develop across coordinated modes.
-
-The reachability margin matrix encodes:
-
-* directional margins on the diagonal,
-* coupling in the off-diagonal structure,
-* collective modes of vanishing reachability.
-
-An optional finite-matrix representation can describe coordinated margin
-deformation only under its declared physical interpretation. An eigenvalue
-approaching zero does not independently establish reachability loss or
-trigger collapse.
-
-This remains pre-collapse geometry.
+A finite matrix can describe selected directional margins and coupling under
+[Frontier Geometry](IER-frontier-geometry.md). Its diagonal and eigenstructure
+are representation-dependent. A zero mode neither removes a physical successor
+nor establishes loss of a target family. The physical target-set comparison
+must do that work independently.
 
 ## The Moment of Atomic Collapse
 
-At some instant:
+If a family becomes physically unreachable under the permitted future dynamics,
+its status is binary at the stated comparison: some permitted continuation
+reaches it, or none does. A continuously changing bound can cross that
+condition without a partially reachable member of the binary relation.
 
-* A landing family becomes physically impossible.
-* No body configuration can recover it.
-* No correction remains sufficient.
-* That region of admissible continuation becomes unreachable.
-
-Structurally:
-
-Its margin can approach the reachability boundary. Actual loss must be
-established from physical admissibility, not from the scalar alone.
-
-Collapse occurs.
-
-Collapse is:
-
-* atomic,
-* exclusive,
-* irreversible,
-* non-graded.
-
-There was no partial foreclosure.
-There was no gradual elimination.
-There was no micro-collapse.
-
-Continuous margin shrinkage preceded collapse.
-
-Collapse itself is discrete.
+Canonical collapse additionally requires atomic irreversible foreclosure of a
+connected region under intrinsic constraint at the operation-relative frontier.
+Its before/after supports must have common physical typing or a justified
+mapping. Kinematic target loss alone supplies none of the missing qualification
+premises. When those premises and the canonical event conditions are established,
+foreclosure, welding and propagation retain their distinct roles.
 
 ## Continuous Motion Does Not Imply Graded Collapse
 
-It may appear that because motion is continuous, foreclosure must also be gradual.
+A smooth trajectory can coexist with a categorical change in a justified
+reachability relation. Conversely, smooth motion does not force every chosen
+margin to vary smoothly or monotonically. Costs and geometry can change while
+support remains intact; an outcome can be realized without fresh foreclosure.
 
-IER rejects this inference.
+The example therefore separates continuous physical occurrence, the chosen
+margin encoding and the binary support comparison. It supplies no gradual
+canonical collapse, hidden threshold selector or compulsory irreversible event
+at every instant of motion.
 
-The correct structural separation is:
+## Ownership and Continuity
 
-* Continuous deformation of reachability margin.
-* Discrete reachability loss at collapse.
+Environmental contact, energetic cost and a ballistic trajectory do not
+establish where a relevant restriction is internally borne and resolved.
+External supply also does not by itself show that the restriction is offloaded.
+[Ownership](IER-ownership.md) and the full five-clause membership relation in
+[Processes](IER-processes.md) retain their independent physical questions.
 
-Continuous motion explains why margin shrinks smoothly.
-
-It does not imply graded collapse.
-
-A landing family is reachable until it is not.
-
-There is no intermediate state.
-
-## No Selector, No Decision
-
-Nothing chooses when a landing family becomes unreachable.
-
-There is:
-
-* no internal adjudicator,
-* no threshold decision mechanism,
-* no probabilistic selection,
-* no inner controller.
-
-Collapse occurs when sustaining multiple continuations becomes structurally unsustainable under intrinsic constraint.
-
-Ballistic physics suffices.
-
-No metaphysical gap is required.
-
-## Traversal Never Pauses
-
-Throughout the jump:
-
-* Traversal is continuous.
-* Reachability margin deforms.
-* Collapse may occur.
-* Welding integrates irreversible deformation.
-* Propagation reshapes downstream geometry.
-
-Nothing pauses at a decision moment.
-Nothing freezes for evaluation.
-Nothing steps outside constraint.
-
-Resolution unfolds continuously.
-
-## Ownership (If Experiential)
-
-If the gymnast constitutes a Unified Experiential Field:
-
-* All collapse at the history - future boundary is owned.
-* Narrowing of reachability margin is borne internally.
-* Environmental contact does not by itself establish external resolution.
-
-Agency does not require indeterminism, branching worlds, or exemption from physics.
-
-Ballistic narrowing remains owned deformation.
-
-Ownership concerns where the inseparable frontier burden is internally borne;
-it is not established by the ballistic trajectory or environmental contact.
-The example does not independently establish that ownership scope.
-
-## Continuity and Evidential Limit
-
-The gymnast illustrates continuous physical motion and conditional loss of
-reachable alternatives. It does not establish synchronic closure, ownership,
-constitutive membership, `Adj_dia`, or UEF presence. If the full continuity
-relation holds, the operation produces and inherits successive organizations
-while prior deformation conditions later admissibility. No fresh collapse is
-required at every instant of motion.
-
-The scalar margin uses the canonical ratio with non-negative viability and
-cost and a positive denominator. Its evolution does not determine foreclosure.
-The lateral-correction assumption in the appendix is a bounded illustrative
-model, not an empirical measurement or general airborne-control claim.
+If one qualifying token continues, [Continuity](IER-continuity.md) requires
+continuous owned closure, operational successor production, typed consequence
+inheritance, operation-mediated change and unique qualifying continuation in
+both temporal directions. One body completing a jump is no substitute for
+those conditions. Previously inherited organization can remain effective
+without a fresh collapse or complete pipeline at every successor.
 
 ## Generalization
 
-The ballistic case generalizes to:
+Speech, driving, conversational timing and habits can motivate the same
+questions: what remains reachable, what correction is still needed, and what
+physical evidence establishes loss? They do not automatically instantiate the
+same dynamics, decreasing margins, foreclosure or post-collapse sequence.
+Each application needs its own target sets, physical model and inference limits.
 
-* Speech utterances narrowing as syllables commit.
-* Motor corrections during driving.
-* Timing windows in conversation.
-* Habit execution under shrinking correction margin.
-* High-speed decisions under time pressure.
+## Appendix A - Ballistic Motion and an Auxiliary Correction Model
 
-In each case:
+### Projectile Motion
 
-* Reachability margin deforms continuously.
-* Some continuations become fragile, meaning low margin.
-* Collapse occurs atomically.
-* Welding integrates irreversible deformation.
-* Propagation reshapes future admissibility.
+For an uncontrolled point-mass model without air resistance,
 
-Continuous geometry. Discrete collapse.
+$$ \ddot{x}=0,\qquad \ddot{y}=-g. $$
+
+Then $x(t)=x_0+v_{x0}t$ and
+$y(t)=y_0+v_{y0}t-\tfrac12gt^2$. For $g>0$ and an initial height $y_0\geq0$
+with a later ground intersection, the positive impact time is
+
+$$ t_f=\frac{v_{y0}+\sqrt{v_{y0}^2+2gy_0}}{g}. $$
+
+These equations supply no lateral center-of-mass control. Body orientation
+or a different force model needs a separate account.
+
+### Correction Capacity (Upper Bound)
+
+For comparison, stipulate a different, idealized one-coordinate controlled
+model with an actual permitted external acceleration $|a_x|\leq a_{\max}$,
+where $a_{\max}>0$, and a fixed remaining horizon $\tau>0$. Measure correction
+relative to the inertial endpoint $x+v_x\tau$. Integration gives
+
+$$ |\Delta x|=\left|\int_0^\tau(\tau-u)a_x(u)\,du\right| \leq \tfrac12 a_{\max}\tau^2. $$
+
+This is an auxiliary control model, not an assertion that an airborne gymnast
+can produce that acceleration by internal movement. The bound concerns added
+displacement relative to the inertial endpoint, not total displacement.
+
+### A Target-Set Comparison
+
+With no further terminal-velocity or path restrictions, a target endpoint
+$x_*$ is attainable exactly when its residual demand
+$d=x_*-(x+v_x\tau)$ satisfies
+
+$$ |d|\leq \tfrac12a_{\max}\tau^2. $$
+
+Necessity follows from the bound. Sufficiency follows by choosing constant
+acceleration $a_x=2d/\tau^2$, which is permitted under the inequality. Extra
+physical restrictions would invalidate that sufficiency argument unless
+separately included. A family of endpoints is reachable if it intersects the
+resulting endpoint interval.
+
+If $a_{\max}=1$, a residual demand of $1$ is within the bound $2$ at
+$\tau=2$. If the model instead has $\tau=1$ and the same residual demand, it
+exceeds the bound $1/2$. That is a declared target comparison, not a universal
+physical moment of experiential collapse. At equality the endpoint remains
+attainable under the stipulated closed acceleration bound.
+
+Successful correction can reduce the residual demand: a later demand of
+$1/4$ remains attainable at $\tau=1$ despite the smaller bound. Thus decreasing
+remaining time alone proves neither increasing required correction nor
+monotonically falling margin. One must trace the actual state and target
+comparison, not substitute the bound's limit for physical family loss.
+
+### Relation to Canonical Foreclosure
+
+No particular zero of $v_i/(v_i+c_i)$ is needed for that kinematic result.
+A stipulated inverse-bound cost can illustrate a declining scalar, but it is
+not an empirically established effort law or an extraction rule from mechanics.
+Canonical foreclosure still requires its own same-domain support comparison,
+irreversibility, connected-region and qualifying-operation conditions. The
+auxiliary model proves only its stated endpoint result.
 
 ## Structural Summary
 
-In ballistic motion:
-
-* Motion is continuous.
-* Reachability margin shrinks continuously.
-* Collapse occurs discretely when physical reachability is lost; the margin is descriptive.
-* Welding incorporates foreclosure-induced deformation.
-* Propagation reshapes future geometry.
-
-No selector is required.
-No graded foreclosure occurs.
-No micro-collapse is introduced.
-
-Continuous deformation of reachability margin precedes atomic foreclosure at the history - future boundary.
-
-That is sufficient.
-
-## Appendix A - Ballistic Decay of Reachability Margin
-
-This appendix illustrates how classical projectile dynamics induce continuous deformation of reachability margin without altering atomic collapse discipline.
-
-No new primitives are introduced.
-
-## Projectile Motion
-
-Ignoring air resistance:
-
-$\ddot{x} = 0$, $\ddot{y} = -g$.
-
-Solutions:
-
-$x(t) = x_0 + v_{x0} t$,
-
-$y(t) = y_0 + v_{y0} t - \tfrac12 g t^2$.
-
-Impact time $t_f$ is defined by:
-
-$y_0 + v_{y0} t_f - \tfrac12 g t_f^2 = 0$.
-
-Solving the quadratic and taking the positive root:
-
-$t_f = \dfrac{v_{y0} + \sqrt{v_{y0}^2 + 2 g y_0}}{g}$.
-
-Define time-to-impact:
-
-$\tau(t) = t_f - t$.
-
-Then $\tau(t) \downarrow 0$ monotonically as $t \uparrow t_f$.
-
-## Correction Capacity (Upper Bound)
-
-Assume bounded lateral corrective acceleration:
-
-$|a_x(t)| \le a_{\max}$.
-
-For remaining time $\tau$, the maximum additional lateral displacement satisfies:
-
-$|\Delta x(t)| \le \tfrac12 a_{\max} \tau^2$.
-
-Thus:
-
-$\Delta x_{\max}(t) \le \tfrac12 a_{\max} \tau^2$.
-
-As $\tau \to 0$, $\Delta x_{\max}(t) \to 0$.
-
-Correction capacity vanishes continuously.
-
-## Mapping to Reachability Margin
-
-Diagonal reachability margin:
-
-$m_i(s) = \dfrac{v_i}{v_i + c_i}$.
-
-Ballistic correspondence:
-
-$c_i(t) \propto \dfrac{1}{\Delta x_{\max}(t)}$.
-
-For this illustrative limit, take $v_i$ finite and bounded.
-
-For example:
-
-$c_i(t) = \dfrac{k}{\Delta x_{\max}(t)}$, with $k > 0$.
-
-As $\Delta x_{\max}(t) \to 0$:
-
-$c_i(t) \to \infty$,
-
-$m_i(s) \to 0$.
-
-Reachability margin decays continuously as time-to-impact decreases.
-
-## Collapse Condition
-
-The assumed correction bound tends to zero at impact. This does not by itself
-identify when any particular landing family becomes unreachable; its required
-displacement, momentum, and available physical interventions must also be
-fixed. A family can be lost earlier or remain attainable without correction.
-
-This corresponds to $c_i(t) \to \infty$ and hence $m_i(s) \to 0$.
-
-Only independently established physical reachability loss warrants removal
-of the corresponding continuation. The margin limit is not a collapse test.
-
-Collapse remains atomic, exclusive, and irreversible.
-
-Continuous margin decay precedes discrete foreclosure.
-
-## Structural Chain
-
-$\tau \downarrow 0$
-$\Rightarrow \Delta x_{\max} \downarrow 0$
-$\Rightarrow c_i \to \infty$
-$\Rightarrow m_i \to 0$.
-
-Continuous lawful dynamics produce continuous reachability margin deformation.
-
-Foreclosure remains atomic.
-
-No selector, no graded collapse, and no probabilistic branching are required.
+Ongoing correction changes the conditions of further correction. Remaining-time
+bounds, residual demand, encoded margins and actual support answer different
+questions. A physical target loss can be binary during smooth motion; a UEF
+attribution, owned choice and inherited token continuity require their full
+independent premises. No extra chooser or universal shrinking-margin law follows.
 
 ## Intermission - Structural Fact
 
-Continuous motion does not make foreclosure graded.
+A shrinking correction bound does not tell us how much correction is still needed.

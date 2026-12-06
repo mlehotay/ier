@@ -28,6 +28,13 @@ ier:
   provides:
   - UC085
   - UI022
+  aligned_with:
+  - certification: 10.12.5-core-theory
+    reviewed_on: '2026-12-05'
+    review: 55458023b75725b5c1042da7b6eb119975e197e2:traceability/reviews/public-repo-canon-10.12.5.md#member-10
+  - certification: 10.12.5-public-repo-canon
+    reviewed_on: '2026-12-05'
+    review: df9aa54a1eee461a81844ea3f22746886d4e76bc:traceability/reviews/public-repo-canon-10.12.5-current-annotations.md#member-10
 ---
 
 # The Combination Problem
@@ -131,9 +138,10 @@ combination mechanism is unnecessary.
 ### Palette and Quality
 
 Qualities are organizations within the UEF rather than mixtures of primitive
-phenomenal pigments. The palette derivation dissolves. The detailed mapping
-from intrinsic-constraint organization to particular qualitative character
-remains open; strict identity does not supply that mapping by assertion.
+phenomenal pigments. The palette derivation dissolves. The particular correspondence to actual differentiated constitutive activity
+remains open; strict identity does not identify every quality by assertion.
+A selected constraint geometry or successor support can omit relevant physical
+differences, so their equality alone does not establish phenomenal equality.
 
 ### Grain
 

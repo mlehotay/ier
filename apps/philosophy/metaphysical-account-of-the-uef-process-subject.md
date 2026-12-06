@@ -2,13 +2,13 @@
 
 ## Status and role
 
-Status: current philosophical exposition; unity formulation synchronized 17 November 2026
+Status: current philosophical exposition; unity formulation synchronized 17 November 2026; IER interface reconciled 6 December 2026
 Authority: non-canonical; canon-constrained
 
 This document explains experience, subject, unity, ownership, membership and
 continuity using the persistence-first order in the maintained core argument,
 `traceability/claims-summary.md` (development repository). It follows the
-current v10.12.2 canonical formulation: GoL investigates general organizational
+current canonical formulation, retained in the accepted v10.12.5 core: GoL investigates general organizational
 relations, while intrinsic constraint and full UEF
 qualification remain further physical questions. The accepted mechanism
 integration completes a bounded relation and evidence assessment; it does
@@ -32,7 +32,7 @@ independent ontological primitive.
 | [Processes](../../IER/IER-processes.md) | Implemented five-clause constitutive membership. |
 | [Continuity](../../IER/IER-continuity.md) | Implemented five-condition stage relation and token cessation. |
 | [Closure under consequence](../../IER/IER-closure-under-consequence.md) | Explanatory synthesis of production and inheritance, not a third criterion. |
-| [Final research report](strawson-process-subject-final-report.md) | Accepted research and contribution limits; no independent theory authority. |
+| [Research synthesis](strawson-process-subject-synthesis.md) | Accepted research and contribution limits; no independent theory authority. |
 
 The stated relations and their conditional implications do not amount to a
 completed physical individuation account. They do not establish physical
@@ -744,7 +744,7 @@ relations or identify biological organization with consciousness.
 The contribution is the developed physicalist framework, its particular
 formulation, organization, arguments and implications, anchored by the
 Specification. Historical novelty of components or established combinations
-is not claimed. See the [final research synthesis](strawson-process-subject-final-report.md)
+is not claimed. See the [research synthesis](strawson-process-subject-synthesis.md)
 for comparison limits and reviewed-version qualifications.
 
 ## Source basis

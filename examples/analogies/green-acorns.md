@@ -62,7 +62,7 @@ This is the same identity form used by IER at the more general level: experience
 
 ## Unity Does Not Follow from a List
 
-One can list the physical or qualitative contributors to the acorn experience without thereby identifying a UEF boundary. Conversely, the fact that the eater reports one green flavour cannot certify non-factorizable intrinsic constraint. Phenomenal unity is not ordinary feature binding, successful classification, reportability, synchronized activity, or a sum of separately owned contents.
+One can list the physical or qualitative contributors to the acorn experience without thereby identifying a UEF boundary. Conversely, the fact that the eater reports one green flavour cannot certify intrinsic closure or non-externalizable ownership. Phenomenal unity is not ordinary feature binding, successful classification, reportability, synchronized activity, or a sum of separately owned contents.
 
 This distinction also separates the acorn from the *Interlocking Gears* contrast. Gears show that exact, system-wide mediated dependence does not by itself establish intrinsic unity. Green Acorns shows the converse caution: decomposing the content of an already unified experience does not by itself disclose independently existing experiential subjects. Neither inference replaces the physical individuation of the relevant operation.
 
@@ -82,7 +82,7 @@ If an independently qualifying lower-scale UEF existed, it would be a numericall
 ### Not established
 
 - which precise sensory processes are constitutive participants in the eater's UEF;
-- the UEF's maximal boundary or its non-factorizability across relevant partitions;
+- the UEF's maximal constitutive boundary or its present organization under intrinsic constraint;
 - non-externalizable ownership, bilateral constitutive membership, or diachronic closure in this concrete case;
 - a molecular-to-quale correspondence or a diagnostic test for consciousness; or
 - an independently demonstrated inference from physical integration to experience.

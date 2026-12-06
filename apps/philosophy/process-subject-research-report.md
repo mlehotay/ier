@@ -20,11 +20,14 @@ audit. Its former identity/constitution ambiguity, proposed novelty scope and
 recommended future work are dated assessments, not current theory debt or
 instructions to reopen accepted relations.
 
-The [current final synthesis](strawson-process-subject-final-report.md) includes
-synchronic support-level closure, independent ownership, all five membership
+The [current synthesis](strawson-process-subject-synthesis.md) includes
+joint self-updating present organization, independent ownership, all five membership
 clauses, operational production, effective typed inheritance and unique
 predecessor and successor under the complete stage-continuity relation.
 A subject token can end without a system-wide experiential gap.
+Successor-support non-factorization is not a necessary unity condition. The
+historical translation audit below retains its dated support-language proposal;
+it is not the current physical criterion.
 
 The antecedents project is closed with an accepted 44-source synthesis;
 Phase 9/S5 is complete at literature-comparison and contribution-claim scope.
@@ -43,7 +46,7 @@ need not be universally brief. The preliminary candidate table and translation
 audits preserve dated judgments. Current IER requires all five stage clauses,
 including two-sided uniqueness; a subject can end without a system-wide gap.
 The former proposed novelty and future-work prescriptions are superseded by
-the accepted framework contribution and final synthesis.
+the accepted framework contribution and research synthesis.
 
 ## Historical Preliminary Finding
 

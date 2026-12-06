@@ -1,17 +1,20 @@
 ---
 ier:
   aligned_with:
-  - certification: 10.11.6-core-theory-r2
-    reviewed_on: '2026-10-17'
-    review: b8fada6a831d790d66f1c65b33ed8877577575f1:traceability/reviews/philpeople-teaching.md#member-3
+  - certification: 10.12.5-core-theory
+    reviewed_on: '2026-12-05'
+    review: 55458023b75725b5c1042da7b6eb119975e197e2:traceability/reviews/philpeople-teaching-10.12.5.md#member-3
+  - certification: 10.12.5-philpeople-teaching
+    reviewed_on: '2026-12-05'
+    review: df9aa54a1eee461a81844ea3f22746886d4e76bc:traceability/reviews/philpeople-teaching-10.12.5-current-annotations.md#member-3
   tier: T4
   role: ORIENTATION
   status: draft
   canonical_authority: none
   layer: framework
   domain:
-    - foundations
-    - guardrails_and_orientation
+  - foundations
+  - guardrails_and_orientation
   category: reading_guides
   filename: IER-philosophy-of-mind-curriculum.md
   version: 10.11.6
@@ -68,7 +71,7 @@ operation. Full membership and continuity each retain all five conditions.
 Physical individuation, empirical attribution, complete quality correspondence
 and the abductive identity warrant remain separate burdens.
 
-The [final research synthesis](https://github.com/mlehotay/ier/blob/main/apps/philosophy/strawson-process-subject-final-report.md)
+The [research synthesis](https://github.com/mlehotay/ier/blob/main/apps/philosophy/strawson-process-subject-synthesis.md)
 records the established positive antecedents and bounded comparison findings.
 The [preliminary survey](https://github.com/mlehotay/ier/blob/main/apps/philosophy/process-subject-research-report.md) is dated evidence.
 IER's contribution is its developed formulation, organization, arguments and
@@ -206,7 +209,7 @@ Link: <https://plato.stanford.edu/entries/consciousness-unity/>
 
 A more detailed treatment of phenomenal and subject unity.
 
-This is useful once the reader understands that the full qualifying relation stack, not non-factorization alone, carries IER's conditional subject-identity proposal.
+This is useful once the reader understands that the full qualifying relation stack carries IER's conditional subject-identity proposal. Successor-support non-factorization is not a necessary unity condition.
 
 Link: <https://consc.net/papers/unity.html>
 
@@ -304,7 +307,8 @@ Link: <https://doi.org/10.4324/9781351066389-10>
 
 Treat organizational biology and cybernetics as positive resources, rather
 than merely foils. Test the exact relation: reciprocal constraint maintenance
-is not non-product outgoing support; adaptivity is not experiential attribution;
+does not by itself establish IER's present constitutive organization, ownership
+or full membership; adaptivity is not experiential attribution;
 hereditary continuity across generations is not one numerical subject.
 
 ### Maël Montévil and Matteo Mossio, "Biological Organisation as Closure of Constraints" (2015)
@@ -312,7 +316,10 @@ hereditary continuity across generations is not one numerical subject.
 Read the definitions of constraint dependence and closure, then the discussion
 of openness and changing organization. Mutually maintained constraints explain
 why closure can coexist with material and energy exchange. Their maintenance
-dependency relation differs from IER's non-product outgoing successor support.
+dependency relation is an important comparison for IER's present organization
+and constitutive membership, without establishing either by itself. Product
+and non-product outgoing support are separate mathematical descriptions;
+neither supplies a unity criterion.
 The reviewed copy was a 2016 author manuscript; its PDF pagination is not the
 2015 published pagination, and edition equivalence was not independently audited.
 

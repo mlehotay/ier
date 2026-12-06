@@ -18,7 +18,9 @@ no diagnostic test for experience.
 The [Neuroscience Primer](neuroscience-primer.md) bridges experimental vocabulary
 and IER's questions about organization, participation, and continuity. It
 explains how to follow the evidence from preparation and measurement through
-modeling and causal interpretation.
+modeling and causal interpretation. Its [theory interface](neuroscience-primer.md#theory-interface)
+states the distinct present-organization, ownership, membership, continuity,
+conditional-dynamics and attribution premises used across these cases.
 
 ## Cases and Research Directions
 

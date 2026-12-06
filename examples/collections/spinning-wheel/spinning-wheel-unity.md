@@ -64,7 +64,7 @@ Band slip is a candidate analogy for localized accommodation. But one would need
 
 The flyer and bobbin make the point especially clearly: identical rotational speed can prevent winding, whereas different speeds enable it. Unity cannot be reduced to a common velocity, phase, rhythm or uniform state.
 
-The stronger IER question concerns whether differentiated activities jointly constitute a continuing operation, bearing and transforming its continuation conditions. The current project formulation distinguishes causal coupling, membership, ownership, qualification and continuity. Its physical account of constitutive scope remains incomplete; neither rigid coupling, reciprocal influence nor organizational maintenance alone establishes UEF qualification.
+The stronger IER question concerns whether differentiated activities jointly constitute a continuing operation, bearing and transforming its continuation conditions. The supplied account distinguishes causal coupling, membership, ownership, qualification and continuity. The full membership relation specifies constitutive scope; which activities satisfy that relation in this wheel, and whether its organization maintains the required intrinsic constraint, have not been established here. Neither rigid coupling, reciprocal influence nor organizational maintenance alone establishes UEF qualification.
 
 ## 5. Scope and intervention questions
 
@@ -86,7 +86,7 @@ A drive wheel continuing to rotate after the flyer stalls is especially instruct
 
 Some differences in motion enable organized activity rather than disrupt it. The spinning wheel makes this distinction mechanically accessible. Its most promising use is as a contrast case for compulsory coordination, localized accommodation and productive differentiation.
 
-No empirical intervention, quantitative friction model, membership witness, ownership witness or UEF attribution is supplied here. The wheel relies on externally supplied power and largely fixed hardware; its organizational self-maintenance has not been established. This is exploratory analogy, not a controlled investigation or a proposed diagnostic. The IER interpretation uses the supplied v10.12.2 project context and does not settle later discovery questions concerning the necessity of synchronic unity.
+No empirical intervention, quantitative friction model, membership witness, ownership witness or UEF attribution is supplied here. The wheel relies on externally supplied power and largely fixed hardware; its organizational self-maintenance has not been established. This is exploratory analogy, not a controlled investigation or a proposed diagnostic. The mechanical example originated in the v10.12.2 project context. Its current interpretation follows the supplied constitutive relations without claiming that this wheel instantiates them.
 
 ## References
 

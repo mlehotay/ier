@@ -22,6 +22,13 @@ ier:
     - IER-taxonomy
     guardrails:
     - IER-canon
+  aligned_with:
+  - certification: 10.12.5-core-theory
+    reviewed_on: '2026-12-05'
+    review: 55458023b75725b5c1042da7b6eb119975e197e2:traceability/reviews/public-repo-canon-10.12.5.md#member-1
+  - certification: 10.12.5-public-repo-canon
+    reviewed_on: '2026-12-05'
+    review: df9aa54a1eee461a81844ea3f22746886d4e76bc:traceability/reviews/public-repo-canon-10.12.5-current-annotations.md#member-1
 ---
 # Action
 
@@ -78,14 +85,11 @@ Ordinary language treats action as:
 * decision expressed
 * control exercised
 
-These framings presuppose:
-
-* internal decision-makers,
-* representational goals,
-* executive faculties,
-* or control modules layered on top of experience.
-
-IER rejects all of these.
+These framings become misleading when they add a decision-maker standing
+outside the physical operation to select or activate its continuation.
+IER rejects that additional executive. Physical representations, goals,
+intentions and control functions may occur within an operation; their presence
+alone establishes neither UEF qualification nor owned irreversible action.
 
 Under IER:
 
@@ -150,7 +154,8 @@ Action cannot.
 This distinction explains why:
 
 * a reflex label alone does not classify ownership,
-* sleep actions can occur without experience,
+* sleep-associated movements count as action here only if the required
+  qualification, ownership and irreversible consequences are established,
 * involuntary movements may feel owned but not authored,
 * agency admits of degrees without collapsing actionhood.
 
@@ -160,11 +165,10 @@ IER blocks two common conflations:
 
 ### Action $\ne$ intention
 
-Intentions are cognitive structures:
-
-* reproduced and participatory
-* potentially frontier-relevant
-* reversibly organized before any independently established foreclosure
+An intention can be investigated as present reproduced organization. Calling
+that activity cognition requires reproduction, participation, frontier relevance
+and reversible organization together. A represented goal or an intention label
+alone does not establish that conjunction.
 
 They may precede action.
 They may never be realized.
@@ -212,15 +216,21 @@ Action is distinct from:
 * Boundary phenomena
   (which reflect governance failure)
 
-Action is the only category that necessarily:
+The irreversible action description requires:
 
 * crosses the history - future boundary,
 * produces irreversible external consequence,
-* carries ownership forward in time.
+* retains owned operation and the independently required continuity relation.
+
+These requirements do not make action the exclusive category for every
+boundary-crossing event. Ordinary successor production crosses the frontier
+without necessarily foreclosing alternatives, and other organizational
+descriptions can apply to the same episode.
 
 ## Why Action Requires the Pipeline
 
-Action does not occur all at once.
+Foreclosure, incorporation and external consequence have distinct roles.
+Their distinction supplies no universal measured duration for an action.
 
 *IER-pipeline* explains the stages through which resolution becomes action, including:
 
@@ -236,13 +246,10 @@ Instead, it clarifies:
 > The pipeline describes how resolution unfolds.
 > *IER-action* describes when that unfolding counts as action.
 
-Pipeline stages may occur:
-
-* without experience,
-* within excursions,
-* within regimes,
-* during transitions,
-* or without ownership.
+Canonical pipeline roles retain their qualifying UEF and ownership context.
+An episode can overlap an excursion, regime persistence or an organizational
+transition. Mechanical fixation or generic physical propagation outside that
+context can illustrate a role without establishing the canonical episode.
 
 The complete irreversible action account requires owned foreclosure, incorporation and propagated external consequence; no new pipeline is required at every successor.
 
@@ -284,16 +291,21 @@ Action often feels:
 * morally charged
 * irreversible
 
-IER explains this structurally:
-
-Action matters because it:
+The physical account identifies consequences that can matter to a subject:
 
 * can foreclose relevant alternatives,
 * can carry incorporated consequence into later history,
 * retains the independently required token-continuity relation,
 * limits what can be undone.
 
-These features generate felt importance without granting authority.
+For example, stipulate a continuing qualifying operation in which a live
+project recruits participation. An owned foreclosure can change which project
+continuations remain reachable, and its incorporated consequences can shape
+later activity. That supplies an organizational reason to investigate changed
+significance. It does not derive a particular feeling from foreclosure or
+geometry alone: the actual differentiated activity and its correspondence to
+felt importance require evidence. A feeling of decisiveness also supplies no
+physical attribution, external truth or moral verdict.
 
 ## Summary
 

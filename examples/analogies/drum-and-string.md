@@ -80,7 +80,7 @@ In a tensioned drumhead:
 
 A disturbance can propagate through coupled regions. Its actual extent depends on modes, boundaries, damping, and the assessment interval.
 
-This illustrates distributed influence. [Intrinsic Closure](../../IER/IER-intrinsic-closure.md) instead compares global successor support with the product of projections from that same fibre across every physically meaningful partition. Propagation and coupling do not settle that comparison. Nor must every disturbance uniformly affect every constitutive participant.
+This illustrates distributed influence. [Intrinsic Closure](../../IER/IER-intrinsic-closure.md) concerns present constitutive organization: activities jointly transform the conditions of their continuation. A same-fibre comparison with products of subsystem projections can describe successor support, but neither product nor non-product support establishes unity or disunity. Coupling alone also establishes neither ownership nor the full membership relation. Nor must every disturbance uniformly affect every constitutive participant.
 
 
 ### Temporal Continuity

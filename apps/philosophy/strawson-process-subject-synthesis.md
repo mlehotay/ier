@@ -1,13 +1,14 @@
-# Final Research Report: From Thin Subjects to Continuing Process-Subjects
+# Research Synthesis: From Thin Subjects to Continuing Process-Subjects
 
 ## Status and scope
 
-Status: final research synthesis; Phase 8 relations retained; Phase 9/S5 claim finalized 2026-09-29
+Status: maintained research synthesis; historical Phase 8/9 decisions retained at their recorded bounds
 
 Authority: research report; no canonical IER revision is made here
 
-Current-use reconciliation: 13 October 2026. Current relation exposition follows
-v10.11.6; source notes, historical corpus classifications and dated decisions
+Current-use reconciliation: 6 December 2026, against the accepted v10.12.5
+core account. This updates IER-facing exposition, not the literature evidence
+or historical acceptance. Source notes, historical corpus classifications and dated decisions
 retain their original bounds. Papers 00–01 were finalized/reviewed at Phase 11.
 Older revision handoffs below describe their historical purpose; journal
 preparation and hosted-artifact acceptance remain separate.
@@ -43,8 +44,7 @@ developed physicalist framework for experiential unity, subject individuation
 and continuity, anchored by [IER-specification.md](../../IER/IER-specification.md),
 including its particular formulation, organization, arguments and implications.
 Historical novelty is not claimed for individual ideas or established
-combinations. The account expounded here is a **continuing, self-inheriting, nonfactorizable process-subject identity
-theory**:
+combinations. The account expounded here is a **continuing, self-inheriting process-subject identity theory**:
 
 > One globally complete, continuously operating UEF is numerically identical
 > with one total experience-as-process and one experiential subject. Its
@@ -104,7 +104,7 @@ relations. This comparison describes the account without claiming historical
 novelty for their conjunction:
 
 - the subject is the physical operation itself;
-- unity is locally regime-bound and synchronically nonfactorizable;
+- unity is the oneness of a qualifying jointly self-updating operation under the identity proposal;
 - successor organization is operationally produced and self-inherits typed consequences;
 - identity is not fixed by a permanent inventory of ultimate parts;
 - the operation may persist through participant turnover and extensive internal change;
@@ -153,7 +153,7 @@ The operation, rather than a fixed material inventory, is the bearer. Complete p
 
 ### Local rather than cosmic subjecthood
 
-Current Strawson's field-oriented view creates pressure toward a cosmic experiencer whose local conscious lives are isolated peaks or intensities. IER instead requires locally bounded, physically individuated UEF operations. Causal embedding in a universe-wide field does not make the universe one subject, because causal connection is weaker than bilateral constitutive participation in one nonfactorizable continuation problem.
+Current Strawson's field-oriented view creates pressure toward a cosmic experiencer whose local conscious lives are isolated peaks or intensities. IER instead requires locally bounded, physically individuated UEF operations. Causal embedding in a universe-wide field does not make the universe one subject, because causal connection is weaker than all five constitutive membership relations within one qualifying operation. Causal embedding alone establishes neither the operation nor its ownership scope.
 
 ## 3. Combination Avoidance and Positive Unity
 
@@ -191,16 +191,16 @@ is the accepted synthesis, constrained by those precedents.
 
 ### Physical Declarations and Dependency Order
 
-Before attribution, declare the concrete candidate, variables, lawful
-transition structure, grain, frontier, interval, relevant history, physically
-meaningful partitions, interventions, restrictions, and comparison needed by
+Investigate a candidate continuing organization before attributing experience.
+Before a particular comparison, declare the concrete candidate, variables, lawful
+transition structure, grain, frontier, interval, relevant history, interventions, restrictions, and comparison needed by
 the bounded question. Use local notation only where it operates on that
 question. There is no universal domain tuple or mandatory verification envelope.
 
-The order is:
+The explanatory order, not an automatic qualification procedure, is:
 
 ```text
-physical candidate
+candidate continuing physical organization
   -> synchronic intrinsic closure
   -> independently individuated ownership scope
   -> constitutive membership
@@ -208,16 +208,24 @@ physical candidate
   -> conditional experiential interpretation
 ```
 
-No downstream identity or phenomenological verdict selects an earlier
+Partitions must be physically justified when a bounded support comparison uses
+them; they are not a universal unity gate. No downstream identity or phenomenological verdict selects an earlier
 physical boundary or supplies evidence for it.
 
 ### Synchronic Closure and Constitutive Membership
 
-`IER-intrinsic-closure.md` fixes outgoing admissible support `A(s)` and
-common-fibre projections at the same scope. Closure requires nonfactorization
-across every partition in the exhaustive predeclared family of physically
-meaningful nontrivial partitions. Dependence across one chosen partition,
-statistical nonfactorization, or a coupled trajectory is insufficient.
+[Intrinsic Closure](../../IER/IER-intrinsic-closure.md) describes present unity
+as one self-updating organization whose constituent activities jointly transform
+the conditions of their own continuation. All four Specification conditions
+remain required: global integration, temporal continuity, self-sustenance and
+coherent intrinsic constraint. Generic feedback and reciprocal maintenance alone
+do not establish their conjunction or its constitutive scope.
+
+Same-fibre product and non-product support comparisons retain their mathematical
+meaning but supply no unity or disunity verdict. Non-factorization across every
+meaningful partition is not a necessary closure or qualification condition.
+Physical investigation must justify the actual organization independently of
+the experiential attribution, rather than name a collection “one operation.”
 
 Ownership is independently individuated by non-externalizable bearing of
 the frontier burden. `IER-processes.md` requires five jointly necessary
@@ -235,8 +243,8 @@ For adjacent nonzero-duration physical stages `a` and `b`,
 `IER-continuity.md` owns `Adj_dia(a,b)`. Its first three conditions supply
 the core diachronic closure:
 
-1. **Continuous owned closure:** globally nonfactorizable, internally borne
-   closure spans the relevant cuts without a qualifying gap or incompatible
+1. **Continuous owned closure:** joint present organization and internally
+   borne closure span the relevant cuts without a qualifying gap or incompatible
    independently resolved successor operations.
 2. **Operational successor production:** actual dynamics at `a` produce the
    regime-defining organization at `b`. External matter, energy, forcing, and
@@ -362,8 +370,8 @@ failure routes rather than a universal verification record.
 
 The accepted waterfall reconstruction demonstrates an idealized transport and
 turnover contrast between continuous through-flow and stop/restart. It supports
-a narrow kinematic subcase. It does not independently establish all-partition
-closure, non-externalizable ownership, constitutive membership, typed
+a narrow kinematic subcase. It does not independently establish joint present
+organization, non-externalizable ownership, constitutive membership, typed
 irreversible inheritance, or unique two-sided adjacency.
 
 I2b–I2e remain partial or indeterminate in that dossier. The model does not
@@ -406,7 +414,7 @@ It remains defeasible. It does not derive what an experience feels like from thi
 
 ### Beni's structural self
 
-Beni provides relevant prior art for an anti-substantival structural account of selfhood. His account unifies self-concepts through a generic information-processing pattern associated with cortical midline activity. It does not identify the total experiential bearer, require concrete history-sensitive nonfactorization, or supply a detailed persistence boundary. IER's claim is stronger and narrower: not that a self is a pattern, but that one concrete continuing operation is the experience and subject itself. A UEF does not require a narrative self, self-model, self-representation, or reflective awareness.
+Beni provides relevant prior art for an anti-substantival structural account of selfhood. His account unifies self-concepts through a generic information-processing pattern associated with cortical midline activity. It does not identify the total experiential bearer or supply a detailed persistence boundary. The IER comparison concerns independently justified present organization, owned membership and full continuity, rather than a requirement of support non-factorization. IER proposes a different relatum: not that a self is a pattern, but that one concrete continuing operation is the experience and subject itself. A UEF does not require a narrative self, self-model, self-representation, or reflective awareness.
 
 ### Hershenov's intermittent organism
 
@@ -427,7 +435,7 @@ The completed programme supports the following claims.
 7. IER avoids the constitutive-micropsychist combination problem by rejecting phenomenal composition, not by explaining how microsubjects fuse.
 8. Complete physical determination does not entail experiential constituent inheritance.
 9. The best positive case for UEF identity is a posteriori and abductive, appealing to proposed token coextension and the absence of an independently individuated experiential remainder; concrete matching remains to be demonstrated.
-10. The specification connects nonfactorizable unity, owned successor production and typed inheritance, process-subject identity, and unique two-sided persistence. Phase 9/S5 finalizes a framework contribution claim; no component or conjunction is claimed as historically novel.
+10. The specification connects joint self-updating organization, owned successor production and typed inheritance, process-subject identity, and unique two-sided persistence. Phase 9/S5 finalizes a framework contribution claim; no component or conjunction is claimed as historically novel.
 
 ## 10. What remains unresolved
 
@@ -436,18 +444,21 @@ The following burdens should be stated openly in any paper.
 ### Worked physical instantiation
 
 The theory still needs a worked instantiation of the full relation stack:
-independently justified candidate, grain, restrictions, partition family,
+independently justified candidate, grain, restrictions, present organization,
 ownership, membership, successor production, typed inheritance, and two-sided
 uniqueness. Bounded S2 is an accepted physical subcase, not that instantiation.
 A general non-gerrymandered empirical individuation procedure remains absent.
 
 ### Synchronic Unity and Concrete Attribution
 
-Unity is intensionally specified by the exhaustive same-fibre nonfactorization
-relation, with ownership and membership separately required. The remaining
-burden is its physically justified operationalization and concrete attribution,
-not invention of a further unity producer. Schema-level physical non-triviality
-does not establish a particular UEF or a third-person certificate.
+Present organization is specified as joint self-updating activity, with
+ownership and all-five membership separately required. Concrete application
+must justify that organization and distinguish its activities from interacting
+organizations and supplied conditions. The remaining work concerns physical
+application and identity warrant; neither a new phenomenal assembly mechanism
+nor a future support-based unity detector is promised. Experiential unity follows
+conditionally under identity with a qualifying operation. Schema-level physical
+non-triviality does not establish a particular UEF or a third-person certificate.
 
 ### Qualitative correspondence
 
@@ -468,8 +479,10 @@ The argument directly rejects constitutive micropsychism and experiential-ultima
 ## External Dialectical Objection: Intrinsic Nature
 
 Strawson's intrinsic nature concerns categorical or qualitative being; IER's
-intrinsic constraint and intrinsic closure concern physically borne continuation
-and its nonfactorization. They are not interchangeable.
+intrinsic constraint and intrinsic closure concern physically borne restriction
+and joint self-updating continuation. They are not interchangeable. Product or
+non-product support is a separate mathematical comparison, not a claim about
+categorical intrinsic nature.
 
 IER's existing position is that reality-in-itself is mind-independent and
 constraining, while its intrinsic constitution is unavailable to experiential
@@ -505,11 +518,13 @@ The source findings constrain the claim:
 
 The cybernetics comparison credits possibility restriction, physical control, reciprocal constraint
 production, adaptivity, and viability as antecedents or transformations.
-Other uses of “closure” are not automatically IER's same-fibre
-nonfactorization, ownership, membership, or diachronic identity.
+Other uses of “closure” are not automatically IER's joint present organization,
+ownership, full membership, or diachronic identity. Reciprocal maintenance is a
+substantive comparison, but the difference must be assessed through those actual
+relations rather than a retired support criterion.
 
 The specification explicitly connects these precedented relations with
-nonfactorizable admissible continuation, independently owned burden,
+joint self-updating continuation, independently owned burden,
 operational successor production, effective typed inheritance, strict
 process-subject identity, noncompositional unity and unique two-sided
 continuity. Closure under consequence names this synthesis; a new phrase
@@ -536,7 +551,7 @@ quality correspondence and empirical attribution remain open.
 
 ### Recommended Thesis
 
-> A locally owned, globally complete, nonfactorizable operation can be the
+> A locally owned, globally integrated, qualifying operation can be the
 > total experience and subject itself. Its continuation produces and inherits
 > later organization through typed physical consequences, with numerical
 > identity governed by continuous closure and unique two-sided succession.
@@ -575,7 +590,7 @@ do not retrospectively change the original source classifications.
 
 | Topic | Positive antecedents and substantive comparison |
 | --- | --- |
-| Organizational closure | [Montévil and Mossio 2015](https://doi.org/10.1016/j.jtbi.2015.02.029) develops reciprocal constraint maintenance; that dependency closure is not automatically non-product outgoing support. |
+| Organizational closure | [Montévil and Mossio 2015](https://doi.org/10.1016/j.jtbi.2015.02.029) develops reciprocal constraint maintenance; it does not by itself establish IER’s present organization, owned membership or full continuity. Product and non-product outgoing support are separate mathematics, not unity criteria. |
 | Autonomous history | [Di Paolo 2005](https://doi.org/10.1007/s11097-005-9002-y) develops adaptivity and historical organization; viability or agency alone does not establish a subject. |
 | Productive persistence | [DiFrisco and Mossio 2020](https://doi.org/10.4324/9781351066389-10) analyzes productive changing regimes, fission and fusion; IER uses a distinct fixed-domain two-sided subject rule. The reviewed text was the 2019 manuscript, not a verified published-edition equivalent. |
 | Inherited organization | [Mossio and Pontarotti 2022; online 2019](https://doi.org/10.1093/bjps/axz031) distinguishes constitutive functional heredity; a lineage can contain multiple numerical individuals. |
@@ -638,7 +653,7 @@ The final assessment draws on the following completed corpus.
 - Beni 2016, "Structural Realist Account of the Self"
 - Hershenov 2003, "The Metaphysical Problem of Intermittent Existence" (optional contrast)
 
-## Final verdict
+## Research outcome and remaining work
 
 The research programme has achieved its most important objective. It has transformed the vague claim that a subject is a continuing physical process into a structured proposal with explicit identity conditions, boundary rules, difficult-case verdicts, and a response to arbitrary structural realization. It has also located that proposal accurately within the Strawson, Papineau, combination, process-ontology, and structural-realist literatures.
 

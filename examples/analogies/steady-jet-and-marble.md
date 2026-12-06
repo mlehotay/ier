@@ -1,9 +1,12 @@
 ---
 ier:
   aligned_with:
-  - certification: 10.11.6-core-theory-r2
-    reviewed_on: '2026-10-17'
-    review: b8fada6a831d790d66f1c65b33ed8877577575f1:traceability/reviews/batch-15.md#member-9
+  - certification: 10.12.5-core-theory
+    reviewed_on: '2026-12-05'
+    review: 55458023b75725b5c1042da7b6eb119975e197e2:traceability/reviews/public-repo-canon-10.12.5.md#member-82
+  - certification: 10.12.5-public-repo-canon
+    reviewed_on: '2026-12-05'
+    review: df9aa54a1eee461a81844ea3f22746886d4e76bc:traceability/reviews/public-repo-canon-10.12.5-current-annotations.md#member-82
   tier: T2
   role: EXAMPLE
   status: active
@@ -181,17 +184,16 @@ The first question identifies enabling dependence. The second concerns regime or
 
 The steady jet is an open, externally maintained dissipative formation. Water enters and leaves. Energy and disturbance can be exported. The pump and reservoir maintain the operating conditions. Local incompatibilities can often be absorbed, redirected, or carried away by the outgoing flow.
 
-For those reasons, the example does not establish:
+Those descriptions identify supplied conditions and possible resolution pathways. They do not show that an independence-preserving pathway actually resolves the same relevant restriction while preserving the candidate operation. The example therefore establishes neither qualification nor its absence. In particular, it does not establish:
 
 - intrinsic closure;
-- globally non-factorizable admissible futures;
 - non-externalizable constraint;
 - owned collapse;
 - sedimentation of resolved constraint;
 - experiential continuity; or
 - subjecthood.
 
-Indeed, its openness is useful. The jet demonstrates that regime persistence, integrated operation, material turnover, and load-bearing can all occur without satisfying IER's identity conditions. Those features cannot therefore serve as independent diagnostics of experience.
+Its openness makes the distinction between supply and constitutive operation useful to investigate. The example demonstrates load-bearing through turnover without demonstrating the full IER relations. Neither those features nor external supply alone decides qualification. A negative verdict would need an independently justified failure, such as an actual pathway resolving the same burden while preserving independence at the stated scope and interval.
 
 The analogy clarifies how a regime can be physically real as a bearer. It does not show that every regime-level bearer is experiential.
 

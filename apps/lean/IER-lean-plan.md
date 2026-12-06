@@ -114,17 +114,18 @@ make file-set FILE_SET=core-theory
 ```
 
 On 4 December the author approved the 40-file constitutive theory selection,
-independently of Paper 01. The development record
-`traceability/core-theory-selection.md` preserves its scope, evidence and
-remaining alignment obligations under `todo-227`. Freeze formalization coverage
-against that explicit member list and a source snapshot; membership approval
-does not certify the members or their combined account. Preliminary work on
-the preserved proof and individual relations can proceed meanwhile.
+independently of Paper 01. Its member and combined account were accepted on
+5 December as `10.12.5-core-theory`, with compatible bounded maintenance
+`10.12.5-core-theory-r2`. `IER-unity.md` is a member of that forty-source set.
+The development record `traceability/core-theory-selection.md` preserves the
+membership decision; `data/file-sets.yml` identifies the accepted benchmark.
+The completed `todo-227` review is not an outstanding prerequisite.
 
-Record the revised member list, repository revision and source hashes when
-implementation begins. Treat `IER-unity.md` as a companion to the proof of
-concept until its membership is explicitly decided. Record any other outside
-definition owners as explicit imports rather than silently expanding the set.
+Freeze formalization coverage against the actual member list and accepted
+source snapshot when implementation begins. Record the repository revision and
+any relevant later source differences. Existing compilation does not establish
+formalization of those forty articles or their claims. Record wider definition
+owners as explicit imports rather than silently expanding the selected core.
 
 Assess every selected article for formalizable relations and argument roles.
 A philosophical or interpretive passage may require a reviewed scope note

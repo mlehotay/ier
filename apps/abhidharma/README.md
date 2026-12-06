@@ -17,7 +17,7 @@ The collection also claims no authority over Buddhist doctrine. It does not pres
 
 ## Theory Reading Route
 
-Read the [Specification](../../IER/IER-specification.md) for normative definitions and the [current IER premises](IER-abhidharma.md#current-ier-premises) for this collection's imported closure, ownership, membership and continuity relations. Structural similarity and contemplative report do not certify those physical relations or prove the identity proposal.
+Read the [Specification](../../IER/IER-specification.md) for normative definitions and the [current IER premises](IER-abhidharma.md#current-ier-premises) for this collection's imported closure, ownership, membership and continuity relations. The premise account distinguishes joint self-updating organization from support mathematics and states the bounded descriptive resources used in the comparison. Structural similarity and contemplative report do not certify those physical relations or prove the identity proposal.
 
 ## Central Question
 

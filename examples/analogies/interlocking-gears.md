@@ -49,13 +49,16 @@ however, does not show that the global outgoing successor support factorizes.
 Local equations can jointly exclude combinations of projected subsystem
 successors that each projection permits on its own.
 
-The correct test begins with a candidate, grain, frontier, intervention family,
-and exhaustive physically meaningful partition family fixed independently of
-the result. For each partition, it compares the actual global successor fibre
-with the product of projections derived from that same fibre. Under a stated
-idealized gear model, the train may pass that support-level test. Under another
-candidate boundary or physical intervention family, it may not. The local
-form of the equations does not decide the result.
+A valid support comparison begins with a candidate, grain, frontier,
+intervention family and physically meaningful partitions fixed independently
+of the result. It compares the global successor fibre with products of
+projections derived from that same fibre. The local form of the equations does
+not decide that mathematical result. Nor does the result decide present unity:
+the former necessary non-product-support condition is withdrawn. A singleton
+support factorizes even where a stipulated operation has productive dependence.
+Whether the activities jointly maintain and transform their continuation
+conditions requires a physical account of their organization, with ownership
+and full constitutive membership separately justified.
 
 The system therefore demonstrates a severe limit on what coordination, or its
 local description, can establish.
@@ -85,8 +88,9 @@ It is the opposite:
 
 > Gear 1 never touches Gear 3, yet Gear 3 cannot continue independently of
 > Gear 1. That establishes mediated dependence. Whether the fixed candidate
-> also has synchronic closure must be tested at the global successor support,
-> and closure alone would still not establish the rest of the relation stack.
+> has the required present constitutive organization is a further physical
+> question. Product or non-product support alone does not answer it, and
+> present organization alone would not establish the rest of the relation stack.
 
 Whatever qualifying organization IER requires must therefore be assessed
 relation by relation rather than inferred from either perfect coordination or

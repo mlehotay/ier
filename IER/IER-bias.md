@@ -1,9 +1,12 @@
 ---
 ier:
   aligned_with:
-  - certification: 10.11.6-core-theory-r2
-    reviewed_on: '2026-10-17'
-    review: b8fada6a831d790d66f1c65b33ed8877577575f1:traceability/reviews/batch-11.md#member-2
+  - certification: 10.12.5-core-theory
+    reviewed_on: '2026-12-05'
+    review: 55458023b75725b5c1042da7b6eb119975e197e2:traceability/reviews/public-repo-canon-10.12.5.md#member-4
+  - certification: 10.12.5-public-repo-canon
+    reviewed_on: '2026-12-05'
+    review: df9aa54a1eee461a81844ea3f22746886d4e76bc:traceability/reviews/public-repo-canon-10.12.5-current-annotations.md#member-4
   tier: T2
   role: ELABORATION
   layer: future_cone
@@ -155,13 +158,11 @@ changed circumstances can lower costs and widen later opportunities while
 earlier foreclosure remains irreversible. [Sedimentation](IER-sedimentation.md)
 retains that distinction.
 
-This explains:
-
-* urgency
-* pressure
-* “now or never” feelings
-* why late intervention fails
-* why delay feels costly even without fear or desire
+A changing cost comparison can motivate investigation of urgency, pressure,
+or a “now or never” report. It does not by itself explain the report or prove
+that late intervention fails. Urgency retains the Specification's qualified
+rate-of-change description within a UEF; a particular physical-to-experiential
+correspondence requires independent justification.
 
 Costs and robustness margins can change continuously while a continuation
 remains reachable. Foreclosure, if sustainment fails, is atomic irreversible
@@ -170,39 +171,47 @@ loss of a connected region, not a gradual fading of membership.
 
 ## Bias and Effort
 
-Effort is not the overcoming of desire.
-
-Under IER:
+In this explanatory account:
 
 > Effort is the cost of sustaining high-bias futures under intrinsic constraint.
 
-When bias is strong:
+This qualified structural use requires an independently qualifying operation,
+an identified costly still-admissible continuation, the relevant switching-cost
+asymmetry and actual sustainment organization. Bias alone does not establish
+that sustainment. The definition does not identify every felt effort report
+with a measured quantity or supply a universal psychological mechanism.
 
-* effort rises quickly
-* alternatives collapse early
-* inertia dominates
+Effort reports and continuation costs are different descriptions. Consider a
+stipulated qualifying operation sustaining a task while a competing demand
+increases the cost of continuing it. The task may remain reachable, require
+changed recruitment, or become harder to sustain over the specified interval.
+Those are physical comparison questions; none follows merely from the word
+*effort*.
 
-This explains:
+A report of strain can motivate testing that organization. It does not measure
+a universal effort currency, establish that desire is irrelevant, or show that
+fatigue must foreclose alternatives. The actual participating activity and its
+qualitative correspondence remain necessary for a particular explanation.
 
-* temptation without desire
-* default collapse under fatigue
-* “I knew better but couldn’t sustain it”
-* moral struggle without moral psychology
-
-Bias prices futures; effort pays the price.
+Conversely, changed conditions can lower costs while the task continues.
+Strong asymmetry therefore supplies neither monotonic effort growth nor an
+automatic collapse time. [Spoons](IER-spoons.md) similarly distinguishes a
+specified recruitment limit from a measured capacity law.
 
 ## Bias and Settlement
 
 Bias and settlement are distinct but tightly coupled.
 
 * Bias shapes *which* futures lose viability first.
-* Settlement is the irreversible loss of those futures.
+* Singular settlement is a bounded foreclosure outcome leaving one
+  supportable continuation in the declared comparison domain.
 
 Settlement is not selection.
 Bias is not elimination.
 
-Bias makes some futures fragile;
-settlement is when they finally break.
+Bias can describe fragility without removing a successor. Collapse requires
+actual irreversible reachability loss; singular settlement additionally
+requires the specified single-continuation outcome.
 
 ## Bias and Choice
 
@@ -213,14 +222,11 @@ This preparation is not choice proper and does not require weak bias.
 [Choice](IER-choice.md) defines choice proper as owned collapse under live
 multiplicity in an independently qualifying UEF.
 
-Choice reshapes bias by reorganizing coordination early enough to matter.
-
-This is why:
-
-* timing matters
-* last-second resolve fails
-* fatigue collapses choice
-* choice feels effortful
+Reversible task organization can change costs while alternatives remain live.
+Where an independently justified owned foreclosure also occurs, its later
+incorporation can alter subsequent bias. The earlier shaping and later loss
+have different conditions. A last-second intervention can succeed or fail;
+its timing or an effort report alone does not establish either result.
 
 Reversible resistance to bias is not itself owned foreclosure. Ordinary
 succession, changing effort, and effective control retain their distinct
@@ -304,7 +310,8 @@ Bias is descriptive, not normative.
 
 > Bias describes uneven costs and margins among continuations; it does not itself foreclose them.
 
-It is the quiet geometry beneath effort, temptation, regret, and default collapse.
+It supplies a cost comparison for investigating effort, temptation and regret,
+without deriving those experiences or their mechanisms from geometry alone.
 
 No preferences are required.
 No chooser is invoked.

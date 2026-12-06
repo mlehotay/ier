@@ -113,8 +113,11 @@ published-edition equivalence was not independently audited. Select by section
 and subject matter rather than transfer PDF page numbers between editions.
 
 This reading makes reciprocal maintenance of constraints intelligible.
-That relation differs from IER's non-product outgoing successor support;
-biological closure alone does not establish experience. For a further step,
+That maintenance relation must be compared with IER's present constitutive
+organization, ownership and full membership, rather than identified with them.
+Non-product outgoing support is a separate mathematical comparison; neither
+product nor non-product support decides unity. Biological closure alone does
+not establish experience. For a further step,
 read DiFrisco and Mossio, “Diachronic Identity in Complex Life Cycles: An
 Organizational Perspective” (2020), in *Biological Identity*.
 [DOI](https://doi.org/10.4324/9781351066389-10).

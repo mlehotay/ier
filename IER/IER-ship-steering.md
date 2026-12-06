@@ -1,9 +1,12 @@
 ---
 ier:
   aligned_with:
-  - certification: 10.11.6-core-theory-r2
-    reviewed_on: '2026-10-17'
-    review: b8fada6a831d790d66f1c65b33ed8877577575f1:traceability/reviews/batch-11.md#member-14
+  - certification: 10.12.5-core-theory
+    reviewed_on: '2026-12-05'
+    review: 55458023b75725b5c1042da7b6eb119975e197e2:traceability/reviews/public-repo-canon-10.12.5.md#member-59
+  - certification: 10.12.5-public-repo-canon
+    reviewed_on: '2026-12-05'
+    review: df9aa54a1eee461a81844ea3f22746886d4e76bc:traceability/reviews/public-repo-canon-10.12.5-current-annotations.md#member-59
   tier: T2
   role: PROJECTION
   layer: hexad
@@ -174,7 +177,7 @@ There is:
 
 * continuous lawful succession
 * ongoing bias formation
-* collapse only when viability becomes unsustainable
+* collapse only where admissible reachability is irreversibly lost under the fixed comparison
 * post-collapse welding and propagation
 
 There is no additional selector standing behind physical continuation.
@@ -216,15 +219,15 @@ Bias is:
 
 > The geometry of differential switching cost across admissible futures
 
-When “steering” occurs in a UEF:
+In one stipulated steering comparison within an independently qualifying UEF:
 
 * Participation depth shifts
 * Switching costs adjust
-* Fragility gradients steepen asymmetrically
+* Fragility gradients may change asymmetrically
 * Some continuations become slightly cheaper
-* Others become progressively more fragile
+* Others may become harder to sustain
 
-No collapse occurs yet.
+If all compared continuations remain reachable, no collapse has occurred.
 
 Just curvature.
 
@@ -236,18 +239,18 @@ A common question:
 
 > How does one future “win”?
 
-Under this metaphor:
+One possible irreversible episode under this metaphor is:
 
 1. Steering introduces asymmetric bias.
 2. Viability decays unevenly.
 3. Some regions of the admissible future cone become fragile.
-4. Collapse occurs when a region becomes structurally unsustainable
+4. A previously admissible continuation becomes irreversibly unreachable under the fixed comparison
 5. Welding integrates the deformation.
 6. Propagation reshapes future geometry
 
 Collapse is not selection.
 
-Where sustainment actually fails, collapse is atomic foreclosure. Curvature
+Where that reachability loss occurs, collapse is atomic foreclosure. Curvature
 can also remain reversible without a collapse event. One realized trajectory
 does not imply that every other continuation has been foreclosed.
 
@@ -259,21 +262,20 @@ Regime robustness is:
 
 ### Steering Within Robustness
 
-High robustness:
+In a stipulated high-tolerance case:
 
 * Geometry reshapes smoothly
 * No destabilization
-* Redirection feels fluid
-* Effort is low
+* Required correction may remain inexpensive
 
 ### Steering Against Canalization
 
-Low robustness or deep canalization:
+In a different, stipulated canalized case:
 
 * Participation recruitment intensifies
 * Switching costs spike
 * Fragility amplifies
-* Effort is felt
+* Costly recruitment may be required to sustain a still-admissible alternative
 
 This is like trying to turn a fully loaded ship at high speed.
 
@@ -281,8 +283,11 @@ A changing robustness margin alone does not decide numerical identity.
 Token persistence requires the complete stage relation in
 [Continuity](IER-continuity.md).
 
-Effort may describe geometric resistance; its presence alone gives no
-freedom or effective-control verdict.
+These are comparisons to investigate, not consequences of a robustness value
+alone. The reports “fluid” or “effortful” require their own qualitative
+correspondence; no universal feeling, monotonic cost law, or compulsion profile
+follows. The qualified use of effort in [Bias](IER-bias.md) supplies no
+freedom or effective-control verdict by itself.
 
 ## Freedom Reframed
 
@@ -452,33 +457,27 @@ choice proper; actual owned foreclosure requires its own assessment.
 
 ### B.2 Resisting Compulsion
 
-Compulsion:
+Stipulate a recurrent organization in which redirecting a still-reachable
+response has high switching cost. A change in recruitment or coupling might
+make that response easier to sustain; it might instead destabilize the local
+task. These are possible model outcomes, not necessary properties of compulsion
+or a universal requirement to increase recruitment and strain robustness.
 
-* Narrow, steep bias gradient
-* Low robustness margin
-
-Steering requires:
-
-* Increased recruitment
-* Temporary robustness strain
-* Sustained curvature
-
-Redirection can involve reversible changes in costs and practical
-accessibility. It need not foreclose a connected region or supply a clinical
-verdict. Canonical collapse must be justified separately.
+Redirection need not foreclose a connected region. Clinical cause, physical
+availability and canonical collapse each require their own evidence.
 
 ### B.3 Skilled Redirection
 
-Expert agency:
+Stipulate a well-practiced correction whose inherited organization permits a
+small adjustment with little disruption to the task. Present correction can
+then change later response conditions without an additional executive or a
+fresh foreclosure at each step. This explains a bounded organization of
+skilled regulation, rather than a law that every expert has high robustness
+or rapid propagation stabilization.
 
-* High robustness
-* Smooth curvature
-* Minimal fragility amplification
-* Rapid propagation stabilization
-
-This feels like “light steering” because:
-
-> Geometry is flexible enough to bend without strain.
+A report of “light steering” can motivate comparison with that organization.
+Its felt character is not derived from flexible geometry alone; the actual
+constitutive activity and particular correspondence remain to be justified.
 
 ## Compression
 

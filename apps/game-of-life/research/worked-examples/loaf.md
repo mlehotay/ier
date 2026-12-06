@@ -99,6 +99,7 @@ at world coordinate (6,4); leave that surrounding margin empty.
 Pause with space and advance with `n`. Startup runs immediately; restart if
 generation 0 has already passed. Avoid terminal resize, which changes the
 world. The removal and addition fixtures start separate comparison runs;
-they do not record edits during an actual loaf trajectory. Interval-set and
-production-history recording remain proposed in the
-[statistics plan](../persistence-statistics-plan.md).
+they do not record edits during an actual loaf trajectory. Implemented headless
+interval-set and production-history tools are described in the
+[statistics and recorder contract](../persistence-statistics-plan.md); those
+records do not turn the still life into a demonstrated owned operation.

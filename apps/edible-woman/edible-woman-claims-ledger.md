@@ -41,6 +41,11 @@ The ledger separates four things that the finished article must not collapse:
 
 The novel remains the authority for wording, sequence, and characterization. Chapter references are used here because pagination varies by edition. Before publication, every direct quotation and page number must be checked against the edition cited in the article. The TF/CR/LI/IA/BH/EX labels are local literary-ledger identifiers, not ICL registrations or physical result claims. The [current-premise explanation](IER-edible-woman.md#current-ier-premises-and-literary-limits) supplies the theoretical qualifications for every IA row. This alignment review checks their interpretation and consistency; it does not claim to have acquired or verified a complete edition of the novel.
 
+The imported present-organization premise concerns joint self-updating activity,
+not required successor-support non-factorization. The article’s bounded wider-
+concept account governs IA and BH applications: a practical literary restriction
+does not establish physical foreclosure, ownership or a UEF attribution.
+
 ## Deliberate scope boundary
 
 This is not a comprehensive plot ledger and should not become a map of every variable in Marian's life. A scene belongs here only when it directly clarifies at least one of the article's controlling problems:

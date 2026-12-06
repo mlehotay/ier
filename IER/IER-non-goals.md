@@ -2,9 +2,7 @@
 ier:
   tier: T3
   role: CONSTRAINT
-  provides:
-  - explicit non-goal boundary for IER
-  - distinction between refused demands and continuing research
+  provides: []
   status: canonical
   layer: framework
   domain:
@@ -12,6 +10,13 @@ ier:
   category: reader_orientation
   filename: IER-non-goals.md
   version: 10.12.0
+  aligned_with:
+  - certification: 10.12.5-core-theory
+    reviewed_on: '2026-12-05'
+    review: 55458023b75725b5c1042da7b6eb119975e197e2:traceability/reviews/public-repo-canon-10.12.5.md#member-38
+  - certification: 10.12.5-public-repo-canon
+    reviewed_on: '2026-12-05'
+    review: df9aa54a1eee461a81844ea3f22746886d4e76bc:traceability/reviews/public-repo-canon-10.12.5-current-annotations.md#member-38
 ---
 
 # IER Non-Goals

@@ -17,6 +17,29 @@ application must preserve those explanations while making explicit the further
 steps needed to assess constitutive participation, unity, or continuity.
 Theory authority remains with the [Specification](../../IER/IER-specification.md).
 
+## Theory Interface
+
+The articles use the following premises when moving from a biological finding
+to an IER question. They do not supply a consciousness measurement procedure.
+
+| IER premise | Application to these cases | Missing inference a measurement cannot supply by itself |
+| --- | --- | --- |
+| [Present organization](../../IER/IER-intrinsic-closure.md) is jointly self-updating: constituent activity transforms the conditions of its own continuation. | Ask what organization continues and which activities produce or maintain its conditions. | Feedback, correlation and maintenance alone do not establish all four UEF conditions: global integration, temporal continuity, self-sustenance and coherent intrinsic constraint. Product/non-product successor support is not a unity criterion. |
+| [Ownership](../../IER/IER-ownership.md) and [membership](../../IER/IER-processes.md) require non-externalizable resolution plus contribution, global bearing, joint resolution, diachronic uptake and common typing. | Distinguish constitutive processes from necessary hubs, supplied support and interacting organizations. | Perturbation efficacy, necessity, shared scarcity or two causal arrows do not establish the full membership conjunction or a subject boundary. |
+| [Continuity](../../IER/IER-continuity.md) requires continuous owned closure, produced succession, effective typed inheritance, operation-mediated change and two-sided uniqueness. | Trace what actually produces the next organization and how history remains effective. | Recurring signals, age markers, amnesia, restored endpoints and retained capacity do not decide numerical token continuity. |
+| [Dynamics](../../IER/IER-dynamics.md) distinguishes ordinary succession from a conditional foreclosure episode. | Separate changes in load, cost, recruitment and access from an independently justified irreversible loss of reachable alternatives. | A neural tick, lower response rate or feeding suppression is not automatically collapse, welding or refusal proper. |
+| [Representation](../../IER/IER-representation.md) preserves selected relations under a task/mapping. Duration and event-boundary proposals retain possibility status. | Separate neural estimates and behavioural readouts from the experienced feature to be explained. | PSE or BOLD preference does not identify experienced duration; no event-density duration law is supplied. |
+| Ethical standing, harm and precaution retain the Specification's scope. | Keep imposed animal burdens visible when interpreting evidence under experiential uncertainty. | Procedure counts are not IER harm measures, and uncertain attribution is not evidence of harmlessness or a complete action rule. |
+
+Wider development owners include `IER-competition.md`, `IER-semaphores.md`,
+`IER-capacities.md`, `IER-spoons.md`, `IER-refusal.md`, `IER-duration.md` and
+the sleep/pre-experiential elaborations. Their bounded uses are stated in the
+individual cases: access-enabling conditions are not all one conserved reserve;
+spoons concern organizational tolerance within an already qualifying operation;
+and pre-experiential interpretations require independently established absence
+at the assessed scope. These hypotheses cannot be joined into a UEF attribution
+by borrowing a premise from another species, preparation or grain.
+
 ## Begin with the Preparation and the Question
 
 A preparation is the biological system as arranged for investigation: a person

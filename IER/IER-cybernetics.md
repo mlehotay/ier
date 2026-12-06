@@ -39,6 +39,13 @@ ier:
     - IER-nonentailment
     - IER-diagnostics
   version: 10.12.4
+  aligned_with:
+  - certification: 10.12.5-core-theory
+    reviewed_on: '2026-12-05'
+    review: 55458023b75725b5c1042da7b6eb119975e197e2:traceability/reviews/public-repo-canon-10.12.5.md#member-18
+  - certification: 10.12.5-public-repo-canon
+    reviewed_on: '2026-12-05'
+    review: df9aa54a1eee461a81844ea3f22746886d4e76bc:traceability/reviews/public-repo-canon-10.12.5-current-annotations.md#member-18
 ---
 
 # Cybernetics
@@ -218,7 +225,7 @@ A thermostat provides a simple feedback loop. Temperature affects a sensor, the 
 
 In an IER system, past collapse propagates into the continuing constraint geometry. The system does not merely receive a later signal about an earlier event. It continues from a physical organization that has been altered by that event. The past survives as deformation of present reachability.
 
-This does not imply that all sedimentation is experience. Rocks bear deformations. Reaction vessels develop concentration gradients. Computers alter storage states. Biological systems change synaptic, metabolic, and epigenetic organization. Sedimentation is a general physical relation between history and future structure.
+This does not imply that all sedimentation is experience. Rocks bear deformations. Reaction vessels develop concentration gradients. Computers alter storage states. Biological systems change synaptic, metabolic, and epigenetic organization. These are general examples of physically effective history. Canonical sedimentation is more specific: stabilized inherited deformation produced by collapse and its post-collapse integration. The physical examples do not establish that typed sequence merely by retaining an earlier change.
 
 Its significance for IER appears only when sedimented consequences participate in the same globally integrated regime that must bear the subsequent resolution. The distinction is not between systems with and without history. It is between history that can remain localized or externally managed and history that changes the continuation of one jointly organized constraint-bearing operation.
 
@@ -304,7 +311,7 @@ Modularity, buffering, checkpointing, remote storage, reversible simulation, and
 
 A corporation senses market conditions, preserves internal variables, coordinates action, records history, allocates resources, adapts strategy, and attempts to continue. It is cybernetic in a broad and useful sense.
 
-Ordinary corporations nevertheless resolve constraint through delegation, departments, contracts, courts, replacement of personnel, capital markets, and sometimes dissolution. Their ordinary organization depends on localizing, deferring, and externalizing burdens. Coordination can be extensive without producing one intrinsic subject.
+Delegation, departments, contracts, courts, personnel replacement, capital markets and dissolution motivate questions about corporate resolution. Those organizational labels alone do not demonstrate independence-preserving slack. An exclusion would require showing how the same relevant burden is localized, deferred or independently completed while preserving the candidate's successor-producing organization at justified scope and interval. Coordination alone establishes neither a collective subject nor its absence; the conditional argument in [Corporations](IER-corporations.md) retains that physical burden.
 
 IER therefore distinguishes a system that shapes constraint for subjects from a system that bears intrinsic constraint as a subject. Ordinary institutional regulation provides no bridge from the first to the second.
 

@@ -1,9 +1,12 @@
 ---
 ier:
   aligned_with:
-  - certification: 10.11.6-core-theory-r2
-    reviewed_on: '2026-10-17'
-    review: b8fada6a831d790d66f1c65b33ed8877577575f1:traceability/reviews/batch-14.md#member-13
+  - certification: 10.12.5-core-theory
+    reviewed_on: '2026-12-05'
+    review: 55458023b75725b5c1042da7b6eb119975e197e2:traceability/reviews/public-repo-canon-10.12.5.md#member-47
+  - certification: 10.12.5-public-repo-canon
+    reviewed_on: '2026-12-05'
+    review: df9aa54a1eee461a81844ea3f22746886d4e76bc:traceability/reviews/public-repo-canon-10.12.5-current-annotations.md#member-47
   tier: T2
   role: PROJECTION
   layer: hexad
@@ -106,7 +109,7 @@ The result is conditional. IER shows that zombies are incompatible with its iden
 
 Saul Kripke’s modal argument places direct pressure on psychophysical identity theories. If pain is identical to a physical state, the identity appears necessary. Yet it seems conceivable that the physical state could occur without pain, or that pain could occur without that physical state. Unlike the familiar identity between water and H2O, the appearance of contingency seems difficult to explain away because pain is known through its felt character.
 
-IER does not identify pain, or experience generally, with one named neural configuration. It identifies experience with operation as a UEF and identifies qualitative differences with differences in the organization of intrinsic constraint within that field. A case in which the full constitutive organization occurs without experience is therefore not an alternative realization of that organization under IER. It is a denial of the proposed identity.
+IER does not identify pain, or experience generally, with one named neural configuration. It identifies experience with operation as a UEF and locates qualitative differences in its actual differentiated constitutive activity, including intrinsic constraint organization. A case in which the full constitutive organization occurs without experience is therefore not an alternative realization of that organization under IER. It is a denial of the proposed identity.
 
 The modal appearance remains intelligible because the concepts used on the two sides are not cognitively substitutable. One concept is applied through first-person instantiation; the other is applied through structural description. Conceivability under those distinct modes of access does not automatically establish metaphysical possibility.
 
@@ -116,9 +119,9 @@ This response blocks a direct move from apparent separability to ontological sep
 
 The inverted-spectrum case imagines two subjects who are behaviorally or functionally alike while the qualitative organization of their color experience is systematically reversed. The case asks whether phenomenal character can vary while the relevant physical facts remain fixed.
 
-IER distinguishes coarse equivalence from identity of intrinsic organization. Behavioral reports, discriminations, and computational roles may remain stable while finer physical organization differs. Such a case presents no contradiction for IER: different intrinsic constraint organization can be different experience despite functional resemblance.
+IER distinguishes coarse equivalence from identity of intrinsic organization. Behavioral reports, discriminations, and computational roles may remain stable while finer physical organization differs. Such a case presents no contradiction for IER: different actual constitutive activity can differ qualitatively despite functional resemblance.
 
-If the scenario instead fixes every physical relation constitutive of the UEF, inversion is excluded. Under IER, qualitative differences are differences in intrinsic constraint organization. Holding that organization completely fixed while changing qualitative character asserts both identity and non-identity of the same regime.
+If the scenario instead fixes every physical relation constitutive of the UEF, inversion is excluded. Under IER, qualitative differences require differences in actual constitutive activity. Holding that complete activity fixed while changing its qualitative character contradicts the proposed identity. Holding only selected support, geometry or a participant roster fixed does not establish that complete physical equality; rates, timing and pathways can still differ.
 
 IER thus permits functionally hidden qualitative differences only where the underlying constitutive organization differs. It rules out an inversion that floats free of all such difference.
 
@@ -227,7 +230,7 @@ The cases above yield several distinct results.
 
 IER does not infer experience from intelligence, representation, report, semantics, computation, or behavioral similarity. It does not infer nonphysical ontology from the inability of description to reproduce instantiation. It does not permit experiential presence or character to vary independently once the complete physical organization constitutive of a UEF has been fixed. It does not posit a further mechanism that produces experience from that organization.
 
-Several questions remain outside what this document establishes, including the empirical mechanisms that sustain global integration and the detailed mapping between qualitative variation and intrinsic constraint organization. Neither is answered merely by applying the identity claim to a classic thought experiment.
+Several questions remain outside what this document establishes, including the empirical mechanisms that sustain global integration and the detailed correspondence between qualitative variation and actual differentiated constitutive activity. Neither is answered merely by applying the identity claim to a classic thought experiment.
 
 ## Final Compression
 

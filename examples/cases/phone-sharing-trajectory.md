@@ -4,21 +4,28 @@ ier:
   role: CASE
   layer: examples
   domain:
-    - behavior
-    - situations
-    - trajectories
+  - behavior
+  - situations
+  - trajectories
   category: applied_analysis
   status: draft
   filename: phone-sharing-trajectory.md
   requires:
     structural:
-      - IER-emotions
-      - IER-cognition
-      - IER-interpretation
-      - IER-situations
-      - IER-models-and-situations
-      - IER-affordances
-      - IER-action
+    - IER-emotions
+    - IER-cognition
+    - IER-interpretation
+    - IER-situations
+    - IER-models-and-situations
+    - IER-affordances
+    - IER-action
+  aligned_with:
+  - certification: 10.12.5-core-theory
+    reviewed_on: '2026-12-05'
+    review: 55458023b75725b5c1042da7b6eb119975e197e2:traceability/reviews/public-repo-canon-10.12.5.md#member-85
+  - certification: 10.12.5-public-repo-canon
+    reviewed_on: '2026-12-05'
+    review: df9aa54a1eee461a81844ea3f22746886d4e76bc:traceability/reviews/public-repo-canon-10.12.5-current-annotations.md#member-85
 ---
 
 # Finding the Constraint

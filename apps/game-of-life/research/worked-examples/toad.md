@@ -89,9 +89,10 @@ starts from the tight two-row bounding box, one row above this local A when
 given the same placement origin. Use the fixtures for these coordinate tables.
 
 `make test-unit TEST_CASE=toad-period` checks exact phases and step counts in
-the implementation. The proposed
-[statistics plan](../persistence-statistics-plan.md) adds interval turnover
-and provenance measurements; they are not current UI features.
+the implementation. The [statistics and recorder contract](../persistence-statistics-plan.md)
+describes implemented headless interval turnover and provenance records. These
+remain separate from the interactive UI and do not establish the full physical
+membership or continuity relation.
 
 Source: `Game-of-Life-Toad.md` and the later bilateral-participation discussion
 in `2-gol-chat.md` from the original `_work/gol-tree` handoff.

@@ -17,7 +17,7 @@ This document therefore uses *Abhidharma* for the wider Sanskrit-named family of
 
 ## Current Physical and Comparative Scope
 
-The [current relation-stack explanation](IER-abhidharma.md#current-ier-premises) keeps independently typed support closure, ownership, all five membership conditions and all five produced-and-inherited continuity conditions separate. Mere causal sequence, co-arising or recurrent organization supplies none of them by itself. Ordinary continuation need not contain fresh collapse; numerical identity can end without a system-wide experiential gap. A traditional moment, an interpretive category and a subject token therefore remain different objects.
+The [current relation-stack explanation](IER-abhidharma.md#current-ier-premises) keeps independently justified present organization, ownership, all five membership conditions and all five produced-and-inherited continuity conditions separate. Mere causal sequence, co-arising or recurrent organization supplies none of them by itself. Ordinary continuation need not contain fresh collapse; numerical identity can end without a system-wide experiential gap. A traditional moment, an interpretive category and a subject token therefore remain different objects.
 
 The physical identity proposal is abductive and a posteriori. This comparison neither identifies a concrete UEF nor establishes qualitative correspondence, doctrinal truth or liberation from a physical geometry.
 

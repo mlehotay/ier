@@ -25,7 +25,7 @@ This remains a neutral inventory. The separate companion
 assesses current commitments, evidence levels and residual burdens against
 these entries. It does not turn the inventory into a defense of IER or a
 list of solved problems. The [metaphysical exposition](metaphysical-account-of-the-uef-process-subject.md)
-and [final research synthesis](strawson-process-subject-final-report.md) reflect
+and [research synthesis](strawson-process-subject-synthesis.md) reflect
 the implemented formulation and completed Phase 9/S5; research closure does
 not establish empirical adequacy.
 

@@ -1,9 +1,12 @@
 ---
 ier:
   aligned_with:
-  - certification: 10.11.6-core-theory-r2
-    reviewed_on: '2026-10-17'
-    review: b8fada6a831d790d66f1c65b33ed8877577575f1:traceability/reviews/batch-12.md#member-8
+  - certification: 10.12.5-core-theory
+    reviewed_on: '2026-12-05'
+    review: 55458023b75725b5c1042da7b6eb119975e197e2:traceability/reviews/public-repo-canon-10.12.5.md#member-24
+  - certification: 10.12.5-public-repo-canon
+    reviewed_on: '2026-12-05'
+    review: df9aa54a1eee461a81844ea3f22746886d4e76bc:traceability/reviews/public-repo-canon-10.12.5-current-annotations.md#member-24
   tier: T2
   role: BRIDGE
   layer: pipeline
@@ -135,7 +138,8 @@ Earlier IER formulations centered on:
 
 > owned collapse of alternatives.
 
-Collapse remains essential, but it is not sufficient.
+Collapse retains its essential role when irreversible foreclosure is claimed;
+it is not required for every exercise of reversible trajectory shaping.
 
 Bias can shape reversible continuation. A completed canonical pipeline episode retains the order:
 
@@ -286,17 +290,16 @@ It means:
 
 Freedom operates within robustness margins.
 
-High robustness:
+In a specified high-tolerance model, a perturbation may remain within the
+organization under study. A lower-tolerance comparison may instead reorganize
+or lose that local pattern. For example, stipulate the same perturbation in
+two models with different deformation tolerances. The first retains its task
+organization while the second crosses its stated organizational boundary.
+This is a conditional robustness comparison, not a clinical profile or a
+derivation of escalation, experiential failure or a degree of freedom.
 
-* perturbations remain within regime,
-* micro-adjustments propagate gradually,
-* excursions reabsorb.
-
-Low robustness:
-
-* small redistributions trigger transition,
-* escalation accelerates,
-* boundary phenomena loom.
+Reversible adjustment and actual support loss remain separate questions.
+Local pattern loss alone also does not establish UEF cessation.
 
 Robustness does not create freedom.
 It shapes how flexibly deformation can unfold.
@@ -317,14 +320,12 @@ architectural preclusion, not coercion.
 
 ### Compulsion
 
-In compulsion:
-
-* curvature steepens internally,
-* viability canalizes,
-* robustness erodes,
-* redirection becomes unstable.
-
-Deformation remains internal but becomes increasingly narrow and rigid.
+Compulsion motivates investigation of recurrent organization that makes
+redirection difficult. In a stipulated canalized case, an alternative remains
+physically admissible while its recruitment or switching cost becomes hard to
+sustain. That comparison does not establish a universal compulsion mechanism,
+eroding robustness or an inevitable progression toward failure. Actual
+recruitment, costs, ownership and physical alternatives need their own evidence.
 
 Practical redirection can diminish through severe canalization without canonical collapse. Actual loss of reachable alternatives requires its separate irreversible comparison.
 
@@ -394,7 +395,8 @@ It clarifies structure only.
 Under Informational Experiential Realism:
 
 * There is no inner chooser.
-* There is no controller layer.
+* There is no additional controller layer outside the physical operation;
+  ordinary physical control functions remain possible.
 * There is no freedom-from-law.
 * Refusal introduces no veto faculty and may remain reversible before collapse.
 

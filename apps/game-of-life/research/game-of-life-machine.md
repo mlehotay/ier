@@ -28,9 +28,12 @@ grid sites stay fixed.
 The controls let the investigator initialize, pause, step, run and load
 patterns. They are experimental controls, without the Christmas tree panel's
 assigned cognition role. The current application supplies bounded and toroidal
-worlds, built-in patterns and `.cells` loading. It has no interactive arbitrary
-cell-toggle command, trajectory recorder, automatic pattern tracker or
-ownership analyzer. Use prepared starting fixtures for the interventions below.
+worlds, built-in patterns and `.cells` loading. The interactive UI has no
+arbitrary cell-toggle command, automatic pattern tracker or ownership analyzer.
+The separate fixed-world recorder exports complete trajectories and explicit
+step/install histories through the same native engine. Use prepared starting
+fixtures for interactive interventions; use the [relation reference](relations.md)
+for recorded research comparisons.
 
 ## Start with persistence
 
@@ -100,7 +103,7 @@ Changing the initial cells compares different lawful trajectories. A family
 of perturbations must be declared explicitly; it is a different object from
 the outgoing successor set of one fixed grid.
 
-Current [Unity](../../../IER/IER-unity.md#structural-basis) withdraws
+Current [Unity](../../../IER/IER-unity.md) withdraws
 successor-support non-factorization as a necessary unity condition. Singleton
 support alone supplies neither unity nor disunity. The development repository's
 `IER/IER-game-of-life.md`, “Deterministic Support and Ordinary Succession,”
@@ -116,11 +119,13 @@ IER collapse requires the distinct foreclosure account under
 
 The worked examples give coordinates, expected transitions and executable
 starting fixtures. Existing tests verify basic glider and toad behavior. The
-draft statistics plan proposes turnover, recurrence, spatial extent,
-intervention comparison and event provenance. No new analysis code is supplied
-by these documents.
+[statistics and recorder contract](persistence-statistics-plan.md) distinguishes
+implemented whole-board turnover, recurrence, extent, paired comparisons and
+production/event records from proposed live-run ages, region tracking and
+stronger constitutive analysis. These are headless research tools, not new UI
+features or an ownership criterion.
 
-The [research overview](README.md#proposed-sequence-of-investigations) keeps
+The [research overview](README.md#examples-and-apparatus) keeps
 questions, protocols and eventual evidence together in this app, alongside
 the simulator and fixtures. The
 `examples/collections/christmas-tree/christmas-tree-machine.md`

@@ -1,9 +1,12 @@
 ---
 ier:
   aligned_with:
-  - certification: 10.11.6-core-theory-r2
-    reviewed_on: '2026-10-17'
-    review: b8fada6a831d790d66f1c65b33ed8877577575f1:traceability/reviews/batch-14.md#member-2
+  - certification: 10.12.5-core-theory
+    reviewed_on: '2026-12-05'
+    review: 55458023b75725b5c1042da7b6eb119975e197e2:traceability/reviews/public-repo-canon-10.12.5.md#member-11
+  - certification: 10.12.5-public-repo-canon
+    reviewed_on: '2026-12-05'
+    review: df9aa54a1eee461a81844ea3f22746886d4e76bc:traceability/reviews/public-repo-canon-10.12.5-current-annotations.md#member-11
   tier: T3
   role: CONSTRAINT
   layer: framework
@@ -89,7 +92,7 @@ specification and canon-binding derivatives.
 | Constitutive / explanatory claim | Entailed: Experience is identical to the operation of a physical system as a Unified Experiential Field (UEF): a globally integrated, temporally continuous dynamical regime under coherent intrinsic constraint. Identity, rather than causal production or correlation, is the explanatory form. |
 | Unity | Entailed conditionally: A qualifying UEF is one total experience-as-process. Mere participation does not create subsidiary subjects; independently qualifying nested or overlapping operations remain possible under their own physical typing. |
 | Subject individuation | Entailed conditionally: If a UEF is instantiated, it constitutes one experiential subject. Subjecthood is categorical within that regime, while nesting, overlap, and the attribution of concrete boundaries remain open unless structurally excluded. |
-| Qualitative character | Explicit: Qualitative differences are differences in the UEF's organized intrinsic constraint and participation structure. Qualia are not additional primitive properties. |
+| Qualitative character | Explicit: Qualitative differences require differences in the qualifying operation's actual differentiated constitutive activity, including intrinsic constraint organization. Selected support, geometry or participation descriptions can omit relevant rates, timing and pathways; their equality alone establishes no phenomenal equivalence. Qualia are not additional primitive properties, and not every physical difference is a distinct quality. |
 | Temporal commitments | Explicit: Nonzero-duration stages require continuous owned closure, operational production, typed inheritance, operation-mediated change and unique successor and predecessor. Ordinary succession needs no fresh collapse. A clinical or organizational interruption label does not prove cessation; a genuine qualifying gap suffices to end the token, while another failed stage clause can end it without a gap. Restart capacity and later recall do not restore numerical identity. |
 | Epistemic commitments | Entailed: Experience has no intrinsic authority concerning truth, reference, external reality, or its own ontology. Felt certainty and meaning are organizational facts, not epistemic guarantees. |
 | Empirical operationalization | Explicit refusal: No behavioral, architectural, computational, or neural proxy is licensed by IER as a criterion or measurement of experiential presence. Ordinary empirical inquiry into physical organization remains possible. |

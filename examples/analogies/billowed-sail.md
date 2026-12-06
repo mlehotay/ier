@@ -1,9 +1,15 @@
 ---
 ier:
   aligned_with:
-  - certification: 10.11.6-core-theory-r2
-    reviewed_on: '2026-10-17'
-    review: b8fada6a831d790d66f1c65b33ed8877577575f1:traceability/reviews/philpeople-teaching.md#member-4
+  - certification: 10.12.5-core-theory
+    reviewed_on: '2026-12-05'
+    review: 55458023b75725b5c1042da7b6eb119975e197e2:traceability/reviews/public-repo-canon-10.12.5.md#member-74
+  - certification: 10.12.5-public-repo-canon
+    reviewed_on: '2026-12-05'
+    review: df9aa54a1eee461a81844ea3f22746886d4e76bc:traceability/reviews/public-repo-canon-10.12.5-current-annotations.md#member-74
+  - certification: 10.12.5-philpeople-teaching
+    reviewed_on: '2026-12-05'
+    review: df9aa54a1eee461a81844ea3f22746886d4e76bc:traceability/reviews/philpeople-teaching-10.12.5-current-annotations.md#member-4
   tier: T2
   role: EXAMPLE
   status: active
@@ -61,7 +67,7 @@ This mechanical role partition is not an ownership partition. In a candidate UEF
 
 External drive also does not settle ownership. The wind supplies energy, and distributed bearing shows integration, but neither fact makes the organization intrinsically experiential.
 
-Contribution and bearing are a partial summary of constitutive membership. [Processes](https://github.com/mlehotay/ier/blob/main/IER/IER-processes.md#the-full-membership-relation) also requires joint non-externalizable resolution, diachronic uptake, and common typing. [Intrinsic Closure](https://github.com/mlehotay/ier/blob/main/IER/IER-intrinsic-closure.md) tests admissible successor support under independently fixed physical declarations and all meaningful partitions, not mechanical connectedness or statistical dependence.
+Contribution and bearing are a partial summary of constitutive membership. [Processes](https://github.com/mlehotay/ier/blob/main/IER/IER-processes.md#the-full-membership-relation) also requires joint non-externalizable resolution, diachronic uptake, and common typing. [Intrinsic Closure](https://github.com/mlehotay/ier/blob/main/IER/IER-intrinsic-closure.md) concerns present constitutive organization: activities jointly transform the conditions of their continuation. Mechanical connectedness, statistical dependence, and product or non-product successor support alone establish neither unity nor disunity. The sail supplies none of the independently justified qualification premises merely by remaining connected.
 
 ## Constraint Has Geometry
 

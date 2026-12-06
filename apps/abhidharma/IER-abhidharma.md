@@ -83,11 +83,42 @@ It is:
 
 ## Current IER Premises
 
-The [Specification](../../IER/IER-specification.md) retains normative authority. [Intrinsic Closure](../../IER/IER-intrinsic-closure.md) compares one global outgoing successor fibre with products of its own projections across an exhaustive, independently fixed family of meaningful physical partitions. [Ownership](../../IER/IER-ownership.md) asks where the same burden is non-externalizably borne and resolved. [Processes](../../IER/IER-processes.md) jointly requires contribution, global bearing, joint resolution, diachronic uptake and common typing.
+The [Specification](../../IER/IER-specification.md) retains normative authority.
+A UEF must be globally integrated, temporally continuous, self-sustaining and
+under coherent intrinsic constraint. [Intrinsic Closure](../../IER/IER-intrinsic-closure.md)
+describes one self-updating organization whose constituent activities jointly
+transform the conditions of their own continuation. Product and non-product
+successor supports describe recombinable possible results; neither establishes
+unity or disunity, and non-factorization is not a necessary UEF condition.
+The concrete organization still requires independent physical justification.
+
+[Ownership](../../IER/IER-ownership.md) asks where the relevant burden is
+non-externalizably borne and resolved. [Processes](../../IER/IER-processes.md)
+jointly requires contribution, global bearing, joint resolution, diachronic
+uptake and common typing. Co-arising factors or reciprocal conditioning do not
+by themselves establish that organization, ownership or membership.
 
 [Continuity](../../IER/IER-continuity.md) requires continuous owned closure, produced succession, physically effective typed irreversible inheritance, operation-mediated change and unique successor and predecessor in a fixed domain. A token is a maximal one-to-one chain under that full relation. Recurrence, smoothness, copied content or a causally connected stream does not establish it. A token can end without a system-wide absence of experience.
 
 Ordinary continuation can remain reversible; a separately established foreclosure has its conditional pipeline account. An Abhidharma sequence does not supply a collapse at every moment. Independently qualifying nested or overlapping operations remain possible; traditional item counts establish neither their presence nor their absence. The experiential identity proposal remains abductive and a posteriori. Association or taxonomy reconstruction is a different burden from physical qualification and identity warrant.
+
+### Descriptive resources used by this comparison
+
+The following wider definition owners supply vocabulary beyond the constitutive
+core. Their bounded meanings are stated here so the public comparison does not
+depend on treating an unexported source as an unexplained premise.
+
+| Resource and development owner | Meaning used here | What a traditional label does not establish |
+| --- | --- | --- |
+| Signature / typology — `IER-structural-signatures.md`, `IER-structural-typology.md`, `IER-taxonomy.md` | Descriptive compression and grouping of recurrent continuation geometry. | A dhamma type is not already one physical signature or an additional ontological kind. |
+| Coordinates / projections — `IER-coordinate-systems.md`, `IER-projections.md` | Different bounded descriptions of the same physically interpreted organization. | Similar translated words do not establish common relata or physical equivalence. |
+| Trajectory / regime — `IER-trajectory.md`, `IER-regimes.md` | Actual ordered continuation and a persistent manner of organization. | A consciousness sequence is not automatically one maximal subject token. |
+| Capture / fixation / attractor — `IER-capture.md`, `IER-fixation.md`, `IER-attractors.md` | The capture owner concerns institutional constraint capture; fixation concerns bias canalization; attractors concern recurrent organization. These are distinct explanatory resources, not one mechanism. | The attachment study's “appetitive capture” is a candidate description, not an identification with institutional capture. Craving or clinging supplies no variables, basin, cost function or mechanism by itself. |
+| Interpretation — `IER-interpretation.md` | Organization of underdetermined possibilities into navigable continuation. | Doxastic appropriation does not become physical ownership or numerical identity. |
+
+These resources motivate reconstruction questions, not completed identifications.
+The [Ethics](../../IER/IER-specification.md#ethical-commitments) commitments do
+not identify wholesomeness, liberation or no-self with flexibility or breadth.
 
 ## Six Analytical Layers
 

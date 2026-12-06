@@ -1,9 +1,15 @@
 ---
 ier:
   aligned_with:
-  - certification: 10.11.6-core-theory-r2
-    reviewed_on: '2026-10-17'
-    review: b8fada6a831d790d66f1c65b33ed8877577575f1:traceability/reviews/philpeople-teaching.md#member-1
+  - certification: 10.12.5-core-theory
+    reviewed_on: '2026-12-05'
+    review: 55458023b75725b5c1042da7b6eb119975e197e2:traceability/reviews/public-repo-canon-10.12.5.md#member-45
+  - certification: 10.12.5-public-repo-canon
+    reviewed_on: '2026-12-05'
+    review: df9aa54a1eee461a81844ea3f22746886d4e76bc:traceability/reviews/public-repo-canon-10.12.5-current-annotations.md#member-45
+  - certification: 10.12.5-philpeople-teaching
+    reviewed_on: '2026-12-05'
+    review: df9aa54a1eee461a81844ea3f22746886d4e76bc:traceability/reviews/philpeople-teaching-10.12.5-current-annotations.md#member-1
   tier: T4
   role: COMPRESSION
   status: canonical
@@ -179,10 +185,15 @@ They are physically available continuations.
 
 Experience operates at the boundary between:
 
-- sedimented history — prior physical change persisting as present organization; and
+- inherited physical history — prior physical change persisting as present organization; and
 - admissible continuation — the physical future still reachable from the present configuration.
 
 Present organization shapes what can happen next. Actual continuation changes the system that will confront the next frontier.
+
+Canonical sedimentation has a narrower role within this physical history:
+history-stabilization of foreclosure-induced deformation following collapse,
+welding, and propagation. Ordinary succession and persistence alone do not
+establish that sequence.
 
 The core diachronic relation can therefore be compressed as:
 
@@ -256,7 +267,7 @@ The substrate, organism, memories, dispositions, and capacity to sustain a UEF m
 
 ## Qualitative Character
 
-IER identifies qualitative difference with physical difference in the organization of the UEF's intrinsic constraint.
+Qualitative differences require differences in the actual differentiated constitutive activity of the qualifying UEF, including its intrinsic constraint organization. Selected support, geometry or participation descriptions may omit qualitatively relevant timing, rates or pathways. Their equality alone establishes no phenomenal equivalence, and not every physical difference is a distinct quality.
 
 It does not posit an additional phenomenal property requiring a bridge from physical organization to experience.
 
@@ -281,7 +292,7 @@ IER treats familiar features of experience as consequences or explanatory aspect
 - ownership — constraint and resolution cannot be externalized from that organization;
 - continuity — successive stages belong to one self-producing history-bearing process;
 - temporality — sedimented history and admissible continuation meet at an active frontier;
-- qualitative difference — intrinsic organization differs;
+- qualitative difference — actual constitutive activity differs; coarse geometry alone need not capture it;
 - history — prior consequences remain physically effective in present organization;
 - memory — contingent present re-entry can organize that history as lived past;
 - possibility — unrealized continuation remains physically admissible before foreclosure; and

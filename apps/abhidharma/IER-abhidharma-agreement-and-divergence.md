@@ -24,7 +24,7 @@ Physical organization does not first exist and then generate experience. The phy
 
 ## Current Physical and Comparative Scope
 
-The [current relation-stack explanation](IER-abhidharma.md#current-ier-premises) keeps independently typed support closure, ownership, all five membership conditions and all five produced-and-inherited continuity conditions separate. Mere causal sequence, co-arising or recurrent organization supplies none of them by itself. Ordinary continuation need not contain fresh collapse; numerical identity can end without a system-wide experiential gap. A traditional moment, an interpretive category and a subject token therefore remain different objects.
+The [current relation-stack explanation](IER-abhidharma.md#current-ier-premises) keeps independently justified present organization, ownership, all five membership conditions and all five produced-and-inherited continuity conditions separate. Mere causal sequence, co-arising or recurrent organization supplies none of them by itself. Ordinary continuation need not contain fresh collapse; numerical identity can end without a system-wide experiential gap. A traditional moment, an interpretive category and a subject token therefore remain different objects.
 
 The physical identity proposal is abductive and a posteriori. This comparison neither identifies a concrete UEF nor establishes qualitative correspondence, doctrinal truth or liberation from a physical geometry.
 
@@ -52,7 +52,7 @@ Before classifying any result, the comparison must separate:
 
 | Axis | Limited convergence | Principal divergence or unresolved issue |
 | --- | --- | --- |
-| Structure | Experience is not treated as an undifferentiated homogeneous stream | Abhidharma analyzes dharmas and their assemblages; IER identifies experience with a non-factorizable physical regime |
+| Structure | Experience is not treated as an undifferentiated homogeneous stream | Abhidharma analyzes dharmas and their assemblages; IER proposes identity with a qualifying jointly self-updating physical operation |
 | Taxonomy | Recurring organizations can be systematically differentiated | Abhidharma types are school-specific technical categories; IER signatures are non-ontological descriptive compressions |
 | Conditionality | Present organization depends on structured relations, not isolated items | The two frameworks specify different relata, relations, and explanatory purposes |
 | Method | Ordinary-language descriptions are inadequate | Abhidharma is exegetical, contemplative, scholastic, and soteriological; IER is a contemporary physical theory and research program |
@@ -113,7 +113,7 @@ This is a structured unity, not a bag of independently existing inner components
 
 ### IER
 
-Under the identity proposal, one independently qualifying UEF operation is one subject. Support non-factorization, non-externalizable ownership, full membership and the complete stage relation jointly carry that conditional account. Processes may participate to different degrees without becoming fractional subjects. Unity is not produced by binding representations for an internal observer.
+Under the identity proposal, one independently qualifying UEF operation is one subject. All four UEF conditions, independently justified present organization, non-externalizable ownership, full membership and the complete stage relation constrain that conditional account. Successor-support non-factorization is not a necessary unity condition; the support comparison supplies no subject verdict. Processes may participate to different degrees without becoming fractional subjects. Unity is not produced by binding representations for an internal observer.
 
 ### Assessment
 
@@ -122,7 +122,7 @@ Both frameworks reject an undifferentiated mental substance and both analyze org
 - A citta-cetasika assemblage is not thereby a UEF.
 - A cetasika is not thereby a participating process.
 - Sharing an object is not thereby global intrinsic constraint.
-- Co-arising is not thereby non-factorizability.
+- Co-arising is not thereby joint self-updating organization or non-externalizable resolution.
 - A single consciousness moment is not thereby one numerically distinct IER subject.
 
 A genuine comparison would need to show whether an independently identified UEF organization predicts any Theravāda association or exclusion rule. Without that derivation, "assemblage" and "unity" remain analogous words applied to differently specified structures.

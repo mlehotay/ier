@@ -1,9 +1,12 @@
 ---
 ier:
   aligned_with:
-  - certification: 10.11.6-core-theory-r2
-    reviewed_on: '2026-10-17'
-    review: b8fada6a831d790d66f1c65b33ed8877577575f1:traceability/reviews/batch-12.md#member-14
+  - certification: 10.12.5-core-theory
+    reviewed_on: '2026-12-05'
+    review: 55458023b75725b5c1042da7b6eb119975e197e2:traceability/reviews/public-repo-canon-10.12.5.md#member-58
+  - certification: 10.12.5-public-repo-canon
+    reviewed_on: '2026-12-05'
+    review: df9aa54a1eee461a81844ea3f22746886d4e76bc:traceability/reviews/public-repo-canon-10.12.5-current-annotations.md#member-58
   tier: T2
   role: ELABORATION
   status: canonical
@@ -133,10 +136,17 @@ A live alternative is:
 
 “Possibility” here is physical, not modal or epistemic.
 
-Alternatives are live only so long as:
+The outgoing physical fibre can include failure or dissolution successors.
+Immediate admissibility does not guarantee coherent continuation over a later
+horizon. If a comparison retains only coherent extensions, state that extra
+restriction and horizon explicitly; losing an extension in that subset does
+not by itself remove an immediate physical successor.
 
-* the regime can sustain the coordination patterns they require,
-* without destabilizing global coherence.
+For singular settlement, fix the operative physical successor domain before
+comparing it across foreclosure. A smaller imagined list, a failed later plan,
+or a singleton coherent subset of a larger physical fibre does not establish
+that the full physical support became singular. [Futures](IER-futures.md) and
+[Global Extendability](IER-global-extendability.md) keep these questions distinct.
 
 
 ## No Selector, No Decision Edge - But Real Foreclosure
@@ -154,7 +164,8 @@ There is:
 
 However, this does not mean there is no structural threshold at all.
 
-Settlement occurs through collapse of viability, not through selection.
+Settlement requires physically justified irreversible support loss; a cost or
+viability change alone does not establish it.
 
 More precisely:
 
@@ -185,7 +196,9 @@ As intrinsic constraint redistributes:
 * fragility gradients steepen asymmetrically,
 * certain connected regions of admissible futures become dynamically unreachable.
 
-Each such loss of reachability is atomic collapse.
+Such a loss is canonical collapse only where its connected-region,
+irreversibility, common-typing and intrinsic-constraint conditions are
+independently established. A change of geometry alone is insufficient.
 
 Settlement is not a separate mechanism from collapse.
 
@@ -195,11 +208,12 @@ Rather:
 
 Collapse is local and atomic.
 
-Settlement is the global structural consequence when collapse has eliminated all but one continuation.
+Settlement is the single-continuation outcome in the declared comparison
+domain, not necessarily the whole future of the organism or subject.
 
-No chooser is required.
-No operation is performed.
-The regime continues as what remains viable.
+No additional chooser is required. The lawful physical operation produces
+successors and, where its conditions hold, forecloses continuation. The term
+*settlement* adds no separate selecting operation.
 
 
 ## Clarification: Settlement Is Not the End of Motion
@@ -212,24 +226,25 @@ Settlement does not imply:
 
 A regime may continue unfolding after settlement under inertia and propagation.
 
-What settlement marks is not the end of activity, but the end of multiplicity.
+What singular settlement marks is loss of multiplicity at the stated
+comparison root and domain, not the end of activity or every later alternative.
 
 After settlement:
 
 * alternatives are no longer dynamically reachable,
 * only one continuation remains structurally supportable,
-* ongoing unfolding is inertia-dominant continuation of that singular path.
+* later operation can have a differently organized successor fibre; its
+  alternatives must be assessed at that later frontier.
 
 
 ## Irreversibility and the Arrow of Time (Revised Alignment)
 
 Settlement is inseparable from irreversibility.
 
-If all trajectories were reversible:
-
-* alternatives would never truly disappear,
-* collapse would not produce cured structure,
-* history would not accumulate.
+The irreversible foreclosure asserted here cannot be inferred from ordinary
+motion or a changed description. Its physical comparison must establish that
+the relevant region cannot be recovered under the permitted continuation.
+Generic history dependence is broader than that claim.
 
 Under IER:
 
@@ -276,30 +291,28 @@ This bias is:
 
 > Bias is differential sustainability, not selection.
 
-Futures that preserve regime coherence at lower incremental cost are simply more viable.
+In a specified comparison, lower continuation cost can make a route easier
+to sustain. That comparison supplies no universal law that coherence minimizes
+cost, or that the least costly route is selected.
 
 
 ## Settlement Without Choice vs. Settlement With Choice
 
-Not all settlement qualifies as choice.
+Generic physical singularity, canonical singular settlement and choice proper
+must be distinguished.
 
 ### Settlement Without Choice
 
-Examples include:
+An automatic greeting, fluent utterance or skilled movement can occur without
+a fresh canonical settlement episode. The familiar label supplies neither an
+earlier multiplicity witness nor its irreversible loss. A physical system can
+also have a single continuation from the outset, without choice or fresh
+foreclosure. Such cases explain the ordinary singularity intuition; they are
+not counterexamples to the defined conditions for canonical settlement.
 
-* automatic greetings,
-* fluent speech,
-* skilled action,
-* social adjacency pairs.
-
-In these cases:
-
-* familiar behaviour alone establishes neither live multiplicity nor its absence,
-* ordinary continuation can occur without a fresh settlement episode,
-* lack of felt narrowing does not exclude independently established owned foreclosure.
-
-The reported ease of an utterance can illustrate ongoing coordination, but it does not establish the physical multiplicity or foreclosure comparison.
-
+A nonexperiential mechanical loss of alternatives can illustrate a physical
+comparison. It is not thereby owned canonical collapse or experiential choice.
+Neither ease nor absent deliberation proves absence of a choice-proper event.
 
 ### Settlement With Choice
 
@@ -307,13 +320,18 @@ Choice proper occurs where an independently qualifying UEF owns irreversible for
 
 Choice can foreclose a connected region while more than one continuation remains. Thus choice need not culminate in singular settlement, and a reported decision does not certify either event.
 
-Choice does not cause settlement.
-A settlement episode may include choice if the independent owned-foreclosure conditions hold.
+Where canonical singular settlement occurs through owned foreclosure from
+live multiplicity in a qualifying UEF, the choice-proper conditions also hold.
+Choice is not a further cause selecting the remaining continuation. Conversely,
+choice can leave several alternatives, so it need not produce singular
+settlement. Deliberation is unnecessary for either physical event.
 
 
 ## Where Self and Ownership Enter (Briefly)
 
-Settlement does not require a self.
+A generic single-continuation description need not concern a subject.
+The canonical owned-foreclosure use here presupposes a qualifying UEF; under
+the identity proposal that operation is its subject, without an added self.
 
 Ownership enters because:
 
@@ -330,16 +348,19 @@ Those are treated elsewhere.
 
 ## What Settlement Explains
 
-This account explains:
+The account separates physical occurrence from selection by an extra agent.
+For example, stipulate three live physical continuations, an independently
+qualifying operation and an owned irreversible loss leaving one continuation.
+The same event meets the choice-proper conditions without requiring deliberation
+or a selector. Its inherited consequence can shape later activity when the full
+continuity relation holds.
 
-* why responses can be unchosen yet authored,
-* why deliberation is costly,
-* why regret survives determinism,
-* why responsibility does not require control,
-* why agency feels real without a chooser.
-
-These phenomena fall out of biased, irreversible settlement under intrinsic constraint.
-
+A later report of regret or felt agency is a further phenomenon. Its current
+reproduction, participation and qualitative organization require their own
+account; they do not follow merely from the earlier support becoming singular.
+Likewise, this article derives no universal deliberation cost or responsibility
+verdict. [Agency](IER-agency.md), [Continuity](IER-continuity.md) and the ethical
+owners retain those distinct questions.
 
 ## What This Article Does *Not* Claim
 
