@@ -202,12 +202,12 @@ In recurrent regulation, present organization shapes physical activity whose
 effects change the conditions of further activity. A functional controller
 description can explain this coupling without an additional executive. Where
 the full relation stack qualifies one continuing UEF, that owned formation of
-its trajectory is *Diachronic Freedom*.
+its trajectory is diachronic freedom, as described in *IER-diachronic-freedom*.
 
 Freedom does not act on the operation as another mechanism. It describes the
 ownership and temporal organization of the same physically occurring activity.
-The *Free Will* micro-adjustment account and
-*Gymnast* example make its reversible contribution explicit.
+The *IER-free-will* micro-adjustment account and
+*IER-gymnast* example make its reversible contribution explicit.
 Choice proper requires the distinct owned foreclosure event under live
 multiplicity; post-collapse incorporation retains its separate conditions.
 
@@ -221,7 +221,7 @@ of successful correction establishes those conditions by itself.
 
 In this account, *topology* describes the organization of admissible
 continuation: reachability, exclusion, connectivity, and factorization in the
-regime-relative successor structure. *Trajectory* describes realized
+regime-relative successor structure. *IER-trajectory* describes realized
 continuation through that structure.
 
 Their reciprocal relation is:

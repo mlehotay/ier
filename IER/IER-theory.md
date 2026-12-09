@@ -38,7 +38,7 @@ ier:
 ## Conceptual Backbone and Explanatory Integration
 
 **Informational Experiential Realism (IER v10.12.4)**\
-*Tier 1 - Foundational - Non-Normative - Canon-Constrained*
+*T1 · Foundational · Non-Normative · Canon-Constrained*
 
 ## Status, Scope, and Authority
 

@@ -303,8 +303,8 @@ operation is the regime as physically occurring and doing its regime-level
 work. These terms mark different explanatory views of the same physical
 organization rather than additional ontological layers.
 
-The formal synchronic condition belongs to *Intrinsic Closure*. Candidate
-processhood does not anticipate its verdict. *Closure Under Consequence*
+The formal synchronic condition belongs to *IER-intrinsic-closure*. Candidate
+processhood does not anticipate its verdict. *IER-closure-under-consequence*
 explains how production and inheritance belong to one continuing operation
 without turning this process vocabulary into another closure test.
 
@@ -612,7 +612,7 @@ consequence inheritance, operation-mediated change, and two-sided unique
 continuation. Branching, fusion, reconstruction, or resemblance alone cannot
 supply that relation.
 
-This is the diachronic relation summarized by *Intrinsic Closure* and
+This is the diachronic relation summarized by *IER-intrinsic-closure* and
 explained through closure under consequence. Generic uptake, recurrence,
 state dependence, gradual change, or causal descent cannot substitute for any
 of its jointly required conditions.

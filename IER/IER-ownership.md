@@ -52,8 +52,8 @@ ier:
 
 This article explains the ownership relation committed by the Specification
 and translates familiar ownership language without adding a self-entity,
-criterion, threshold, diagnostic, or ethical rule. *Intrinsic Closure*,
-*Processes*, *Continuity*, and *Agency* retain their respective conditions.
+criterion, threshold, diagnostic, or ethical rule. *IER-intrinsic-closure*,
+*IER-processes*, *IER-continuity*, and *IER-agency* retain their respective conditions.
 Phenomenology, report, and felt control do not establish physical qualification
 or provide privileged access to external truth.
 

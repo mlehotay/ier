@@ -55,7 +55,7 @@ It:
 * introduces no causal or teleological mechanisms
 * establishes no criteria, thresholds, or diagnostics
 
-The *IER specification* and the Tier-1 foundation layer retain ontological and structural authority.
+The *IER-specification* and the Tier-1 foundation layer retain ontological and structural authority.
 
 This document is foundation-level but does not override the specification.
 
@@ -176,7 +176,7 @@ Constraint and information are structurally distinct.
 
 Constraint concerns the lawful restriction on transitions.
 
-Information concerns the exclusion of otherwise admissible continuations produced by organization under constraint, as defined in *IER information*.
+Information concerns the exclusion of otherwise admissible continuations produced by organization under constraint, as defined in *IER-information*.
 
 Constraint defines the space of admissible continuation.
 
@@ -202,7 +202,7 @@ Constraint exists wherever physical law restricts continuation.
 
 Intrinsic closure is a stronger condition.
 
-As clarified in *IER intrinsic-closure*, present unity concerns one self-updating organization whose constituent activities jointly transform the conditions of their own continuation. Its concrete physical attribution requires independent evidence; the earlier necessary support-factorization condition is withdrawn.
+As clarified in *IER-intrinsic-closure*, present unity concerns one self-updating organization whose constituent activities jointly transform the conditions of their own continuation. Its concrete physical attribution requires independent evidence; the earlier necessary support-factorization condition is withdrawn.
 
 For two physically meaningful subsystem blocks, the following is a pedagogical support comparison, not the intrinsic-closure condition:
 
@@ -238,7 +238,7 @@ Synchronic closure alone does not establish that the burden is internally borne 
 
 ## Constraint and Collapse
 
-Collapse is defined in *IER collapse* as:
+Collapse is defined in *IER-collapse* as:
 
 > the irreversible foreclosure of a connected region of admissible futures at the history-future boundary under intrinsic constraint.
 

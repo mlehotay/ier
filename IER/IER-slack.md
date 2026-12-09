@@ -66,7 +66,7 @@ the Specification takes precedence and the conflicting statement is void.
 All informational language is used strictly as descriptive shorthand for:
 
 > physically instantiated state distinctions that modulate a system’s own future dynamics under intrinsic constraint,
-> as defined in Specification II.A (Physical Information).
+> as defined in [Physical Information](IER-specification.md#physical-information-derived).
 
 No informational, semantic, representational, or agentive primitives are introduced.
 
@@ -378,13 +378,13 @@ condition alone does not establish the remaining qualifying relations.
 
 A selected output or description interface can omit the physical distinctions that decide slack, closure, or ownership. Equal outputs at that interface do not establish equal complete physical organization or experiential status.
 
-This article supplies no theorem that slack-admitting and qualifying systems can be made equal in all third-person observables. *Diagnostics* preserves the distinction between physical inquiry, operational individuation, concrete attribution, and phenomenal certification. The slack exclusion is conditional on independently justified physical relations, not an empirical oracle.
+This article supplies no theorem that slack-admitting and qualifying systems can be made equal in all third-person observables. *IER-diagnostics* preserves the distinction between physical inquiry, operational individuation, concrete attribution, and phenomenal certification. The slack exclusion is conditional on independently justified physical relations, not an empirical oracle.
 
 ## Relation to the IER Corpus
 
 This document:
 
-* preserves the attribution limits explained in *IER diagnostics*
+* preserves the attribution limits explained in *IER-diagnostics*
 * explains why function, computation, or access alone cannot establish a qualifying operation
 * supports categorical subjecthood
 * blocks graded experience and blocks collective experience for slack-admitting,
@@ -414,9 +414,9 @@ Multiplicity without slack remains compatible with intrinsic constraint, includi
 
 For related arguments and consequences, see:
 
-* *IER diagnostics* - why experience cannot be detected or certified
-* *IER contrast* - why slack-admitting frameworks are incompatible with IER
-* *IER saturation* - concrete intuition for *how* informational slack disappears
+* *IER-diagnostics* - why experience cannot be detected or certified
+* *IER-contrast* - why slack-admitting frameworks are incompatible with IER
+* *IER-saturation* - concrete intuition for *how* informational slack disappears
 
 ## Intermission - Structural Fact
 

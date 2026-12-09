@@ -191,7 +191,7 @@ simply deletes an abstract pair. An investigation must justify the physical
 availability and unavailability of the combinations under its lawful relation
 and interventions. No probability weights or frequency estimates enter the
 comparison. The example is the same bounded distinction illustrated in
-*Coherence*, Appendix A; it proves non-factorization only across the stated
+*IER-coherence*, [Appendix A](IER-coherence.md#appendix-a---factorization-examples); it proves non-factorization only across the stated
 partition. It establishes no present-unity or membership verdict.
 
 ## Non-Factorizable Reachability
