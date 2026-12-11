@@ -9,12 +9,14 @@ ier:
   - guardrails_and_orientation
   category: reader_orientation
   filename: IER-tldr.md
-  version: 10.12.5
+  version: 10.12.6
   requires:
     hard:
     - IER-specification
     structural:
     - IER-processes
+    - IER-subjecthood
+    - IER-qualia
     - IER-continuity
     - IER-dynamics
     - IER-ethics
@@ -35,7 +37,7 @@ ier:
 
 ## Physical Identity and the Relational Framework
 
-**Informational Experiential Realism (IER v10.12.5)**\
+**Informational Experiential Realism (IER v10.12.6)**\
 *T4 · Orientation · Non-Normative · Canon-Constrained*
 
 ## Status, Scope, and Authority
@@ -68,6 +70,15 @@ organize continuation; irreversible foreclosure is conditional, not continuous.
 **Categorical subjecthood and moral standing:** cognition and intelligence are
 neither necessary nor sufficient for experience; standing does not scale with
 cognitive sophistication under IER's ethical commitments.
+
+**Qualitative character:** actual differentiated constitutive activity;
+matching selected channels, behavior, or successor support does not establish
+a particular felt quality.
+
+The identity can be written $u=e=s$. It states the proposed identity rather
+than proving it. [Subjecthood](IER-subjecthood.md) explains origin and being a
+subject without requiring reflection; [Qualia](IER-qualia.md) explains character
+and the separate correspondence burden.
 
 Concrete subject attribution remains an empirical question. See the expanded
 [IER Theory Card](IER-quick-start.md#ier-theory-card).
@@ -106,6 +117,10 @@ it is. Uncertainty about which beings have experience calls for care suited
 to the case.
 
 ![IER overview: ordinary physical operation, experiential identity, relational dynamics, explanatory reach, and ethical consequences](../figures/theory/IER-tldr.svg)
+
+For a brief introduction, read [Plain-Language Summary](IER-plain-language-summary.md).
+[Grand Synthesis](IER-grand-synthesis.md) gives the sustained explanation;
+[Quick Start](IER-quick-start.md) supplies the fuller technical card.
 
 ## Non-Goals and Assessment
 

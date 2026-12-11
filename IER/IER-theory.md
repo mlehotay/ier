@@ -28,16 +28,18 @@ ier:
     - IER-slack
     - IER-nonentailment
     - IER-multiscale-uefs
+    - IER-subjecthood
+    - IER-qualia
     guardrails:
     - IER-canon
-  version: 10.12.4
+  version: 10.12.6
 ---
 
 # Theory
 
 ## Conceptual Backbone and Explanatory Integration
 
-**Informational Experiential Realism (IER v10.12.4)**\
+**Informational Experiential Realism (IER v10.12.6)**\
 *T1 · Foundational · Non-Normative · Canon-Constrained*
 
 ## Status, Scope, and Authority
@@ -68,7 +70,7 @@ Where the term *observer* appears, it functions only as a non-normative modeling
 
 ## Abstract
 
-Theory integrates the Specification’s identity proposal with independently typed physical operation, closure, ownership, bilateral membership and full produced-and-inherited continuity. Lawful successor realization is not automatically foreclosure, and architectural labels are not independently justified slack pathways. Numerical identity is neither a selected trajectory nor generic coherence; nested qualification does not sum subjects. The identity warrant remains abductive and a posteriori, distinct from the relation schema and concrete attribution.
+Theory integrates the Specification’s identity proposal with independently typed physical operation, closure, ownership, bilateral membership and full produced-and-inherited continuity. Lawful successor realization is not automatically foreclosure, and architectural labels are not independently justified slack pathways. Numerical identity is neither a selected trajectory nor generic coherence; nested qualification does not sum subjects. Subjecthood elaborates origin without a further recipient; Qualia concerns actual differentiated activity rather than just persistence conditions. The identity warrant remains abductive and a posteriori, distinct from the relation schema and concrete attribution. The ethical commitments require their own defense.
 
 ## Role of Theory in IER
 
@@ -119,6 +121,23 @@ The identity proposal concerns an actual qualifying physical operation, not a gr
 Lawful successor realization need not foreclose alternatives. Curvature can change costs and geometry reversibly; collapse is the separate atomic irreversible loss of a connected reachable region under a physically justified comparison. A completed pipeline includes welding, propagation and sedimentation in their distinct roles, without requiring that full sequence at every successor.
 
 Numerical token identity requires independently individuated stages satisfying continuous owned closure, operational successor production, typed consequence inheritance, operation-mediated change and unique continuation in both directions. A realized path, global coherence, retained capacity or replay alone is insufficient. Full relation qualification remains distinct from the abductive a posteriori experiential identity proposal.
+
+## Origin, Character, and the Continuing Bearer
+
+[Subjecthood](IER-subjecthood.md) explains the onset of a subject as the onset
+of qualifying physical operation: $u=e=s$. A nonqualifying occurrence can have
+particular physical character and consequential relevance to its organization
+without being experiential. Neither consequence nor reflection makes it a
+subject. Under identity, the qualifying operation already is the bearer;
+self-modeling and felt mineness concern further organization within experience.
+
+[Qualia](IER-qualia.md) locates character in actual differentiated constitutive
+activity. The conditions determining membership and numerical persistence do
+not specify every difference in how that activity occurs. A model of available
+continuation can omit relevant timing, rates, pathways, and physical history.
+Particular correspondence needs its own warrant. These distinctions explain
+the roles of onset, character, and persistence without making the identity
+equation an independent proof.
 
 ## Unity Without Aggregation
 
@@ -225,14 +244,19 @@ This document integrates the proposed qualifying relations and their exclusions;
 
 It does not derive ethical consequences.
 
-All ethical claims that follow from experiential identity - including:
+The Specification states ethical commitments concerning experiential subjects,
+including:
 
 * categorical moral standing
 * moral harm as organizational damage
 * graded responsibility
 * precaution under experiential uncertainty
 
-are derived in the canonical ethics framework, which remains subordinate to the IER specification.
+These commitments are elaborated in the canonical ethics framework, which
+remains subordinate to the IER specification. Identifying the experiential
+bearer does not by itself demonstrate that standing and precaution follow
+necessarily from physical identity; that normative inference requires its own
+defense.
 
 No ethical conclusions are licensed by explanatory theory alone.
 

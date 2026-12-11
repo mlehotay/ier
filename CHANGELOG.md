@@ -5,6 +5,21 @@ source selection. Entries group updates within each version series; routine
 edits and individual commits are omitted. Dates identify recorded source-era
 boundaries or explicitly identified public milestones.
 
+## v10.12.6 - Subjecthood, explanatory consolidation and current navigation
+
+Development era opened 6 December 2026 after the v10.12.5 closeout. Citation
+metadata identifies that source era; it is not a publication release.
+
+- Consolidates the source account of subjecthood and differentiated activity,
+  while concrete physical qualification and qualitative correspondence retain
+  their separate evidence requirements.
+- Refreshes local reading routes, philosophical exposition and source-era
+  navigation. Changed sources and proposed selection additions require bounded
+  review; historical certificates retain their immutable source snapshots.
+- Keeps publication editions, hosted synchronization and uploads separate from
+  local source maintenance. This entry records no new hosted publication or
+  issued v10.12.6 certificate.
+
 ## v10.12.5 - Completed qualitative account and theoretical completion
 
 Development era opened 2 December 2026 after the accepted v10.12.4 discovery

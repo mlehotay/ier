@@ -1,9 +1,9 @@
 ---
 ier:
   aligned_with:
-  - certification: 10.12.5-core-theory-r2
-    reviewed_on: '2026-12-05'
-    review: df9aa54a1eee461a81844ea3f22746886d4e76bc:traceability/reviews/core-theory-10.12.5-current-annotations.md#member-25
+  - certification: 10.12.6-core-theory
+    reviewed_on: '2026-12-10'
+    review: e2fe1cb0d69030fd6e82f64dc5db7eccb36445ad:traceability/reviews/core-theory-10.12.6-current-annotations.md#member-processes
   - certification: 10.12.5-public-repo-canon
     reviewed_on: '2026-12-05'
     review: df9aa54a1eee461a81844ea3f22746886d4e76bc:traceability/reviews/public-repo-canon-10.12.5-current-annotations.md#member-46
@@ -45,13 +45,13 @@ ier:
     guardrails:
     - IER-canon
     - IER-nonentailment
-  version: 10.12.2
+  version: 10.12.6
 ---
 
 # Processes
 ## Constraint Processes and Constitutive Participation
 
-**Informational Experiential Realism (IER v10.12.2)**\
+**Informational Experiential Realism (IER v10.12.6)**\
 *T2 · Explanatory Elaboration · Non-Normative · Canon-Constrained*
 
 ## Status, Scope, and Authority
@@ -335,8 +335,11 @@ being fixed by the desired pattern identity.
 
 The full relation below concerns membership in an owned, intrinsically
 constrained operation. It is not asserted that GoL satisfies those clauses
-while lacking intrinsic constraint. The task is to explain their specialization
-of the proposed general relation, or justify coordinated revisions. General
+while lacking intrinsic constraint. What remains prospective is a derivation
+of that supplied owned relation as a specialization of a justified general
+relation, not the statement of owned membership itself. Any proposal to revise
+the supplied relation requires its own justification and coordinated changes;
+none follows from the general research proposal. General
 participation alone does not establish global bearing, non-externalizable joint
 resolution, experience or full numerical continuity.
 

@@ -9,7 +9,7 @@ ier:
   - guardrails_and_orientation
   category: reader_orientation
   filename: IER-theoretical-completion.md
-  version: 10.12.5
+  version: 10.12.6
   requires:
     hard:
     - IER-specification
@@ -18,6 +18,8 @@ ier:
     - IER-processes
     - IER-ownership
     - IER-continuity
+    - IER-subjecthood
+    - IER-qualia
     - IER-sensory-multiple-realizability
     - IER-russellian-monism
     - IER-non-goals
@@ -36,7 +38,7 @@ ier:
 # Theoretical Completion
 ## Formulation, Physical Attribution, and Continuing Inquiry
 
-**Informational Experiential Realism (IER v10.12.5)**\
+**Informational Experiential Realism (IER v10.12.6)**\
 *T4 · Orientation · Non-Normative · Canon-Constrained*
 
 ## Status, Scope, and Authority
@@ -152,6 +154,13 @@ and responsiveness to counterexamples remain standards the account must meet.
 They are not all unfulfilled deliverables merely because evaluation continues.
 No research result becomes established through its registration or assignment
 to an owner.
+
+[Subjecthood](IER-subjecthood.md) supplies the connected explanation of origin,
+being a subject, and continuing without a second recipient. [Qualia](IER-qualia.md)
+retains the distinction between actual activity, model adequacy, and particular
+correspondence. [Grand Synthesis](IER-grand-synthesis.md) connects these accounts.
+These elaborations neither establish a machine attribution nor turn the identity
+proposal into an independent proof.
 
 The theory is complete at its stated explanatory scope. Its empirical
 application, critical evaluation, and further development continue.

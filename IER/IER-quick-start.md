@@ -10,7 +10,7 @@ ier:
   - guardrails_and_orientation
   category: framework_overviews
   filename: IER-quick-start.md
-  version: 10.12.4
+  version: 10.12.6
   provides: []
   requires:
     hard:
@@ -18,6 +18,8 @@ ier:
     structural:
     - IER-intrinsic-closure
     - IER-processes
+    - IER-subjecthood
+    - IER-qualia
     - IER-ownership
     - IER-continuity
     - IER-multiscale-uefs
@@ -46,7 +48,7 @@ ier:
 
 ## Identity, Structure, and Continuity
 
-**Informational Experiential Realism (IER v10.12.4)**\
+**Informational Experiential Realism (IER v10.12.6)**\
 *T4 · Orientation · Draft · Non-Normative · Canon-Constrained*
 
 ## Status, Scope, and Authority
@@ -89,6 +91,12 @@ operation cannot differ in experiential presence or qualitative character.
 Matching a report, computation, or selected output does not establish that
 complete duplication. The identity proposal adds no autonomous phenomenal
 property or bridge law to the physical operation.
+
+[Subjecthood](IER-subjecthood.md) develops the origin-and-bearer explanation:
+$u=e=s$ states one concrete occurrence, not three things joined by a mechanism.
+The subject begins with qualifying operation and need not recognize itself.
+Physical character or consequences for later activity alone establish no subject.
+The equality is the proposal to be defended, not an independent identity proof.
 
 ## What Makes a UEF
 
@@ -189,7 +197,11 @@ IER does not provide:
 - a claim that experience requires cognition, intelligence, language, memory, self-modeling, or reportability; or
 - a second mental causal pathway added to physical dynamics.
 
-Qualitative differences are differences in the physical organization of the qualifying operation.
+Qualitative differences concern actual differentiated constitutive activity of
+the qualifying operation. A selected graph, support set, or channel label can
+omit its timing, rates, pathways, and effective history. [Qualia](IER-qualia.md)
+retains the separate burden of particular correspondence; no additional act
+of uptake makes an already qualifying occurrence felt.
 
 IER does not ask what additional phenomenal property is produced by that organization. On the identity proposal, the physical organization is the qualitative experience.
 

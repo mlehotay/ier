@@ -15,7 +15,7 @@ ier:
   - guardrails_and_orientation
   category: framework_overviews
   filename: IER-model-overview.md
-  version: 10.12.4
+  version: 10.12.6
   requires:
     hard:
     - IER-specification
@@ -38,6 +38,9 @@ ier:
     - IER-memory
     - IER-identity
     - IER-theory
+    - IER-qualia
+    - IER-relational-aspects
+    - IER-diachronic-participation
     guardrails:
     - IER-canon
 ---
@@ -46,18 +49,19 @@ ier:
 
 ## The Structural Geometry of Informational Experiential Realism
 
-**Informational Experiential Realism (IER v10.12.4)**\
+**Informational Experiential Realism (IER v10.12.6)**\
 *T2 · Compression · Non-Normative · Canon-Constrained*
 
 ## Status, Scope, and Authority
 
-Named full-corpus owners fix the technical meanings used here. [Theory](IER-theory.md) provides the public integrated account; this article states the premises needed for its own explanation.
+Named full-corpus owners fix the technical meanings used here. [Grand Synthesis](IER-grand-synthesis.md) provides the connected explanation;
+[Theory](IER-theory.md) supplies foundational integration; this article states the premises needed for its own explanation.
 
 This article compresses the accepted account and introduces no independent definition, threshold or mechanism. The [Specification](IER-specification.md) retains normative priority. The [Theory](IER-theory.md) integrates the physical relations with the defeasible abductive experiential identity proposal; an overview cannot turn that proposal into a deduction.
 
 ## Abstract
 
-This overview separates physical qualification, actual succession, conditional foreclosure and explanatory projections. One operative continuation structure supports different descriptive registers; a graph, directional geometry and a successor fibre are not interchangeable objects. Full closure, ownership, membership and produced-and-inherited continuity retain their defining owners. Cognition and human-scale examples apply conditionally, without supplying qualitative mappings, diagnoses or an experiential identity proof.
+This overview separates physical qualification, actual succession, conditional foreclosure and explanatory projections. One operative continuation structure supports different descriptive registers; a graph, directional geometry and a successor fibre are not interchangeable objects. Full closure, ownership, membership and produced-and-inherited continuity retain their defining owners. A selected description can omit actual qualitative differentiation; channel labels supply no missing correspondence. Cognition and human-scale examples apply conditionally, without supplying qualitative mappings, diagnoses or an experiential identity proof.
 
 ## Orientation: One Operation, Several Descriptions
 
@@ -105,6 +109,18 @@ A *Trajectory* (*IER-trajectory*) describes ordered actual continuation. Structu
 | What persists? | Recurring organization can describe traits; numerical identity requires the full stage relation. |
 
 These examples preserve the earlier layered intuition without claiming a complete qualitative correspondence. *Agency* (*IER-agency*) is derived capacity within a qualifying UEF, rather than a selector added to physical dynamics.
+
+## Differentiated Activity and Descriptive Adequacy
+
+A continuation model can retain available successors while omitting differences
+in actual timing, rates, pathways, and material interaction. [Qualia](IER-qualia.md)
+locates character in that actual differentiated constitutive activity.
+[Relational Aspects](IER-relational-aspects.md) supplies physically justified
+interaction families; [Diachronic Participation](IER-diachronic-participation.md)
+traces contribution, bearing, and uptake without a later act that makes activity
+felt. Adding a channel label does not restore distinctions a model omits.
+Neither coarse equivalence nor successful physical discrimination alone
+establishes a particular qualitative correspondence.
 
 ## Projection Architecture and Limits
 

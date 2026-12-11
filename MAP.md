@@ -10,7 +10,7 @@ and publication framing, with no independent theoretical authority.
 | --- | --- | --- |
 | [Public repository](https://github.com/mlehotay/ier) | Selected theory sources in `IER/`, exploratory applications in `apps/`, and illustrations in `examples/`; source history and citation information | The public source surface. Individual documents retain their declared status and scope. Public inclusion alone does not make a document canonical. |
 | [PhilPeople publications](https://philpeople.org/profiles/michael-lehotay/publications) | The seed book and working papers, linked through their scholarly records | A route to identifiable publication versions and downloads. Books and papers present the theory at their edition or revision; they do not independently amend canonical sources. |
-| [PhilPeople teaching materials](https://philpeople.org/profiles/michael-lehotay/teaching_materials) | Quick Start, Précis, the philosophical reading map, The Stapled Net, and The Billowed Sail | Learning routes and worked explanations. Each item retains its source role; teaching prominence grants no additional authority. |
+| [PhilPeople teaching materials](https://philpeople.org/profiles/michael-lehotay/teaching_materials) | TLDR, Précis, the philosophical reading map, The Stapled Net, and The Billowed Sail | Learning routes and worked explanations. Each item retains its source role; teaching prominence grants no additional authority. |
 | [NKI Press: IER](https://nkipress.floatingeye.net/ier.html) and [publication catalogue](https://nkipress.floatingeye.net/publications.html) | Publisher introduction, book and working-paper descriptions, and links to reading and purchase routes | Publisher information, publication identity, and discovery. |
 | [Amazon Canada: seed book](https://www.amazon.ca/dp/1067942505) | Purchase route for the published seed book | Retail access to a particular edition. A retail listing does not determine current theory. |
 | [WorldCat library record](https://canada.on.worldcat.org/oclc/1612921565) | Catalogue record for the seed book and a route to library discovery | Bibliographic and library access information. Consult the catalogue and holding library for availability. |
@@ -58,7 +58,7 @@ claim of peer review or journal publication.
 
 ## Current source state
 
-The current development era is v10.12.5, opened 2 December 2026. The
+The current development era is v10.12.6, opened 6 December 2026. The
 [root reading routes](README.md#current-questions-and-reading-routes) and
 [public changelog](CHANGELOG.md) record the completed discovery integration and
 minimal-experience adoption. [Theoretical Completion](IER/IER-theoretical-completion.md)
@@ -70,7 +70,9 @@ books and working papers keep their own edition and revision identities.
 
 ## Choosing a Starting Point
 
-- For an overview: begin with the
+- For the shortest account: begin with
+  [TL;DR](IER/IER-tldr.md); use Précis for a compact technical synopsis.
+- For structural geometry: read the
   [Model Overview](https://github.com/mlehotay/ier/blob/main/IER/IER-model-overview.md),
   then the Specification and
   [Theory](https://github.com/mlehotay/ier/blob/main/IER/IER-theory.md).

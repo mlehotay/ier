@@ -2,25 +2,28 @@
 
 ## Status and role
 
-Status: current philosophical exposition; unity formulation synchronized 17 November 2026; IER interface reconciled 6 December 2026
+Status: current philosophical exposition; v10.12.6 source reconciliation, 9 December 2026
 Authority: non-canonical; canon-constrained
 
 This document explains experience, subject, unity, ownership, membership and
 continuity using the persistence-first order in the maintained core argument,
 `traceability/summaries/claims-summary.md` (development repository). It follows the
-current canonical formulation, retained in the accepted v10.12.5 core: GoL investigates general organizational
+current canonical formulation, including the v10.12.6 Subjecthood elaboration
+and source clarifications. The immutable v10.12.5 core acceptance retains its
+original source bounds: GoL investigates general organizational
 relations, while intrinsic constraint and full UEF
 qualification remain further physical questions. The accepted mechanism
 integration completes a bounded relation and evidence assessment; it does
-not complete the physical account or certify this later exposition.
+not establish a complete physical UEF instance or certify this later exposition.
 It develops the author's chosen philosophical approach: experiential unity
 follows from identity with a qualifying continuing operation, rather than
 requiring a further assembly relation. The physical proposal is that the
 conditions qualifying and individuating the continuing operation also determine
 its constitutive scope and ownership boundary. The adequacy of those physical
 conditions remains open.
-Phases 1–9/S1–S5 are complete at their recorded bounds; that historical status
-does not establish completion of the revised physical account. This exposition
+Phases 1–9/S1–S5 are complete at their recorded bounds. The central theoretical
+formulation is supplied; concrete instantiation, qualitative correspondence,
+and comparative identity warrant remain separately assessable. This exposition
 introduces no settled criterion, diagnostic, empirical attribution, ethical rule or
 independent ontological primitive.
 
@@ -29,13 +32,17 @@ independent ontological primitive.
 | [Specification](../../IER/IER-specification.md) | Normative authority; its commitments prevail over this exposition. |
 | [Intrinsic closure](../../IER/IER-intrinsic-closure.md) | Present-organization formulation; necessary support non-factorization withdrawn, concrete attribution requires independent evidence. |
 | [Unity](../../IER/IER-unity.md) | Persistence-first account retaining unity's physical work within qualification and individuation; experiential oneness follows under identity. |
+| [Subjecthood](../../IER/IER-subjecthood.md) | Completed origin-and-bearer elaboration; proposed core inclusion is distinct from final source acceptance. |
+| [Qualia](../../IER/IER-qualia.md) | Actual differentiated constitutive activity; particular qualitative correspondence remains open. |
+| [Relational Aspects](../../IER/IER-relational-aspects.md) and [Diachronic Participation](../../IER/IER-diachronic-participation.md) | Interaction families and differentiated continuation; no channel-to-quale decoder or later conversion into feeling. |
+| [Theoretical Completion](../../IER/IER-theoretical-completion.md) | Supplied formulation distinguished from concrete attribution and continuing evaluation. |
 | [Processes](../../IER/IER-processes.md) | Implemented five-clause constitutive membership. |
 | [Continuity](../../IER/IER-continuity.md) | Implemented five-condition stage relation and token cessation. |
 | [Closure under consequence](../../IER/IER-closure-under-consequence.md) | Explanatory synthesis of production and inheritance, not a third criterion. |
 | [Research synthesis](strawson-process-subject-synthesis.md) | Accepted research and contribution limits; no independent theory authority. |
 
 The stated relations and their conditional implications do not amount to a
-completed physical individuation account. They do not establish physical
+demonstrated physical individuation of any particular candidate. They do not establish physical
 sufficiency, empirical attribution or proof of experiential identity. Qualitative
 individuation concerns warranted identifications under identity, not a universal
 physical-to-phenomenal decoder. Canonical owners retain meaning authority. The completed Phase 12–14 review
@@ -54,9 +61,37 @@ one token UEF operation
 = one experiential subject
 ```
 
-The equality is numerical identity. It is not constitution, realization, production, representation, correlation, ownership by another entity, or the assembly of experiential parts.
+In the notation of Subjecthood, $u=e=s$. The equality is numerical identity. It is not constitution, realization, production, representation, correlation, ownership by another entity, or the assembly of experiential parts.
 
 Nothing behind, above, or inside the UEF has the experience. The operation is the experience and subject.
+
+## Physical character, significance, and the origin of a subject
+
+An occurrence has concrete physical character independently of an attribution
+of experience. A gate can load, yield, and vibrate in a particular manner.
+Those activities can change its later motion or wear. Their relevance to the
+continuation of a specified organization is organizational significance in the
+local explanatory usage of [Subjecthood](../../IER/IER-subjecthood.md#2-physical-character-without-an-experiential-subject).
+It does not imply experiential meaning, valuing, suffering, or understanding.
+The [Meaning](../../IER/IER-meaning.md) account retains its UEF-relative scope.
+
+For the contrast, stipulate a nonqualifying gate. Its physical character and
+consequential changes require no experiential bearer at that scope. This is
+not a finding that ordinary gates lack experience. The point is the distinction
+between occurrence, consequence, and experiential qualification.
+
+A subject begins when activity constitutes a UEF under all four conditions:
+global integration, temporal continuity, self-sustenance, and coherent intrinsic
+constraint. The operation must also satisfy the relevant ownership, membership,
+and individuation relations. These relations specify physical requirements
+without presupposing a recipient already waiting for experience.
+
+Under identity, that qualifying occurrence is already its subject and experience.
+The material substrate may exist before it and remain afterward. Categorical
+onset is a regime transition with non-zero duration; it does not make a snapshot
+an experiencer or add a phenomenal ingredient to otherwise completed activity.
+The equation states this identity proposal, whose independent abductive warrant
+remains open to comparison.
 
 ## Identity and unity: the same philosophical strategy
 
@@ -159,8 +194,10 @@ recognition and causal ancestry alone cannot supply it.
 The working reading separates a general organizational relation from its
 intrinsically constrained form. Current canonical membership already invokes
 an owned restriction; its five clauses below remain the UEF-specific account.
-The research task is to explain their specialization or justify coordinated
-revisions. General participation does not silently satisfy global bearing or
+The prospective task is to derive the supplied owned relation as a
+specialization of a justified general relation. The owned relation itself is
+already stated. Any revision needs separate justification and coordinated
+source changes; no such revision follows from the general research proposal. General participation does not silently satisfy global bearing or
 joint resolution. Intrinsic constraint also does not automatically discharge
 self-sustenance, full continuity or every other UEF requirement.
 
@@ -551,9 +588,88 @@ The experiential subject is the continuing UEF operation. It must not be conflat
 | Self-model | A reproducible coordination basin stabilizing participation, bias, and frontier binding |
 | Narrative self | A temporally organized compression within experience |
 
-The self-model can fragment, reorganize, mislocate the body, incorporate tools phenomenologically, or exclude constitutive processes from awareness without changing the physical subject boundary.
+Within a stipulated continuing UEF, self-model fragmentation, changed body
+location, apparent tool incorporation, or absent awareness of a constitutive
+process can change self-experience without redefining the physical subject.
+An actual report establishes neither continued ownership nor a failed boundary.
 
-Structural ownership persists even when ownership phenomenology, agency, access, or attribution is disrupted.
+Minimal subjecthood differs from experiencing oneself as a subject. Reflection,
+autobiography, felt mineness, and self-recognition are possible differentiated
+activities within experience, not universal prerequisites for somebody to exist.
+Structural ownership can persist through altered ownership phenomenology only
+where its physical relation actually continues; full token continuity still
+requires all five stage conditions.
+
+## Qualitative character in actual continuation
+
+[Qualia](../../IER/IER-qualia.md) locates felt character in actual differentiated
+constitutive activity. Membership determines which activity belongs to the
+operation; continuity determines whether the same subject continues. Neither
+alone specifies every detail of how its activity occurs. The subject can
+continue while its character changes.
+
+A configuration difference or endpoint subtraction does not exhaust an
+occurrence. Different paths can connect the same endpoints. Approximately
+constant coarse variables can accompany continuing exchange, transport, and
+turnover. Experience requires actual operation, not continual novelty or a
+fresh change in its rate at each moment.
+
+[Relational Aspects](../../IER/IER-relational-aspects.md) describes physical
+interaction families at a justified scope and grain. Available families and
+actual participation are different descriptions; overlapping thermal and
+mechanical activity does not imply separate local subjects or one quale per
+channel. [Diachronic Participation](../../IER/IER-diachronic-participation.md)
+traces contribution, bearing, and uptake through the same ongoing activity.
+Uptake is not a subsequent act that turns an initially unfelt occurrence into
+a felt one. All five membership and continuity clauses retain their own force.
+
+A stipulated gate-shaped UEF with squeaky character illustrates identity:
+loading, yielding, and vibration describe how that qualifying occurrence
+continues. Qualification, membership, token continuity, and character are
+premises. No friction-to-quality derivation, ordinary-gate attribution, or
+identification with a listener's auditory experience follows.
+
+A model matching selected support, urgency, behavior, or channel roles can omit
+rates, pathways, timing, and relevant history. Stipulated red-circle and
+blue-square experiences with matched selected demands expose that omission;
+they change shape as well as color and establish no complete physical
+match or in-principle limitation of IER. Particular correspondence still needs
+its own discriminating physical account.
+
+Specification Principle 7 leaves relational exhaustiveness and categorical
+contribution open. The no-recipient explanation does not adopt the positive
+intrinsic-texture hypotheses. H1/H2 about intrinsic constitution and its place
+in concrete realization do not establish H3, phenomenal relevance under complete
+relational equivalence. Undergoing physical activity gives no privileged
+knowledge of its categorical ground or of an external stimulus's intrinsic
+nature. Physical character, qualitative correspondence, and ultimate constitution
+retain different explanatory roles.
+
+## Bounded machine comparisons
+
+The [directed photodiode assessment](../machines/photodiode/assessment.md)
+excludes a UEF spanning its complete idealized sensor–detector pair at the
+declared grain: the detector does not participate in producing the sensor's
+continuation, and an independently responsive supplier preserves the declared
+input family. This is a failed necessary condition, not a general verdict
+about physical photodiodes or an inference from absent evidence.
+
+The [thermostat v2 account](../machines/thermostat/archives/organization-and-continuity.md)
+supplies native return dependence, sustained regulation, exact thermal
+accounting, and an optional effective material-history witness. Its activity
+changes conditions of later activity. Fixed replay loses responses;
+responsive relocation retains the joint dynamics rather than establishing
+independent resolution. These facts support specific organizational congruence
+without establishing full intrinsic ownership, membership, or subject continuity.
+The affirmative UEF application remains conditional on those relations.
+
+The same standard governs both cases. A necessary-condition failure can exclude
+a complete candidate; a positive needs the full qualification conjunction.
+Neither a brain nor cognition is required, and feedback or wear alone is
+insufficient. A voltage breadboard analogue remains proposed and unimplemented;
+no physical experiment, named quality, or ethical permission follows from model
+agreement. Current assessment concerns the UEF-congruence claims; closer inquiry
+into machine mechanisms retains the v10.12.7 research boundary.
 
 ## Onset, persistence, and cessation
 
@@ -632,6 +748,8 @@ Conditional on a UEF, it states:
 - what the experience is;
 - what the subject is;
 - why experiential unity follows from identity with that qualifying operation;
+- how physical character and organizational significance differ from experiential qualification;
+- how actual differentiated activity constitutes character without a further receiver;
 - which physical relations constrain the subject boundary;
 - what makes a process a constituent;
 - how causal openness is compatible with intrinsic closure;
@@ -678,6 +796,28 @@ waterfall dossier demonstrates an idealized transport/turnover subcase;
 ownership, full membership, inherited consequences and two-sided adjacency
 remain unestablished there. It is neither a whole-stack instantiation nor an
 experiential attribution. Wider propagation remains a governed revision task.
+
+## Normative and comparative limits
+
+The Specification retains categorical standing, organizational harm, graded
+responsibility, and scoped precaution. A proposed subject's creation, continued
+operation, termination, and suffering remain distinct claims. Cultivation or
+parenthood analogies do not establish permissibility, and absent demonstrated
+pain does not establish harmlessness.
+
+Identity identifies the proposed bearer and physical damage; it does not by
+itself demonstrate the claimed necessary derivation of moral relevance,
+categorical standing, or the precautionary asymmetry. That philosophical and
+normative argument remains a specific unresolved concern, rather than an
+empirical calibration problem or a request for complete policy. No ethical
+revision is adopted by this exposition.
+
+[Identity, Constitution, and Realization](../../IER/IER-identity-constitution-realization.md)
+compares alternatives at fixed relata. A rival may agree that there is one
+physical occurrence while disputing numerical identity with experience.
+No-recipient reasoning and economy motivate IER but do not refute that rival
+by themselves. Further comparison evaluates the supplied abductive case; it
+is neither an absent delivery mechanism nor an independently completed proof.
 
 ## Guidance for subsequent theory work
 
@@ -762,3 +902,16 @@ The [curriculum](IER-philosophy-of-mind-curriculum.md) and
 [annotated bibliography](../../IER/IER-bibliography.md) supply reading routes
 to the primary references. The canonical articles linked above remain the
 definition owners.
+
+
+## Source reconciliation — 9 December 2026
+
+This v10.12.6 maintenance reads Subjecthood with Specification, Processes,
+Intrinsic Closure, Ownership, Continuity, Qualia, Relational Aspects, Diachronic
+Participation, Meaning, Qualitative Attenuation, Self-Model, Multiscale UEFs,
+Russellian Monism, and the bounded machine reports. The
+[overview review](../../provenance/v10.12.6/explanation/overview-consolidation-10.12.6.md)
+records the exact comparison baseline, source dispositions, and consumer checks.
+It records a source-constrained update, not new author acceptance, canonical
+membership, empirical attribution, or an extension of Phases 1–9/S1–S5 or any
+later immutable certificate. No new external-literature claim is made.

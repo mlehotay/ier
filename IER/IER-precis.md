@@ -19,7 +19,7 @@ ier:
   - guardrails_and_orientation
   category: framework_overviews
   filename: IER-precis.md
-  version: 10.12.5
+  version: 10.12.6
   date: '2026-12-06'
   provides: []
   requires:
@@ -27,10 +27,12 @@ ier:
     - IER-specification
     structural:
     - IER-information
+    - IER-subjecthood
     - IER-intrinsic-closure
     - IER-processes
     - IER-ownership
     - IER-continuity
+    - IER-qualia
     - IER-multiscale-uefs
     - IER-futures
     - IER-resolution
@@ -53,7 +55,7 @@ ier:
 
 ## Précis
 
-**Informational Experiential Realism (IER v10.12.5)**\
+**Informational Experiential Realism (IER v10.12.6)**\
 *Framework Compression · Non-Normative · Canon-Constrained*
 
 ## Status, Scope, and Authority
@@ -81,6 +83,14 @@ IER does not identify the subject with:
 
 The qualifying operation does not produce, contain, or accompany an additional
 experiential entity. It is the experience and subject.
+
+Under this proposal, $u=e=s$: one concrete qualifying operation is its total
+experience and subject. Subject onset is the onset of that extended regime;
+reflection, self-recognition, and felt mineness need not accompany it. The
+[Subjecthood](IER-subjecthood.md) elaboration supplies the full origin-and-bearer
+argument. The equation states the identity whose independent warrant remains
+abductive; physical character and organization-relative consequence alone do
+not establish qualification.
 
 ## Experience as Physical Operation
 

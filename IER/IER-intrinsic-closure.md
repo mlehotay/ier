@@ -1,9 +1,9 @@
 ---
 ier:
   aligned_with:
-  - certification: 10.12.5-core-theory-r2
-    reviewed_on: '2026-12-05'
-    review: df9aa54a1eee461a81844ea3f22746886d4e76bc:traceability/reviews/core-theory-10.12.5-current-annotations.md#member-18
+  - certification: 10.12.6-core-theory
+    reviewed_on: '2026-12-10'
+    review: e2fe1cb0d69030fd6e82f64dc5db7eccb36445ad:traceability/reviews/core-theory-10.12.6-current-annotations.md#member-intrinsic-closure
   - certification: 10.12.5-public-repo-canon
     reviewed_on: '2026-12-05'
     review: df9aa54a1eee461a81844ea3f22746886d4e76bc:traceability/reviews/public-repo-canon-10.12.5-current-annotations.md#member-33
@@ -36,14 +36,14 @@ ier:
     guardrails:
     - IER-canon
     - IER-nonentailment
-  version: 10.12.4
+  version: 10.12.6
 ---
 
 # Intrinsic Closure
 
 ## Present Organization and Concrete Physical Attribution
 
-**Informational Experiential Realism (IER v10.12.4)**\
+**Informational Experiential Realism (IER v10.12.6)**\
 *T2 · Structural Clarification · Non-Normative · Canon-Constrained*
 
 ## Reader Notice
@@ -105,9 +105,14 @@ The full Specification conditions and the physical questions they pose remain.
 General organizational continuation must be distinguished from intrinsic
 closure. Game of Life is proposed to instantiate participation, changing
 boundaries and successor production without thereby establishing the
-intrinsic conditions of a UEF. The general membership relation and its owned
-specialization remain to be specified, as discussed in
-[Processes](IER-processes.md#general-organizational-membership).
+intrinsic conditions of a UEF. The proposed general membership relation and
+its derivation or specialization remain research questions, as discussed in
+[Processes](IER-processes.md#general-organizational-membership). The owned
+constitutive-membership relation is already stated in
+[Processes](IER-processes.md#the-full-membership-relation): contribution,
+global bearing, joint resolution, diachronic uptake, and common physical
+typing must hold together. Applying that supplied relation requires physical
+justification; it does not await completion of the more general proposal.
 
 The hypothesis is that GoL updates Shannon information without intrinsic
 informational tension. State distinctions are updated and successors produced,

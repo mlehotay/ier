@@ -1,9 +1,9 @@
 ---
 ier:
   aligned_with:
-  - certification: 10.12.5-core-theory-r2
-    reviewed_on: '2026-12-05'
-    review: df9aa54a1eee461a81844ea3f22746886d4e76bc:traceability/reviews/core-theory-10.12.5-current-annotations.md#member-6
+  - certification: 10.12.6-core-theory
+    reviewed_on: '2026-12-10'
+    review: e2fe1cb0d69030fd6e82f64dc5db7eccb36445ad:traceability/reviews/core-theory-10.12.6-current-annotations.md#member-constraint
   - certification: 10.12.5-public-repo-canon
     reviewed_on: '2026-12-05'
     review: df9aa54a1eee461a81844ea3f22746886d4e76bc:traceability/reviews/public-repo-canon-10.12.5-current-annotations.md#member-14

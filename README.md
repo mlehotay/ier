@@ -1,13 +1,13 @@
 # Informational Experiential Realism (IER)
 
-Current development era: v10.12.5; opened 2 December 2026.
+Current development era: v10.12.6; opened 6 December 2026.
 
-Source citation version: v10.12.5; 2 December 2026, as recorded in
+Source citation version: v10.12.6; 6 December 2026, as recorded in
 [CITATION.cff](CITATION.cff). This is the development-era date, not a new book
 edition or a claim of completed integration.
 
-v10.12.5 follows the accepted v10.12.4 discovery closeout. The subsequent
-minimal-experience adoption is complete: felt character is actual differentiated
+v10.12.6 follows the completed v10.12.5 era. Its minimal-experience
+adoption is retained: felt character is actual differentiated
 constitutive continuation. The theory supplies its account of experiential
 subjecthood; physical case studies, empirical attribution, and publication work
 continue at their respective scopes. The earlier mechanism programme and
@@ -25,7 +25,9 @@ and exploratory applications.
 
 ## Start reading
 
-Begin with the [Model Overview](IER/IER-model-overview.md). Then read the
+Begin with [TL;DR](IER/IER-tldr.md) for the shortest account,
+[Précis](IER/IER-precis.md) for a compact technical synopsis, or the
+[Model Overview](IER/IER-model-overview.md) for structural geometry. Read the
 [Specification](IER/IER-specification.md) for the defining criteria and
 [Theory](IER/IER-theory.md) for the argument. [Constraint](IER/IER-constraint.md)
 and [Dynamics](IER/IER-dynamics.md) develop the physical account.
@@ -73,7 +75,7 @@ research question.
 - [Examples](examples/README.md): short, non-canonical illustrations.
 - [Applications](apps/README.md): exploratory projects in philosophy, neuroscience, literature, and toy systems.
 - [Lean relational skeleton](apps/lean/README.md): mathematical consequences within stipulated models, not a proof or empirical validation of IER; a [plan](apps/lean/IER-lean-plan.md) describes further core relations and bounded models.
-- [Changelog](CHANGELOG.md): version milestones from the Seed release through the current v10.12.5 era.
+- [Changelog](CHANGELOG.md): version milestones from the Seed release through the current v10.12.6 era.
 
 ## Project details
 

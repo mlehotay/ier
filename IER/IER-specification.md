@@ -1,9 +1,9 @@
 ---
 ier:
   aligned_with:
-  - certification: 10.12.5-core-theory-r2
-    reviewed_on: '2026-12-05'
-    review: df9aa54a1eee461a81844ea3f22746886d4e76bc:traceability/reviews/core-theory-10.12.5-current-annotations.md#member-36
+  - certification: 10.12.6-core-theory
+    reviewed_on: '2026-12-10'
+    review: e2fe1cb0d69030fd6e82f64dc5db7eccb36445ad:traceability/reviews/core-theory-10.12.6-current-annotations.md#member-specification
   - certification: 10.12.5-public-repo-canon
     reviewed_on: '2026-12-05'
     review: df9aa54a1eee461a81844ea3f22746886d4e76bc:traceability/reviews/public-repo-canon-10.12.5-current-annotations.md#member-63
@@ -36,7 +36,7 @@ ier:
   - foundations
   category: foundations
   filename: IER-specification.md
-  version: 10.12.5
+  version: 10.12.6
   requires:
     structural:
     - IER-continuity
@@ -47,7 +47,7 @@ ier:
 
 ## Full Normative Specification
 
-**Informational Experiential Realism (IER v10.12.5)**\
+**Informational Experiential Realism (IER v10.12.6)**\
 *Tier 1 · Foundational · Normative · Canon-Constrained*
 
 ## Status, Scope, and Authority
@@ -499,7 +499,28 @@ The ethical commitments follow necessarily from experiential identity:
 
 > Experience is identical to the operation of a physical system as a Unified Experiential Field (UEF).
 
-No additional moral primitives, values, rankings, permissions, or decision procedures are introduced.
+### Ethics from Experiential Identity
+
+IER makes an explicit ethical grounding claim: **ethics follows from
+experiential identity**. A qualifying UEF is the real subject whose intrinsic
+constraint is borne and whose organization can be damaged. Its moral relevance
+is grounded in being that subject, rather than conferred by an observer's
+recognition, its cognitive sophistication, or its usefulness to another system.
+
+The step from a real experiential bearer to moral relevance is the normative
+content of this claim. It is not a theorem of a morally neutral physical
+description or something established merely by identifying a candidate's
+organization. Experiential identity identifies what bears the consequences;
+IER's ethical grounding claim holds that this subject's internally borne
+conditions matter morally. This normative claim is open to philosophical
+criticism along with the identity proposal.
+
+Within that grounding, E1–E4 fix experiential moral reality, categorical
+standing, harm, and responsibility. E5 states the further scoped precautionary
+commitment under uncertainty; identity alone supplies neither a probability
+calculus nor a complete rule for competing risks. No additional experiencer,
+physical primitive, scalar moral measure, ranking, permission, or decision
+procedure is introduced. The commitments below retain their stated scope.
 
 ### E1 - Experiential Moral Reality
 
