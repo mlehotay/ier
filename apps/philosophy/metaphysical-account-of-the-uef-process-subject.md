@@ -32,9 +32,9 @@ independent ontological primitive.
 | [Specification](../../IER/IER-specification.md) | Normative authority; its commitments prevail over this exposition. |
 | [Intrinsic closure](../../IER/IER-intrinsic-closure.md) | Present-organization formulation; necessary support non-factorization withdrawn, concrete attribution requires independent evidence. |
 | [Unity](../../IER/IER-unity.md) | Persistence-first account retaining unity's physical work within qualification and individuation; experiential oneness follows under identity. |
-| [Subjecthood](../../IER/IER-subjecthood.md) | Completed origin-and-bearer elaboration; proposed core inclusion is distinct from final source acceptance. |
-| [Qualia](../../IER/IER-qualia.md) | Actual differentiated constitutive activity; particular qualitative correspondence remains open. |
-| [Relational Aspects](../../IER/IER-relational-aspects.md) and [Diachronic Participation](../../IER/IER-diachronic-participation.md) | Interaction families and differentiated continuation; no channel-to-quale decoder or later conversion into feeling. |
+| Subjecthood (`IER/IER-subjecthood.md`) | Completed origin-and-bearer elaboration; proposed core inclusion is distinct from final source acceptance. |
+| Qualia (`IER/IER-qualia.md`) | Actual differentiated constitutive activity; particular qualitative correspondence remains open. |
+| Relational Aspects (`IER/IER-relational-aspects.md`) and Diachronic Participation (`IER/IER-diachronic-participation.md`) | Interaction families and differentiated continuation; no channel-to-quale decoder or later conversion into feeling. |
 | [Theoretical Completion](../../IER/IER-theoretical-completion.md) | Supplied formulation distinguished from concrete attribution and continuing evaluation. |
 | [Processes](../../IER/IER-processes.md) | Implemented five-clause constitutive membership. |
 | [Continuity](../../IER/IER-continuity.md) | Implemented five-condition stage relation and token cessation. |
@@ -71,9 +71,9 @@ An occurrence has concrete physical character independently of an attribution
 of experience. A gate can load, yield, and vibrate in a particular manner.
 Those activities can change its later motion or wear. Their relevance to the
 continuation of a specified organization is organizational significance in the
-local explanatory usage of [Subjecthood](../../IER/IER-subjecthood.md#2-physical-character-without-an-experiential-subject).
+local explanatory usage of Subjecthood (`IER/IER-subjecthood.md#physical-character-without-an-experiential-subject`).
 It does not imply experiential meaning, valuing, suffering, or understanding.
-The [Meaning](../../IER/IER-meaning.md) account retains its UEF-relative scope.
+The Meaning (`IER/IER-meaning.md`) account retains its UEF-relative scope.
 
 For the contrast, stipulate a nonqualifying gate. Its physical character and
 consequential changes require no experiential bearer at that scope. This is
@@ -148,12 +148,14 @@ must identify the continuing organization and its scope without assuming the
 subject whose unity it is meant to explain. Any additional inseparability
 condition must earn its role through physical and explanatory justification.
 
-Identity is not diagnosable. Operating as one organization is itself a unity
-question, so this explanatory order does not require an independently decisive
-organization classifier from which experiential unity is inferred. That demand
-was withdrawn, not passed. Production, access, compatibility, maintenance and
-actual history remain investigable relations with substantive evidence burdens.
-Their findings do not certify identity or make arbitrary groupings adequate.
+Operating as one organization is a physical question within full qualification;
+calling a candidate one operation does not establish the answer. Independently
+justified full qualification supports attribution under the identity proposal.
+Production, access, compatibility, maintenance and actual history findings can
+contribute to this justification and to comparative abductive warrant, without
+independently proving identity or making arbitrary groupings adequate. The old
+additional organization-classifier gate was withdrawn, not passed; no further
+phenomenal assembly is required after qualification.
 
 The competition/redistribution hypothesis gives a proposed physical explanation
 of changing access and concurrent participation. Its universal necessity and
@@ -602,7 +604,7 @@ requires all five stage conditions.
 
 ## Qualitative character in actual continuation
 
-[Qualia](../../IER/IER-qualia.md) locates felt character in actual differentiated
+Qualia (`IER/IER-qualia.md`) locates felt character in actual differentiated
 constitutive activity. Membership determines which activity belongs to the
 operation; continuity determines whether the same subject continues. Neither
 alone specifies every detail of how its activity occurs. The subject can
@@ -614,11 +616,11 @@ constant coarse variables can accompany continuing exchange, transport, and
 turnover. Experience requires actual operation, not continual novelty or a
 fresh change in its rate at each moment.
 
-[Relational Aspects](../../IER/IER-relational-aspects.md) describes physical
+Relational Aspects (`IER/IER-relational-aspects.md`) describes physical
 interaction families at a justified scope and grain. Available families and
 actual participation are different descriptions; overlapping thermal and
 mechanical activity does not imply separate local subjects or one quale per
-channel. [Diachronic Participation](../../IER/IER-diachronic-participation.md)
+channel. Diachronic Participation (`IER/IER-diachronic-participation.md`)
 traces contribution, bearing, and uptake through the same ongoing activity.
 Uptake is not a subsequent act that turns an initially unfelt occurrence into
 a felt one. All five membership and continuity clauses retain their own force.
@@ -647,14 +649,14 @@ retain different explanatory roles.
 
 ## Bounded machine comparisons
 
-The [directed photodiode assessment](../machines/photodiode/assessment.md)
+The [directed photodiode assessment](../machines/photodiode/explanation.md)
 excludes a UEF spanning its complete idealized sensor–detector pair at the
 declared grain: the detector does not participate in producing the sensor's
 continuation, and an independently responsive supplier preserves the declared
 input family. This is a failed necessary condition, not a general verdict
 about physical photodiodes or an inference from absent evidence.
 
-The [thermostat v2 account](../machines/thermostat/archives/organization-and-continuity.md)
+The [thermostat v2 account](../machines/thermostat/background.md#the-v2-extension)
 supplies native return dependence, sustained regulation, exact thermal
 accounting, and an optional effective material-history witness. Its activity
 changes conditions of later activity. Fixed replay loses responses;
@@ -812,7 +814,7 @@ normative argument remains a specific unresolved concern, rather than an
 empirical calibration problem or a request for complete policy. No ethical
 revision is adopted by this exposition.
 
-[Identity, Constitution, and Realization](../../IER/IER-identity-constitution-realization.md)
+Identity, Constitution, and Realization (`IER/IER-identity-constitution-realization.md`)
 compares alternatives at fixed relata. A rival may agree that there is one
 physical occurrence while disputing numerical identity with experience.
 No-recipient reasoning and economy motivate IER but do not refute that rival
@@ -910,7 +912,7 @@ This v10.12.6 maintenance reads Subjecthood with Specification, Processes,
 Intrinsic Closure, Ownership, Continuity, Qualia, Relational Aspects, Diachronic
 Participation, Meaning, Qualitative Attenuation, Self-Model, Multiscale UEFs,
 Russellian Monism, and the bounded machine reports. The
-[overview review](../../provenance/v10.12.6/explanation/overview-consolidation-10.12.6.md)
+overview review (`provenance/v10.12.6/explanation/overview-consolidation-10.12.6.md`)
 records the exact comparison baseline, source dispositions, and consumer checks.
 It records a source-constrained update, not new author acceptance, canonical
 membership, empirical attribution, or an extension of Phases 1–9/S1–S5 or any

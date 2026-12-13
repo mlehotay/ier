@@ -15,7 +15,7 @@ ier:
   category: agency_II
   status: canonical
   filename: IER-collapse.md
-  version: 10.11.5
+  version: 10.12.7
   requires:
     hard:
     - IER-specification
@@ -47,45 +47,20 @@ ier:
 
 ## Collapse as Atomic Boundary Foreclosure in the Resolution Pipeline
 
-**Informational Experiential Realism (IER v10.11.5)**\
+**Informational Experiential Realism (IER v10.12.7)**\
 *T2 · FOUNDATION · Non-Normative · Canon-Constrained*
 
 ## Status, Scope, and Authority
 
-This document defines collapse structurally and freezes its meaning for the entire IER corpus.
+This non-normative definition owner fixes collapse's structural meaning across
+the corpus. It introduces no ontological primitive, identity revision,
+criterion, threshold, diagnostic, mechanism, controller or selector, and attaches
+no moral, psychological or phenomenological meaning to collapse. Welding,
+propagation and sedimentation retain their separate definitions.
 
-It:
-
-* introduces no new ontological primitives
-* modifies no identity claims
-* introduces no criteria, thresholds, or diagnostics
-* adds no mechanisms, controllers, or selectors
-* attaches no moral, psychological, or phenomenological meaning
-* does not redefine welding, propagation, or sedimentation
-
-The Specification and canonical definition owners retain their respective
-authority.
-
-If any statement here conflicts with Tier-1 commitments, Tier-1 prevails.
-
-Purpose:
-
-> To make “collapse” mean exactly one thing everywhere, and to block drift into failure, shutdown, transition, selection, traversal, or metaphor.
-
-## Why Collapse Must Be Frozen
-
-Across the corpus, “collapse” is tempted to drift into:
-
-* reduction language (“collapses into functionalism”)
-* capacity failure (“masking capacity collapses”)
-* regime or boundary failure (“the system collapses”)
-* phenomenological rhetoric (“collapse into urgency”)
-* agency creep (“collapse chooses”)
-* compressed shorthand for the whole post-collapse sequence
-
-This document prevents that drift.
-
-Within IER, collapse has one canonical meaning.
+The Specification and canonical definition owners retain their authority;
+Tier-1 commitments prevail in any conflict. Collapse is not a synonym for
+failure, shutdown, transition, selection, traversal or metaphor.
 
 ## Canonical Definition (The Only Unqualified Meaning)
 
@@ -112,26 +87,33 @@ It does not answer:
 
 Those belong to later stages.
 
+Foreclosure and historical incorporation are distinct.
+
+## Why Collapse Must Be Frozen
+
+Across the corpus, “collapse” is tempted to drift into:
+
+* reduction language (“collapses into functionalism”)
+* capacity failure (“masking capacity collapses”)
+* regime or boundary failure (“the system collapses”)
+* phenomenological rhetoric (“collapse into urgency”)
+* agency creep (“collapse chooses”)
+* compressed shorthand for the whole post-collapse sequence
+
+This document prevents that drift.
+
+Within IER, collapse has one canonical meaning.
+
 ## What Collapse Is Not
 
-Collapse is not:
+Collapse is not a feeling such as panic, overwhelm, relief or despair; a decision,
+intention or act of will; a moral failure, surrender or victory; or psychological
+shutdown. It is neither a regime transition nor governance breakdown.
 
-* a feeling (panic, overwhelm, relief, despair)
-* a decision, intention, or act of will
-* a moral event (failure, surrender, victory)
-* a psychological shutdown
-* a regime transition
-* a governance breakdown
-* propagation
-* sedimentation
-* memory
-* traversal through a path or graph
-* gradual pruning
-* continuous narrowing
-* soft bonding
-* curvature
-
-If “collapse” is being used for any of the above, it is not futures-collapse.
+Propagation, sedimentation and memory retain their separate roles. Traversal,
+gradual pruning, continuous narrowing, soft bonding and curvature are not
+futures-collapse. Using “collapse” for one of these does not make it the event
+defined here.
 
 ## Where Collapse Lives
 
@@ -239,14 +221,11 @@ A contraction comparison requires common physical typing or a justified
 mapping of candidate boundary, variables, grain, interval, and operative
 restriction. Shared notation does not supply that physical comparability.
 
-
 Let $A(s)$ denote the admissible futures available at the boundary configuration $s$.
 
 Collapse is the event at which the reachable set contracts:
 
-```text
-A(t_c+) subset A(t_c-)
-```
+$$ A(t_c^+) \subset A(t_c^-) $$
 
 This contraction is:
 
@@ -307,7 +286,7 @@ stage evaluates, approves, or ratifies the other.
 
 Propagation redistributes incorporated deformation; sedimentation stabilizes
 its inherited effects. Those effects can condition later admissibility without
-fresh collapse at every frontier. The full `Adj_dia` relation, not a series of
+fresh collapse at every frontier. The full $\mathrm{Adj}_{\mathrm{dia}}$ relation, not a series of
 collapse events, governs continuity of the token operation.
 
 ## Collapse vs Action
@@ -478,7 +457,3 @@ binding
 > Sedimentation stabilizes accumulated historical deformation.
 
 That is the entire meaning of collapse in IER.
-
-## Intermission - Structural Fact
-
-Foreclosure and historical incorporation are distinct.

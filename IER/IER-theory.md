@@ -32,14 +32,14 @@ ier:
     - IER-qualia
     guardrails:
     - IER-canon
-  version: 10.12.6
+  version: 10.12.7
 ---
 
 # Theory
 
 ## Conceptual Backbone and Explanatory Integration
 
-**Informational Experiential Realism (IER v10.12.6)**\
+**Informational Experiential Realism (IER v10.12.7)**\
 *T1 · Foundational · Non-Normative · Canon-Constrained*
 
 ## Status, Scope, and Authority
@@ -124,14 +124,14 @@ Numerical token identity requires independently individuated stages satisfying c
 
 ## Origin, Character, and the Continuing Bearer
 
-[Subjecthood](IER-subjecthood.md) explains the onset of a subject as the onset
+Subjecthood (*IER-subjecthood*) explains the onset of a subject as the onset
 of qualifying physical operation: $u=e=s$. A nonqualifying occurrence can have
 particular physical character and consequential relevance to its organization
 without being experiential. Neither consequence nor reflection makes it a
 subject. Under identity, the qualifying operation already is the bearer;
 self-modeling and felt mineness concern further organization within experience.
 
-[Qualia](IER-qualia.md) locates character in actual differentiated constitutive
+Qualia (*IER-qualia*) locates character in actual differentiated constitutive
 activity. The conditions determining membership and numerical persistence do
 not specify every difference in how that activity occurs. A model of available
 continuation can omit relevant timing, rates, pathways, and physical history.
@@ -228,7 +228,9 @@ Organizational, functional, dynamical, or behavioral similarity between systems 
 
 Isomorphism at the level of structure, description, or observable dynamics remains fully compatible with slack-masked non-experience, externally imposed coordination, or buffered resolution.
 
-Experiential qualification retains closure, ownership, bilateral membership and full continuity together; concrete attribution and the identity warrant remain separate burdens. No degree of resemblance, performance match, or formal equivalence licenses inference to experience.
+Experiential qualification retains closure, ownership, bilateral membership and full continuity together; concrete attribution and the identity warrant remain separate burdens. Resemblance, performance matching, or formal equivalence alone does not establish
+full qualification. Such findings can contribute to a justified physical inquiry;
+under the identity proposal, evidence for the full operation supports attribution.
 
 ## Non-Inference: Multiple Realizability Does Not Imply Implementation Independence
 

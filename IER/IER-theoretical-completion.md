@@ -155,10 +155,10 @@ They are not all unfulfilled deliverables merely because evaluation continues.
 No research result becomes established through its registration or assignment
 to an owner.
 
-[Subjecthood](IER-subjecthood.md) supplies the connected explanation of origin,
-being a subject, and continuing without a second recipient. [Qualia](IER-qualia.md)
+Subjecthood (*IER-subjecthood*) supplies the connected explanation of origin,
+being a subject, and continuing without a second recipient. Qualia (*IER-qualia*)
 retains the distinction between actual activity, model adequacy, and particular
-correspondence. [Grand Synthesis](IER-grand-synthesis.md) connects these accounts.
+correspondence. Grand Synthesis (*IER-grand-synthesis*) connects these accounts.
 These elaborations neither establish a machine attribution nor turn the identity
 proposal into an independent proof.
 

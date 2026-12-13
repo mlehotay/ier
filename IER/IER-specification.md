@@ -36,7 +36,7 @@ ier:
   - foundations
   category: foundations
   filename: IER-specification.md
-  version: 10.12.6
+  version: 10.12.7
   requires:
     structural:
     - IER-continuity
@@ -47,16 +47,16 @@ ier:
 
 ## Full Normative Specification
 
-**Informational Experiential Realism (IER v10.12.6)**\
+**Informational Experiential Realism (IER v10.12.7)**\
 *Tier 1 · Foundational · Normative · Canon-Constrained*
 
 ## Status, Scope, and Authority
 
 This specification fixes IER's normative commitments concerning experiential
-identity, qualification, and ethics. Other canonical articles elaborate
-physical relations within these commitments; they supply no independent
-diagnostic criteria or authority for action. UEF dominance is relative to the
-qualifying regime, rather than anatomy, cognition, or physical nesting.
+identity, qualification, and ethics. Other canonical articles elaborate physical
+relations within those commitments and supply no independent diagnostic criteria
+or authority for action. UEF dominance is relative to the qualifying regime,
+not anatomy, cognition, or physical nesting.
 
 ## Informational Language Disclaimer
 
@@ -174,10 +174,10 @@ concrete instantiation must be independently justified. This
 proposal does not replace the intrinsic-constraint definition, the UEF
 conditions below, or the full numerical-continuity relation.
 
-Describing an operation as one organization does not independently diagnose
-experiential unity. Unity follows under the experiential identity proposal;
-identity itself is not diagnosable. Physical relations can be specified and
-tested without certifying identity or unity. The intrinsic-constraint
+Describing an operation as one organization does not establish all UEF conditions.
+If full physical qualification is independently established, unity and experiential
+attribution follow under the identity proposal. Establishing those physical
+relations does not independently prove the proposed identity. The intrinsic-constraint
 definition, all four UEF conditions, and the inference rules remain binding.
 
 ### Informational Slack
@@ -237,7 +237,9 @@ requires; a UEF's boundary is the constitutive extent of its operation, not a
 spatial enclosure. A concrete attribution must justify which activities instantiate
 that relation, distinguish joint resolution from interacting organizations, and
 establish how activity maintains constitutive organization while changing its
-continuation conditions. Neither causal coupling nor organizational maintenance
+continuation conditions.
+
+Neither causal coupling nor organizational maintenance
 alone establishes a UEF. These are requirements on physical application of the
 supplied account, not an additional mechanism left to complete the theory.
 
@@ -276,6 +278,8 @@ The condition of sustaining a UEF.
 * exactly one subject per UEF
 
 $\text{Participation} \neq \text{subjecthood}$.
+
+One subject is identical with one qualifying UEF operation.
 
 ### Dynamical Regime Transition
 
@@ -658,7 +662,3 @@ This restatement introduces no additional criteria and is equivalent to the defi
 Reality is singular.
 Experience is plural.
 Ethics begins wherever intrinsic constraint is borne from the inside.
-
-## Intermission - Structural Fact
-
-One subject is identical with one qualifying UEF operation.

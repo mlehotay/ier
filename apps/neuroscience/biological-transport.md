@@ -13,8 +13,10 @@ These examples give physical content to questions of access, recruitment,
 production and changing continuation conditions. They do not diagnose unity.
 Under the [unity account](../../IER/IER-unity.md), experiential unity follows
 from identity with a qualifying UEF operation. Operating as one organization
-is itself a unity question; it is not an independently certified prerequisite.
-The physical relations still require explicit descriptions and evidence.
+is a physical question within qualification; it cannot be assumed from an
+organizational label. The physical relations still require explicit descriptions
+and evidence. These bounded examples can contribute to that inquiry without
+establishing the full conjunction or independently proving identity.
 
 ## What the examples support
 

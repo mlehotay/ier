@@ -9,8 +9,9 @@ trajectories use `src/world.c`, the native B3/S23 engine. Literal boards,
 closed-form neighborhood predicates and finite partition refinements check the
 outputs. They do not run an alternative Life simulator.
 
-Unity follows from the identity proposal, which is not diagnosable. Operating
-as one organization is itself a unity question. These tests investigate physical
+Experiential unity follows under the identity proposal when full physical
+qualification is independently justified. Physical individuation is part of
+that qualification, not established by naming a candidate one operation. These tests investigate physical
 relations without diagnosing identity, unity, UEF qualification, ownership or
 full token continuity. The earlier demand for an independent organization
 classifier is withdrawn, not passed. No fixture receives an experiential verdict.

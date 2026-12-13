@@ -1,0 +1,4 @@
+const $=id=>document.getElementById(id), names=['Supply','Heater–room','Room–sensor','Dissipation','Opening margin','Closing margin'];
+$('source').innerHTML=names.map((n,i)=>`<option value="${i}">${Model.names[i]} — ${n}</option>`).join('');$('source').value='4';
+function render(){const m=$('mode').value,j=+$('source').value,d=RESEARCH_DATA[m];$('matrix').innerHTML='<table><thead><tr><th>Target</th>'+Model.names.map(n=>`<th>${n}</th>`).join('')+'</tr></thead><tbody>'+d.K.map((r,i)=>`<tr><th>${Model.names[i]}</th>${r.map((v,k)=>`<td class="${v>0?'pos':v<0?'neg':'zero'} ${k===j?'selected':''}">${d.labels[i][k]}</td>`).join('')}</tr>`).join('')+'</tbody></table>';$('out').innerHTML='<table>'+d.K.map((r,i)=>r[j]?`<tr><td>${names[i]}</td><td>${d.labels[i][j]}</td></tr>`:'').join('')+'</table>';$('graph').src='../figures/influence-'+m+'.svg';}
+$('mode').onchange=$('source').onchange=render;render();

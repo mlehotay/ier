@@ -5,10 +5,23 @@ source selection. Entries group updates within each version series; routine
 edits and individual commits are omitted. Dates identify recorded source-era
 boundaries or explicitly identified public milestones.
 
+## v10.12.7 - Diagnostics, certifiability and physical attribution
+
+Development era opened 11 December 2026 at source commit `339cdf47`, following
+the v10.12.6 canonical snapshot `0b17f210`.
+
+- Replaces blanket impossibility claims with independently justified physical
+  qualification and conditional attribution under the identity proposal.
+- Distinguishes limits of selected observations, full qualification, independent
+  identity warrant and first-person occupancy across diagnostics and consumers.
+- Updates local navigation and citation metadata. The bounded diagnostics review
+  remains pending author acceptance; this entry records no new certification,
+  book edition or hosted release.
+
 ## v10.12.6 - Subjecthood, explanatory consolidation and current navigation
 
-Development era opened 6 December 2026 after the v10.12.5 closeout. Citation
-metadata identifies that source era; it is not a publication release.
+Development era opened 6 December 2026 and closed 11 December 2026 at source
+commit `0b17f210`. Approved scores (N/S/E/P/G): 1/2/3/3/1, weight 20.
 
 - Consolidates the source account of subjecthood and differentiated activity,
   while concrete physical qualification and qualitative correspondence retain
@@ -17,8 +30,9 @@ metadata identifies that source era; it is not a publication release.
   navigation. Changed sources and proposed selection additions require bounded
   review; historical certificates retain their immutable source snapshots.
 - Keeps publication editions, hosted synchronization and uploads separate from
-  local source maintenance. This entry records no new hosted publication or
-  issued v10.12.6 certificate.
+  local source maintenance. The issued forty-one-member `10.12.6-core-theory`
+  certificate binds its accepted source and review; it does not certify the
+  entire public export or later publication artifacts.
 
 ## v10.12.5 - Completed qualitative account and theoretical completion
 

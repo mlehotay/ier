@@ -6,9 +6,11 @@ Updated 17 November 2026 against the v10.12.2 persistence-first unity account.
 The physical criterion and constitutive boundary remain incomplete. Support factorization supplies no
 unity or disunity verdict. Resource competition, bilateral influence, physical
 persistence and organizational maintenance alone establish no UEF. Unity follows
-under the identity proposal, which is not diagnosable. Operating as one
-organization is itself a unity question; a separately decisive organization
-classifier is neither a prerequisite nor a result promised by this programme.
+under the identity proposal if full physical qualification is independently
+justified. Operating as one organization is part of that physical question;
+neither a name nor a limited model result establishes the full conjunction.
+The proposed physical investigation may contribute to attribution and abductive
+warrant without independently proving the identity proposal.
 
 ## Question and scope
 

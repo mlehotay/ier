@@ -21,7 +21,7 @@ ier:
   - guardrails_and_orientation
   category: comparative_boundary
   filename: IER-nonentailment.md
-  version: 10.11.6
+  version: 10.12.7
   requires:
     hard:
     - IER-specification
@@ -43,28 +43,20 @@ ier:
 
 ## Why Experience Does Not Imply What Intuition Demands
 
-**Informational Experiential Realism (IER v10.11.6)**\
+**Informational Experiential Realism (IER v10.12.7)**\
 *T3 · Guardrail · Non-Normative · Canon-Constrained*
 
 ## Status, Scope, and Authority
 
+This non-normative guardrail is binding in its restrictions on inference from
+experience to explanatory, epistemic, moral, probabilistic or metaphysical
+conclusions. It adds no ontological, criterial, epistemic or ethical commitment,
+primitive, threshold, diagnostic, indicator, permission, prohibition, probability,
+statistical or frequency claim. Definitions and identity claims are unchanged.
 
-This document is canon-binding in a negative sense. It introduces no new ontological, criterial, epistemic, or ethical commitments. Its role is strictly restrictive: it blocks illegitimate inference from experiential existence to broader explanatory, epistemic, moral, probabilistic, or metaphysical conclusions.
-
-Accordingly, this document:
-
-- introduces no ontological primitives
-- introduces no criteria, thresholds, diagnostics, or indicators
-- introduces no epistemic authority
-- introduces no ethical permissions or prohibitions
-- introduces no probabilistic, statistical, or frequency claims
-- revises no definitions or identity claims
-
-Tier-1 foundation documents retain ontological, criterial, epistemic, and ethical authority.
-
-This document is canon-constrained. It formalizes non-entailment discipline under the IER identity claim and constrains invalid inference from experience to reality without introducing independent authority.
-
-If any statement here conflicts with Tier-1 commitments, those commitments prevail.
+Tier-1 foundations retain ontological, criterial, epistemic and ethical authority
+and prevail in any conflict. The guardrail constrains inference under the
+identity claim; it supplies no independent authority.
 
 ## Identity Is Not Implication
 
@@ -257,7 +249,8 @@ non-authority blocks truth from felt certainty; attribution limits block
 phenomenal certification from proxies. These are different relations.
 
 Physical inquiry can constrain candidate boundaries, interventions, and
-admissible continuation. It is not prohibited by privacy and does not become
+admissible continuation. Underdetermination by selected observations does not
+prove that no adequate investigation could establish full qualification. It is not prohibited by privacy and does not become
 phenomenal certification merely by satisfying a structural relation.
 
 The *intrinsic* in intrinsic constraint names internally borne organization.
@@ -265,6 +258,8 @@ It does not disclose reality's categorical intrinsic nature. Reality-in-itself
 and reality-for-a-UEF concern one physical world, not two ontological realms.
 The Russellian demand for a further intrinsic constitution remains an external
 metaphysical disagreement, not an accepted missing phenomenal producer.
+
+A coupling relation does not transfer first-person occupancy.
 
 ## Canonically Blocked Inferences
 
@@ -287,7 +282,3 @@ These inferences remain invalid regardless of intuition, plausibility, precedent
 Experience alone cannot justify conclusions about universality, rarity, purpose, truth, moral certainty, or epistemic privilege.
 
 IER is strict not by preference, but by consequence.
-
-## Intermission - Structural Fact
-
-A coupling relation does not transfer first-person occupancy.

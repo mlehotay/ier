@@ -19,7 +19,7 @@ ier:
   - guardrails_and_orientation
   category: framework_overviews
   filename: IER-precis.md
-  version: 10.12.6
+  version: 10.12.7
   date: '2026-12-06'
   provides: []
   requires:
@@ -55,7 +55,7 @@ ier:
 
 ## Précis
 
-**Informational Experiential Realism (IER v10.12.6)**\
+**Informational Experiential Realism (IER v10.12.7)**\
 *Framework Compression · Non-Normative · Canon-Constrained*
 
 ## Status, Scope, and Authority
@@ -87,7 +87,7 @@ experiential entity. It is the experience and subject.
 Under this proposal, $u=e=s$: one concrete qualifying operation is its total
 experience and subject. Subject onset is the onset of that extended regime;
 reflection, self-recognition, and felt mineness need not accompany it. The
-[Subjecthood](IER-subjecthood.md) elaboration supplies the full origin-and-bearer
+Subjecthood (*IER-subjecthood*) elaboration supplies the full origin-and-bearer
 argument. The equation states the identity whose independent warrant remains
 abductive; physical character and organization-relative consequence alone do
 not establish qualification.
@@ -278,8 +278,9 @@ Experience does not by itself entail:
 - privileged access to mind-independent reality.
 
 Behavioral sophistication, abstract computation,
-representational similarity, and functional equivalence establish neither
-experience nor its absence. IER provides no general consciousness detector.
+representational similarity, and functional equivalence alone establish neither
+experience nor its absence. Concrete attribution requires independently
+justified evidence for the complete qualifying operation.
 
 Concrete attribution can remain underdetermined despite theoretically
 constrained conditions. Ontological criteria and epistemic access are distinct;
@@ -318,7 +319,10 @@ or a rival identity account is impossible.
 
 The support, membership, and continuity relations are specified in the controlling theory articles. Concrete non-gerrymandered individuation remains an important area of development: physical variables, boundaries, interventions, partitions, and stage comparison domains must be justified so that unity is not introduced by stipulation.
 
-Further work can also develop integrated physical and biological applications in which IER's variables, interventions, partitions, participation conditions, continuity relations, and failure cases are specified within concrete systems. Such cases test the precision and usefulness of application. They do not supply a missing physical definition of the UEF and do not function as consciousness diagnostics.
+Further work can also develop integrated physical and biological applications in which IER's variables, interventions, partitions, participation conditions, continuity relations, and failure cases are specified within concrete systems. Such cases test the precision and usefulness of application. They can contribute
+evidence for physical qualification and comparative identity warrant. A bounded
+case alone does not establish the full conjunction; it does not supply a missing
+physical definition of the UEF.
 
 ## Compression
 

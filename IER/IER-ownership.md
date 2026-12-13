@@ -38,24 +38,26 @@ ier:
     - IER-nonentailment
     - IER-diagnostics
     - IER-ethics
-  version: 10.12.2
+  version: 10.12.7
 ---
 
 # Ownership
 
 ## Non-Externalizable Burden, Mineness, and Operation-Relative Boundaries
 
-**Informational Experiential Realism (IER v10.12.2)**\
+**Informational Experiential Realism (IER v10.12.7)**\
 *T2 · PROJECTION · Non-Normative · Canon-Constrained*
 
 ## Status, Scope, and Authority
 
-This article explains the ownership relation committed by the Specification
-and translates familiar ownership language without adding a self-entity,
-criterion, threshold, diagnostic, or ethical rule. *IER-intrinsic-closure*,
-*IER-processes*, *IER-continuity*, and *IER-agency* retain their respective conditions.
-Phenomenology, report, and felt control do not establish physical qualification
-or provide privileged access to external truth.
+This non-normative account explains ownership and familiar mineness language
+within the Specification's commitments. It adds no self-entity, criterion,
+threshold, diagnostic or ethical rule. Canonical definition owners retain their
+conditions for present organization, membership, continuity and agency.
+
+Phenomenology, report and felt control alone establish neither physical
+qualification nor privileged external truth. Reports can contribute evidence
+when their connection to the relevant physical conditions is justified.
 
 ## Core Relation: Where the Restriction Is Borne
 
@@ -101,30 +103,6 @@ mechanisms identical. Neither comparison independently certifies membership,
 external resolution or one organization. The identity/unity consequence is not
 diagnosed by first labelling one side of such a comparison an organization.
 
-## General Membership and Owned Restriction
-
-A general organizational boundary need not already be an ownership boundary
-in the UEF sense. The proposed organizational relation investigated through
-Game of Life concerns production of participating roles and their contribution
-to later organization. Its intrinsically constrained form must additionally
-establish where the relevant restriction is internally borne and resolved.
-The [general membership discussion](IER-processes.md#general-organizational-membership)
-does not silently replace the full five-clause relation.
-
-The proposed non-experiential reading is that GoL's Shannon state distinctions
-and updates lack intrinsic informational tension. State-dependent production
-can still occur without establishing that intrinsic restriction is borne and
-resolved within the pattern. Ownership asks the further question of where an
-intrinsic restriction is borne and resolved; it is not ownership of bits,
-coordinates or an abstract description. A Shannon account alone cannot settle
-that question or establish absence of tension in the physical host.
-
-Once qualification is established, the boundary-defining continuation and
-membership conditions also identify the operation's ownership substrate.
-That substrate is its physical realization over the interval, not automatically
-the entire inherited apparatus. This reuses one physical account while
-preserving the distinct obligations of membership and ownership.
-
 ## External Influence, Support, and External Resolution
 
 External coupling can alter costs, margins, recruitment, and admissible
@@ -144,6 +122,8 @@ physical typing. Removing a support can change continuation without satisfying
 that relation. Physical boundaries can change through operation-mediated
 recruitment and release; neither anatomy nor all causal dependence defines
 the subject's membership scope.
+
+An influence on the operation need not be a member or owner of it.
 
 ## Ownership, Agency, and Access
 
@@ -187,12 +167,12 @@ Neither the word pain nor its report specifies a complete physical boundary,
 a fixed geometry, or a necessarily contracted successor set. Its intensity
 does not establish membership or moral desert.
 
-Suppose painful organization is present within a qualifying continuing UEF.
-It can reorganize participation, effort, and the conditions of later activity.
-Those changes are borne through that operation's own continuation; an external
+Suppose painful organization is present within a qualifying continuing UEF. It can reorganize participation, effort, and the conditions of later activity. Those changes are borne through that operation's own continuation; an external
 description of the pain does not bear them instead. Assistance can alter or
 remove the physical conditions sustaining the burden without retroactively
-making its previous occurrence external. This is the explanatory sense in
+making its previous occurrence external.
+
+This is the explanatory sense in
 which the pain is mine without a second entity possessing it. Neither this
 stipulation nor a pain report proves a concrete UEF or loss of reachability.
 
@@ -208,7 +188,9 @@ matter to the operation as a whole. Urgency expresses present organization;
 ownership concerns where that organization must be borne. If qualifying
 foreclosure occurs, its consequences are incorporated into the operation's
 later conditions. If it does not, ordinary successor production can still be
-owned. A demand imposed by another person can therefore be internally borne
+owned.
+
+A demand imposed by another person can therefore be internally borne
 without being endorsed or freely controllable. Felt responsibility supplies
 no independent moral or physical-boundary verdict.
 
@@ -235,13 +217,33 @@ typed physically effective inheritance, operation-mediated change, and unique
 successor and predecessor. Repeated ownership, unchanged feeling, memory,
 records, or a restored pattern cannot substitute for that full relation.
 
+## General Membership and Owned Restriction
+
+A general organizational boundary need not already be an ownership boundary
+in the UEF sense. The proposed organizational relation investigated through
+Game of Life concerns production of participating roles and their contribution
+to later organization. Its intrinsically constrained form must additionally
+establish where the relevant restriction is internally borne and resolved.
+The [general membership discussion](IER-processes.md#general-organizational-membership)
+does not silently replace the full five-clause relation.
+
+The proposed non-experiential reading is that GoL's Shannon state distinctions
+and updates lack intrinsic informational tension. State-dependent production
+can still occur without establishing that intrinsic restriction is borne and
+resolved within the pattern. Ownership asks the further question of where an
+intrinsic restriction is borne and resolved; it is not ownership of bits,
+coordinates or an abstract description. A Shannon account alone cannot settle
+that question or establish absence of tension in the physical host.
+
+Once qualification is established, the boundary-defining continuation and
+membership conditions also identify the operation's ownership substrate.
+That substrate is its physical realization over the interval, not automatically
+the entire inherited apparatus. This reuses one physical account while
+preserving the distinct obligations of membership and ownership.
+
 ## Ethical and Epistemic Limits
 
 Ownership is not endorsement, responsibility, desert, or permission. Experiential
 standing does not scale with clarity of mineness, recall, or effective control.
 The ethical owner governs harm and responsibility; this translation provides
 no clinical classification or independent moral verdict.
-
-## Intermission - Structural Fact
-
-An influence on the operation need not be a member or owner of it.

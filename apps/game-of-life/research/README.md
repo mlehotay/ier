@@ -20,8 +20,9 @@ external restoration. [The native audit dossier](investigations/mechanism-phase4
 and [feedback dossier](investigations/response-aspect-feedback-017.md) describe
 preparations, independent expectations and findings.
 
-Unity follows from the identity proposal, which is not diagnosable. Operating
-as one organization is itself a unity question; an independent organization
+Experiential unity follows under the identity proposal when full physical
+qualification is independently justified. Physical individuation is part of
+that qualification, not established by naming a candidate one operation; an independent organization
 classifier is not a prerequisite. The native tests do not diagnose identity,
 unity, qualification, ownership or full continuity. No biological mechanism is
 established by a Life analogy. See the relation reference for each evidence limit.

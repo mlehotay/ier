@@ -15,7 +15,7 @@ ier:
   category: comparative_boundary
   status: canonical
   filename: IER-rubric.md
-  version: 10.11.6
+  version: 10.12.7
   requires:
     hard:
     - IER-specification
@@ -29,7 +29,7 @@ ier:
 
 ## Evaluating Theories of Experience Without Smuggling Assumptions
 
-**Informational Experiential Realism (IER v10.11.6)**\
+**Informational Experiential Realism (IER v10.12.7)**\
 *Tier-3 - Evaluation Misuse Containment - Non-Normative - Canon-Constrained*
 
 ## Status, Scope, and Authority
@@ -82,7 +82,9 @@ about:
 A fair rubric must therefore block assumption-smuggling in both directions.
 It must protect every theory from imported demands while still allowing genuine
 criticism of ambiguity, incompleteness, inconsistency, and unsupported
-inference.
+inference. A theory's denial of diagnostics is itself a claim requiring argument;
+its identity form does not by itself establish that adequate physical investigation
+could never identify the proposed constitutive organization.
 
 
 ## Questions That Must Remain Distinct
@@ -110,6 +112,9 @@ In particular:
 * an attribution rule is not automatically a criterion of moral standing
 * compatibility with artificial realization is not a certification procedure
 * an ontology does not yield ethics without a stated normative bridge
+* underdetermination by selected observations does not entail universal physical unknowability
+* failed proxy performance differs from evidence against a physical commitment
+* criticism of a normative premise differs from discomfort with its consequences
 
 
 ## Ontology and Epistemology
@@ -528,11 +533,10 @@ discipline of adversarial collaboration where applicable:
 * allow mixed results to challenge both theories
 * keep theory-neutral adjudication distinct from theory advocacy
 
-This discipline does not impose experimental diagnosability on theories that
-reject it. For an identity theory such as IER, conceptual inconsistency, failure
-of claimed necessity, or displacement by a rival identity claim remain
-legitimate defeat conditions even where no third-person consciousness test is
-licensed.
+Evidence must address the commitments a theory actually makes. For an identity
+theory such as IER, conceptual inconsistency, failure of claimed necessity, or
+rival displacement remain legitimate challenges. Its explicit physical
+commitments also remain answerable to independently justified investigation.
 
 
 ## Core Principles
@@ -591,7 +595,7 @@ cost.
 
 This method is designed to prevent:
 
-* penalizing identity theories merely for refusing diagnostics
+* treating absence of a supplied attribution procedure as refutation by itself
 * rewarding operational tractability as though it settled ontology
 * confusing access or report with experience without argument
 * treating a constitutive criterion as a practical measurement method

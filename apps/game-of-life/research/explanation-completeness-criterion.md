@@ -1,9 +1,5 @@
 ---
 ier:
-  aligned_with:
-  - certification: 10.11.6-core-theory-r2
-    reviewed_on: '2026-10-17'
-    review: b8fada6a831d790d66f1c65b33ed8877577575f1:traceability/reviews/batch-17.md#member-7
   tier: T0
   role: EXAMPLE_DIRECTION
   layer: analysis
@@ -21,6 +17,15 @@ ier:
 ## Status
 
 NON-CANONICAL | EXPLORATORY | NOT READER-FACING
+
+Historical review:
+`b8fada6a831d790d66f1c65b33ed8877577575f1:traceability/reviews/batch-17.md#member-7`
+covers the former path
+`apps/game-of-life/docs/IER-GoL-explanation-completeness-criterion.md`
+at source `7a0606cceb15bee522e043b98e9dc596bcb030d8`. That decision
+retains its original bounds; it is not a current alignment declaration for this
+relocated note. The current diagnostics review (`traceability/reviews/diagnostics-expanded-10.12.7.md`)
+includes this input and remains pending author acceptance.
 
 This document proposes an analysis termination criterion for the IER Game of Life framework.
 

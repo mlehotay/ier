@@ -12,9 +12,11 @@ Source and literature review status is stated in each document.
 These materials explain and assess IER. The
 [Specification](../../IER/IER-specification.md) governs the theory's criteria.
 
-## Current formulation — v10.12.6
+## Current formulation — v10.12.7
 
-The repository era opened 6 December 2026 after the v10.12.5 closeout.
+The repository era opened 11 December 2026 after the v10.12.6 closeout.
+Diagnostics and certifiability revisions distinguish independently justified
+physical qualification from independent proof of the identity proposal.
 The minimal-experience adoption and theoretical-completion reconciliation are
 delivered; particular applications and physical attributions retain their own
 evidence. The Metaphysical Account now develops origin and the bearer through

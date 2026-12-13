@@ -1,0 +1,28 @@
+digraph G {
+graph [bgcolor="white", labelloc=t, label="Observed directional regime adjacency | 512 updates", fontname="Arial", rankdir=LR];
+node [shape=box, style="rounded,filled", fillcolor="#f1f5f9", fontname="Arial", color="#64748b"];
+edge [fontname="Arial", color="#64748b"];
+"+-000" [label="Initial transient\n+-000\n1 updates", fillcolor="#f1f5f9"];
+"++-00" [label="Room recovery\n++-00\n23 updates", fillcolor="#f1f5f9"];
+"+++00" [label="Heating\n+++00\n155 updates", fillcolor="#f1f5f9"];
+"+++-+" [label="Contact opens\n+++-+\n7 updates", fillcolor="#e9d5ff"];
+"-++00" [label="Heater cools\n-++00\n14 updates", fillcolor="#f1f5f9"];
+"--+00" [label="Room cools\n--+00\n28 updates", fillcolor="#f1f5f9"];
+"---00" [label="Cooling\n---00\n270 updates", fillcolor="#f1f5f9"];
+"---+0" [label="Contact closes\n---+0\n7 updates", fillcolor="#ccfbf1"];
+"+--00" [label="Heater warms\n+--00\n7 updates", fillcolor="#f1f5f9"];
+"+-000" -> "++-00" [label="1"];
+"++-00" -> "++-00" [label="15"];
+"++-00" -> "+++00" [label="8"];
+"+++00" -> "+++00" [label="147"];
+"+++00" -> "+++-+" [label="7"];
+"+++-+" -> "-++00" [label="7"];
+"-++00" -> "-++00" [label="7"];
+"-++00" -> "--+00" [label="7"];
+"--+00" -> "--+00" [label="21"];
+"--+00" -> "---00" [label="7"];
+"---00" -> "---00" [label="263"];
+"---00" -> "---+0" [label="7"];
+"---+0" -> "+--00" [label="7"];
+"+--00" -> "++-00" [label="7"];
+}

@@ -92,7 +92,7 @@ Matching a report, computation, or selected output does not establish that
 complete duplication. The identity proposal adds no autonomous phenomenal
 property or bridge law to the physical operation.
 
-[Subjecthood](IER-subjecthood.md) develops the origin-and-bearer explanation:
+Subjecthood (*IER-subjecthood*) develops the origin-and-bearer explanation:
 $u=e=s$ states one concrete occurrence, not three things joined by a mechanism.
 The subject begins with qualifying operation and need not recognize itself.
 Physical character or consequences for later activity alone establish no subject.
@@ -191,7 +191,6 @@ This self-inheriting relation is central to IER's account of continuity, memory,
 
 IER does not provide:
 
-- a general consciousness detector;
 - a behavioral, computational, or neural sufficiency test;
 - a quale codebook mapping structures to labels such as *red* or *wet*;
 - a claim that experience requires cognition, intelligence, language, memory, self-modeling, or reportability; or
@@ -199,7 +198,7 @@ IER does not provide:
 
 Qualitative differences concern actual differentiated constitutive activity of
 the qualifying operation. A selected graph, support set, or channel label can
-omit its timing, rates, pathways, and effective history. [Qualia](IER-qualia.md)
+omit its timing, rates, pathways, and effective history. Qualia (*IER-qualia*)
 retains the separate burden of particular correspondence; no additional act
 of uptake makes an already qualifying occurrence felt.
 
@@ -238,7 +237,7 @@ IER argues instead that one qualifying physical operation and total experience s
 | History | Prior resolution persists as present physical organization |
 | Qualitative character | Physical organizational difference, not an added phenomenal property |
 | Method | Abductive and a posteriori identity proposal |
-| Epistemic limit | Structural criteria do not amount to a general consciousness detector |
+| Physical application | Evidence must establish the full qualifying operation in the candidate |
 
 ## Compression
 

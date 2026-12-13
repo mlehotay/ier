@@ -225,8 +225,10 @@ exact action policies, expected findings and their limits. The public checkout
 includes all required tools, protocols and saved evidence; private workflow and
 Git history are unnecessary. The [research overview](research/README.md) links
 the native audit and feedback dossiers, worked examples and recorder contracts.
-Unity follows from identity, which is not diagnosable; operating as one
-organization is a unity question. No relation test supplies a unity classifier.
+Experiential unity follows under identity if full physical qualification is
+independently justified. Operating as one organization is part of that physical
+question; the bounded relation tests do not establish all UEF conditions or
+independently prove the identity proposal.
 
 
 ## Intended Use

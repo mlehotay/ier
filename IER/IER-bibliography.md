@@ -2,7 +2,7 @@
 
 ## A Short Route into the Theory and Its Philosophical Questions
 
-**Informational Experiential Realism (IER v10.11.6)**\
+**Informational Experiential Realism (IER v10.12.7)**\
 *T2 · Reading Support · Non-Normative · Non-Criterial*
 
 ## Status, Scope, and Authority
@@ -230,7 +230,7 @@ Baars, B. J. (1988). *A cognitive theory of consciousness*. Cambridge University
 
 Dehaene, S., Changeux, J.-P., Naccache, L., Sackur, J., & Sergent, C. (2006). *Conscious, preconscious, and subliminal processing: A testable taxonomy*. *Trends in Cognitive Sciences, 10*(5), 204-211. [DOI](https://doi.org/10.1016/j.tics.2006.03.007). the most efficient statement of the GNW family in article form. It is especially useful for IER readers because it lays out a strong empirical theory of conscious access that IER must distinguish from subjecthood itself.
 
-Dehaene, S., Lau, H., & Kouider, S. (2017). *What is consciousness, and could machines have it?* *Science, 358*(6362), 486-492. [DOI](https://doi.org/10.1126/science.aan8871). a concise mature statement of the GNW-style scientific program, including its attitude toward report, signatures, and machine consciousness. IER readers will likely disagree with its detectability emphasis, which is exactly why it belongs here.
+Dehaene, S., Lau, H., & Kouider, S. (2017). *What is consciousness, and could machines have it?* *Science, 358*(6362), 486-492. [DOI](https://doi.org/10.1126/science.aan8871). a concise mature statement of the GNW-style scientific program, including its attitude toward report, signatures, and machine consciousness. Compare its use of report and signatures with the independent evidence required for full physical qualification; the comparison does not presuppose that physical attribution is impossible.
 
 Tononi, G. (2004). *An information integration theory of consciousness*. *BMC Neuroscience, 5*, 42. [DOI](https://doi.org/10.1186/1471-2202-5-42). an early IIT formulation identifying consciousness with an integrative property. Distinguish graded quantities from the separate issue of categorical subject existence.
 

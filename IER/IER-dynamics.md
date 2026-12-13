@@ -18,7 +18,7 @@ ier:
   - UI012
   status: canonical
   filename: IER-dynamics.md
-  version: 10.12.4
+  version: 10.12.7
   requires:
     hard:
     - IER-specification
@@ -46,7 +46,7 @@ ier:
 
 ## Dynamics of Experiential Systems
 
-**Informational Experiential Realism (IER v10.12.4)**\
+**Informational Experiential Realism (IER v10.12.7)**\
 *Tier 1 · Foundational · Canon-Constrained · Non-Normative*
 
 ## Status, Scope, and Authority
@@ -70,9 +70,12 @@ This document:
 * does not establish criteria for UEF existence
 * does not introduce thresholds or sufficiency conditions
 * does not determine moral standing
-* does not license diagnostics or empirical tests
+* supplies no sufficiency rule from a selected dynamical signature alone
 
 All ontological, criterial, and ethical authority resides exclusively in the specification.
+Physical investigation may test the proposed dynamical descriptions and contribute
+to a larger qualification argument; the conditional examples here do not themselves
+establish a concrete UEF.
 
 > If any statement in this document conflicts with the specification, the specification takes precedence and the conflicting statement is void.
 

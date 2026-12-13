@@ -21,9 +21,11 @@ older runs into tests of 0.15. Later proposal revisions do not rewrite this inpu
 
 The current [relation reference](../relations.md) supplies self-contained
 public definitions and commands. Its interpretation supersedes the original
-classifier framing: unity follows from non-diagnosable identity, and operating
-as one organization is a unity question. The independent organization classifier
-is withdrawn, not passed. The protocol and native observations remain unchanged.
+classifier framing: experiential unity follows under identity when full physical
+qualification is established. The independent organization classifier is withdrawn,
+not passed; the bounded native tests do not establish all UEF conditions. This
+interpretive correction does not prohibit adequate physical investigation.
+The protocol and native observations remain unchanged.
 
 The full organizational P3-T4 classifier is not an experimental endpoint.
 The weak transition-representation subclaim is separately executable and audited.

@@ -137,7 +137,8 @@ continuity, or UEF qualification. The physical adequacy of a model and its
 correspondence to an example require separate evidence and review.
 
 The [Specification](../../IER/IER-specification.md) controls IER's normative
-commitments. This application does not diagnose experience, identity, or unity.
+commitments. Its formal results alone establish neither physical UEF qualification nor the
+identity proposal; a concrete application needs independent physical evidence.
 
 Return to the [applications index](../README.md).
 

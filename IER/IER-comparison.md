@@ -15,7 +15,7 @@ ier:
   category: comparative_boundary
   status: canonical
   filename: IER-comparison.md
-  version: 10.11.6
+  version: 10.12.7
   requires:
     hard:
     - IER-specification
@@ -35,7 +35,7 @@ ier:
 
 ## Rubric-Aligned Comparison of Theories of Experience
 
-**Informational Experiential Realism (IER v10.11.6)**\
+**Informational Experiential Realism (IER v10.12.7)**\
 *Tier-3 - Comparative Boundary Clarification - Non-Normative - Canon-Constrained*
 
 ## Status, Scope, and Authority
@@ -81,7 +81,7 @@ consciousness test, or a criterion of moral standing.
 
 The comparison retains bounded source-version profiles and distinct explanatory levels. Its IER profile now uses separate closure, ownership, membership and full stage continuity, allows independently qualifying nesting, and distinguishes open attribution and abductive identity warrant from inquiry bans. Rival theories retain their locally stated claims and honest silence; lexical similarity, empirical proxies and substrate compatibility supply no automatic identity, certification or ethical bridge.
 
-## Informational Experiential Realism (IER v10.11.6)
+## Informational Experiential Realism
 
 Target. The current IER identity framework as fixed by its Tier-1
 specification and canon-binding derivatives.
@@ -95,8 +95,8 @@ specification and canon-binding derivatives.
 | Qualitative character | Explicit: Qualitative differences require differences in the qualifying operation's actual differentiated constitutive activity, including intrinsic constraint organization. Selected support, geometry or participation descriptions can omit relevant rates, timing and pathways; their equality alone establishes no phenomenal equivalence. Qualia are not additional primitive properties, and not every physical difference is a distinct quality. |
 | Temporal commitments | Explicit: Nonzero-duration stages require continuous owned closure, operational production, typed inheritance, operation-mediated change and unique successor and predecessor. Ordinary succession needs no fresh collapse. A clinical or organizational interruption label does not prove cessation; a genuine qualifying gap suffices to end the token, while another failed stage clause can end it without a gap. Restart capacity and later recall do not restore numerical identity. |
 | Epistemic commitments | Entailed: Experience has no intrinsic authority concerning truth, reference, external reality, or its own ontology. Felt certainty and meaning are organizational facts, not epistemic guarantees. |
-| Empirical operationalization | Explicit refusal: No behavioral, architectural, computational, or neural proxy is licensed by IER as a criterion or measurement of experiential presence. Ordinary empirical inquiry into physical organization remains possible. |
-| Third-person attribution | Explicit limit: IER supplies no general certification procedure; structural resemblance, reports, behavior and toy results alone do not establish concrete qualification. Independently warranted physical investigation and defeasible arguments remain possible, while concrete attribution and experiential identity warrant retain their evidential requirements. |
+| Empirical operationalization | Explicit evidential burden: behavioral, architectural, computational and neural findings can contribute to physical investigation; a selected proxy alone does not establish the full qualification. |
+| Third-person attribution | Conditional: independently justified full physical qualification supports experiential attribution under the identity proposal. Selected resemblance, reports, behavior and toy results alone do not establish that conjunction. Physical findings can bear on abductive warrant without independently proving identity or transferring occupancy. |
 | Defeat / revision | Explicit: Relevant pressures include internal contradiction, failure of the claimed necessity of unity, incoherence in the UEF identity conditions, or displacement by a superior identity account. |
 | Artificial realization | Compatible: IER is not restricted to biology. Entailed: functional, behavioral, computational, or architectural similarity alone is insufficient, and no artificial system is thereby certifiable as experiential. |
 | Ethical implications | Explicit within IER's wider canon: Once categorical experiential subjecthood is granted, experience cannot be discounted or erased through graded subjecthood. Further prescriptions require IER's separate ethical bridge arguments; this comparison supplies none. |
@@ -105,8 +105,8 @@ specification and canon-binding derivatives.
 
 IER's strongest recurring divergence is not “physicalism versus science.” It is
 the combination of a strict regime identity, categorical subjecthood,
-structural privacy, epistemic non-authority, and refusal of third-person
-diagnostics. Whether a rival is genuinely incompatible depends on a matched
+structural privacy, epistemic non-authority, and the distinction between
+physical qualification and independent identity warrant. Whether a rival is genuinely incompatible depends on a matched
 claim: an access mechanism, empirical correlate, or cognitive architecture is
 not automatically a rival identity claim.
 
@@ -131,8 +131,8 @@ use of IIT terminology or every ethical proposal inspired by IIT.
 
 IER relation. Both are physical identity theories that emphasize intrinsic
 organization. They diverge over the identity conditions, graded quantities,
-exclusion, formal determination, and the legitimacy of third-person
-attribution. These are genuine constitutive and epistemic disagreements; they
+exclusion, formal determination, and what physical evidence establishes
+the proposed qualifying organization. These are genuine constitutive and epistemic disagreements; they
 should not be reduced to whether a convenient biomarker succeeds.
 
 ## Global Neuronal Workspace (GNW)

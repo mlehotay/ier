@@ -1,0 +1,11 @@
+digraph G {
+graph [rankdir=LR, bgcolor="white", labelloc=t, label="Conditional continuation | one update", fontname="Arial"];
+node [shape=box, style="rounded,filled", fillcolor="#f1f5f9", fontname="Arial"];
+a [label="Current s0\n(1, 1, 1, 1, 0)", fillcolor="#ccfbf1"];
+b0 [label="(23/16, 31/32, 1, 1, 0)"];
+a -> b0 [label="P = 7/4"];
+b1 [label="(3/2, 31/32, 1, 1, 0)"];
+a -> b1 [label="P = 2"];
+b2 [label="(25/16, 31/32, 1, 1, 0)"];
+a -> b2 [label="P = 9/4"];
+}

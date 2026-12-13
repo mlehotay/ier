@@ -1,0 +1,20 @@
+digraph G { graph [bgcolor="white",pad=.25,label="wear wear | signed process-condition influences",labelloc=t,fontsize=18]; node [shape=box,style="rounded,filled",fillcolor="#eef3f7",fontname="Helvetica"]; edge [fontname="Helvetica",fontsize=10]; P [label="P | supply"]; H [label="H | heater-room"]; B [label="B | room-sensor"]; D [label="D | dissipation"]; O [label="O | opening margin"]; C [label="C | closing margin"]; O -> P [label="-2", color="#a84735", style=dashed];
+C -> P [label="2", color="#187c68", style=solid];
+P -> H [label="1/4", color="#187c68", style=solid];
+H -> H [label="-5/16", color="#a84735", style=dashed];
+B -> H [label="1/16", color="#187c68", style=solid];
+D -> H [label="1/16", color="#187c68", style=solid];
+H -> B [label="1/64", color="#187c68", style=solid];
+B -> B [label="-17/64", color="#a84735", style=dashed];
+D -> B [label="-1/64", color="#a84735", style=dashed];
+H -> D [label="1/32", color="#187c68", style=solid];
+B -> D [label="-1/32", color="#a84735", style=dashed];
+D -> D [label="-1/32", color="#a84735", style=dashed];
+H -> O [label="1/64", color="#187c68", style=solid];
+B -> O [label="47/64", color="#187c68", style=solid];
+D -> O [label="-1/64", color="#a84735", style=dashed];
+O -> O [label="1/64", color="#187c68", style=solid];
+H -> C [label="-1/64", color="#a84735", style=dashed];
+B -> C [label="-47/64", color="#a84735", style=dashed];
+D -> C [label="1/64", color="#187c68", style=solid];
+O -> C [label="-1/64", color="#a84735", style=dashed];}

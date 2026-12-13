@@ -12,6 +12,7 @@ defining criteria.
 | [Abhidharma](abhidharma/README.md) | Source-constrained reconstruction of distinctions and conditional relations in specified Buddhist traditions. |
 | [The Edible Woman](edible-woman/README.md) | A reading of Margaret Atwood's novel, with a reader guide and claims ledger. |
 | [Game of Life](game-of-life/README.md) | Testbed for general organizational membership, successor production and the intrinsic informational-tension question. |
+| [Machines](machines/README.md) | Exact thermostat and photodiode models, offline explorers and relation tests; bounded physical comparisons, not a consciousness detector. |
 | [Lean](lean/README.md) | A formal relational skeleton for stipulated models; mathematical consequences, not a proof or empirical validation of IER. |
 
 For physical organization and reproducible model relations, start with Game of

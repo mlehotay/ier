@@ -15,7 +15,7 @@ ier:
   category: cognition_I
   status: canonical
   filename: IER-participation.md
-  version: 10.12.5
+  version: 10.12.7
   provides:
   - UC050
   - UI026
@@ -42,17 +42,16 @@ ier:
 
 ## Graded Recruitment Without Graded Subjecthood
 
-**Informational Experiential Realism (IER v10.12.5)**\
+**Informational Experiential Realism (IER v10.12.7)**\
 *T2 · ELABORATION · Non-Normative · Canon-Constrained*
 
 ## Status, Scope, and Authority
 
-Participation describes graded contribution of physically instantiated
-organization to current intrinsic-constraint distribution and content. This
-article elaborates that relation within an already qualifying UEF, without
-adding an attribution test, faculty, observer, or universal cognitive mechanism.
-The Specification and the reproduction, binding, membership, cognition,
-memory, and continuity owners retain their conditions.
+This non-normative account explains graded contribution to current
+intrinsic-constraint distribution and content within an already qualifying UEF.
+It adds no attribution test, faculty, observer or universal cognitive mechanism.
+The Specification retains normative priority; canonical reproduction, binding,
+membership, cognition, memory and continuity conditions remain in force.
 
 ## Participation and Constitutive Membership
 
@@ -71,6 +70,8 @@ Frontier binding asks whether removing participating organization would alter
 admissible continuation. Participation can occur without binding. Importance,
 vividness, and felt self-relevance do not supply that counterfactual or decide
 categorical subjecthood and membership.
+
+Participation can vary while the qualifying subject remains categorical.
 
 ## Reproduction Without Replaying Experience
 
@@ -171,7 +172,3 @@ feeling. `IER-dynamic-slack.md` explains how changed accommodation
 can alter recruitment or, where the full relation changes, constitutive scope.
 Weak recruitment is not release; independent resolution of the same owned
 restriction has different consequences from accommodation of another variation.
-
-## Intermission - Structural Fact
-
-Participation can vary while the qualifying subject remains categorical.

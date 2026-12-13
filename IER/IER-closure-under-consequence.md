@@ -42,14 +42,14 @@ ier:
     guardrails:
     - IER-canon
     - IER-nonentailment
-  version: 10.12.4
+  version: 10.12.7
 ---
 
 # Closure Under Consequence
 
 ## One Operation Producing and Inheriting Its Continuation
 
-**Informational Experiential Realism (IER v10.12.4)**\
+**Informational Experiential Realism (IER v10.12.7)**\
 *T2 · Explanatory · Non-Normative · Canon-Constrained*
 
 ## Reader Notice
@@ -60,22 +60,15 @@ history sensitivity, and persistence are not sufficient by themselves.
 
 ## Status, Scope, and Authority
 
-This article is a canonical Tier-2 bridge. It explains how existing IER
-relations fit together without revising their definition owners.
+This non-normative synthesis connects existing relations without revising their
+definition owners. It adds no ontological primitive, state space, bearer,
+controller, storage layer, independent closure or continuity test, membership
+or experience test, empirical UEF diagnostic, normative rule, probabilistic,
+informational or optimization measure.
 
-It introduces:
-
-- no new ontological primitive;
-- no additional state space, bearer, controller, or storage layer;
-- no independent closure, continuity, membership, or experience test;
-- no probabilistic, informational, or optimization measure; and
-- no empirical UEF diagnostic or normative rule.
-
-The IER Specification retains normative authority. Tier-1 foundations and the
-canonical definition owners for admissibility, closure, ownership,
-continuity, persistence, and sedimentation retain their respective authority.
-If this explanatory compression conflicts with them, their definitions
-prevail.
+The Specification retains normative authority. Tier-1 foundations and the
+canonical owners of admissibility, closure, ownership, continuity, persistence
+and sedimentation retain their definitions and prevail in any conflict.
 
 ## Central Synthesis
 
@@ -97,6 +90,8 @@ no new primitive, mechanism, mathematical object, or criterion. It states the
 joint significance of present organization, ownership, successor
 production, typed consequence inheritance, operation-mediated change, and
 unique continuation.
+
+What continues bears what its continuation has made.
 
 ## Terminology Firewall
 
@@ -126,7 +121,9 @@ requires; a UEF's boundary is the constitutive extent of its operation, not a
 spatial enclosure. A concrete attribution must justify which activities instantiate
 that relation, distinguish joint resolution from interacting organizations, and
 establish how activity maintains constitutive organization while changing its
-continuation conditions. Neither causal coupling nor organizational maintenance
+continuation conditions.
+
+Neither causal coupling nor organizational maintenance
 alone establishes a UEF. These are requirements on physical application of the
 supplied account, not an additional mechanism left to complete the theory.
 
@@ -138,7 +135,7 @@ Diachronic closure asks a different question. Given independently
 individuated, non-zero-duration stages $a$ and $b$, did one bounded operation
 physically produce and inherit the other as its unique continuation?
 
-The stage-indexed relation `Adj_dia(a,b)` holds only when all five conditions
+The stage-indexed relation $\mathrm{Adj}_{\mathrm{dia}}(a,b)$ holds only when all five conditions
 hold together:
 
 1. Continuous closure. Joint present organization and internally borne closure
@@ -161,7 +158,7 @@ constitutive membership before numerical continuity is assessed. It cannot be
 established retrospectively from resemblance, memory, shared matter,
 organism continuity, narrative fit, or a desired identity verdict.
 
-A token operation is a maximal one-to-one chain connected by `Adj_dia`.
+A token operation is a maximal one-to-one chain connected by $\mathrm{Adj}_{\mathrm{dia}}$.
 Numerical persistence is the verdict that stages belong to one such chain. It
 does not branch at fission, merge at fusion, cross a failure of the relation,
 or resume merely because a later organization reconstructs an earlier one.
@@ -178,7 +175,7 @@ are functional projections of one physical operation.
 | Inherited organization | Physically effective history carried into the conditions of later continuation |
 
 The configurations before and after a transition are not identical. The
-claim is not that one unchanged state persists. When `Adj_dia(a,b)` holds, the
+claim is not that one unchanged state persists. When $\mathrm{Adj}_{\mathrm{dia}}(a,b)$ holds, the
 organization at $b$ was produced and inherited by the same token operation
 that operated at $a$.
 
@@ -285,7 +282,7 @@ token operation.
 The distinction is not between systems with and without causal pasts. Every
 physical system has causal history. The distinction is whether the
 independently typed operation produces and inherits its successor through
-`Adj_dia` without a qualifying gap, external installation, branching, or
+$\mathrm{Adj}_{\mathrm{dia}}$ without a qualifying gap, external installation, branching, or
 convergence.
 
 ## The Orbital Analogy and Its Limit
@@ -340,7 +337,7 @@ their definitions.
 
 ### Persistence and Numerical Identity
 
-Synchronic closure describes unity at a frontier. `Adj_dia` determines whether
+Synchronic closure describes unity at a frontier. $\mathrm{Adj}_{\mathrm{dia}}$ determines whether
 independently individuated stages belong to one continuing token. Persistence
 can accommodate material turnover, participant changes, geometry change, and
 boundary migration when those changes are mediated by
@@ -388,8 +385,9 @@ investigations retain several burdens:
   remains abductive rather than deductive; and
 - qualitative correspondence and concrete attribution remain open.
 
-These burdens prevent the relation stack from functioning as a consciousness
-detector.
+These are obligations for investigating concrete qualification, not a proof
+that adequate physical investigation is impossible. A supported application
+remains conditional on the identity proposal.
 
 ## Non-Claims
 
@@ -413,7 +411,7 @@ This account does not claim that:
   adjacency;
 - any orbit, controller, waterfall, vortex, chemical process, organism,
   artificial system, social system, or other concrete system is a UEF;
-- the relation stack is a consciousness detector;
+- stating the relation stack alone establishes its physical instantiation;
 - phenomenology discloses mind-independent intrinsic nature;
 - this synthesis resolves qualitative correspondence or every question about
   experiential unity; or
@@ -428,7 +426,3 @@ production, and typed inheritance across a unique continuing history. The
 operation does not emit a result to another bearer. When continuity holds, it
 becomes and bears the physically instantiated conditions of what it can do
 next.
-
-## Intermission - Structural Fact
-
-What continues bears what its continuation has made.

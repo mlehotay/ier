@@ -18,7 +18,7 @@ ier:
   category: temporal_continuity
   status: canonical
   filename: IER-persistence.md
-  version: 10.12.2
+  version: 10.12.7
   requires:
     hard:
     - IER-specification
@@ -50,7 +50,7 @@ ier:
 
 ## Physical Continuation, Experiential Qualification, and Reorganization
 
-**Informational Experiential Realism (IER v10.12.2)**\
+**Informational Experiential Realism (IER v10.12.7)**\
 *T2 · ELABORATION · Non-Normative · Canon-Constrained*
 
 ## Status, Scope, and Authority
@@ -198,9 +198,11 @@ boundary. Its adequacy remains open. The proposal does not replace the full
 stage relation or establish a new necessary-and-sufficient physical test.
 
 Under the identity claim, the independently qualifying token operation is its
-total experience and subject. Identity is not diagnosable, and operating as one
-organization is already a unity question. The explanatory order above is not a
-sequence of independently certifiable organization and experience tests. Its contents differentiate that operation;
+total experience and subject. Operating as one organization is a physical
+question within qualification and individuation; its answer cannot be assumed
+from a name or a familiar pattern. Evidence for the complete qualifying relation
+supports attribution under identity, while independent warrant for that identity
+remains a separate, defeasible question. Its contents differentiate that operation;
 there is no further phenomenal assembly after qualification and individuation.
 Unity's substantive physical work concerns the organization, scope and owned
 continuation being assessed. It is carried within those conditions rather

@@ -58,7 +58,7 @@ claim of peer review or journal publication.
 
 ## Current source state
 
-The current development era is v10.12.6, opened 6 December 2026. The
+The current development era is v10.12.7, opened 11 December 2026. The
 [root reading routes](README.md#current-questions-and-reading-routes) and
 [public changelog](CHANGELOG.md) record the completed discovery integration and
 minimal-experience adoption. [Theoretical Completion](IER/IER-theoretical-completion.md)

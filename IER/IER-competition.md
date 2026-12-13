@@ -8,7 +8,7 @@ ier:
   category: regimes_closure
   status: canonical
   filename: IER-competition.md
-  version: 10.12.3
+  version: 10.12.7
   requires:
     hard:
     - IER-specification
@@ -41,7 +41,7 @@ ier:
 # Competition
 ## Unity from the Perspective of Constituent Activity
 
-**Informational Experiential Realism (IER v10.12.3)**\
+**Informational Experiential Realism (IER v10.12.7)**\
 *T2 · Explanatory Elaboration · Non-Normative · Canon-Constrained*
 
 ## Status, Scope, and Authority
@@ -246,10 +246,11 @@ supplied conditions from external resolution. Recruitment or prominence alone
 does not settle membership, and local uptake does not establish full token
 continuity.
 
-These are substantive physical questions. They do not reinstate a separately
-decisive classifier of one organization from which unity can then be inferred.
-Under the current account, operating as one organization is itself a unity
-question. Identity is not diagnosed by competition or by a model of access.
+These are substantive physical questions within qualification. A limited
+competition or access finding does not establish the full qualifying operation.
+If that operation is independently justified, experiential unity follows under
+the identity proposal. The findings can also bear on comparative warrant without
+independently proving identity or introducing a further phenomenal assembly.
 
 ## Slack, Saturation, and Foreclosure
 

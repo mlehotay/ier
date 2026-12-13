@@ -15,7 +15,7 @@ ier:
   category: institutional_systems
   status: canonical
   filename: IER-corporations.md
-  version: 10.12.0
+  version: 10.12.7
   requires:
     hard:
     - IER-specification
@@ -37,7 +37,7 @@ ier:
 
 ## A Conditional Structural Exclusion and Its Attribution Burden
 
-**Informational Experiential Realism (IER v10.12.0)**\
+**Informational Experiential Realism (IER v10.12.7)**\
 *T2 · Case · Non-Normative · Canon-Constrained*
 
 ## Status, Scope, and Authority
@@ -88,7 +88,7 @@ What the argument does not provide is a theorem that every legal corporation adm
 
 ## Aggregation and Differently Organized Candidates
 
-Votes, consensus, synchronization and a coordinated public voice do not sum experiential subjects into a new subject. A new collective candidate would need its own inseparable support, owned burden, constitutive membership and complete five-condition stage relation.
+Votes, consensus, synchronization and a coordinated public voice do not sum experiential subjects into a new subject. A new collective candidate would need its own jointly organized continuation, owned burden, constitutive membership and complete five-condition stage relation.
 
 A distributed artificial or biological system could in principle be structurally different from the illustrated coordination arrangements. A corporate label, simulation label or software description would decide none of its physical qualification. Incompatible ownership of the same typed resolution remains excluded, while independently qualifying nested or overlapping operations remain possible.
 

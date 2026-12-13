@@ -36,7 +36,7 @@ ier:
   - temporal_persistence
   category: temporal_continuity
   filename: IER-continuity.md
-  version: 10.12.1
+  version: 10.12.7
   requires:
     hard:
     - IER-specification
@@ -68,35 +68,16 @@ ier:
 
 ## Produced Successors, Inherited History, and Token Continuity
 
-**Informational Experiential Realism (IER v10.12.1)**\
+**Informational Experiential Realism (IER v10.12.7)**\
 *T2 · ELABORATION · Non-Normative · Canon-Constrained*
 
 ## Status, Scope, and Authority
 
-This document is NON-NORMATIVE.
-
-It:
-
-* introduces no new ontological primitives
-* introduces no criteria, thresholds, or diagnostics
-* establishes no ethical standing
-* revises no definitions fixed elsewhere
-
-All ontological, criterial, and ethical authority resides exclusively in the relevant canonical documents.
-
-If any statement here conflicts with those documents, those documents take precedence and the conflicting statement here is void.
-
-## Abstract
-
-One qualifying continuing UEF operation is the total experience-as-process
-and subject under the identity proposal. Numerical continuity is not repeated
-coherence, a continuing organism, retained capacity, or memory. It is membership
-in a maximal one-to-one chain under the full stage relation below.
-
-Time-indexed physical descriptions remain possible; no additional container,
-stored present, or stitching observer is needed. Temporal asymmetry can involve
-inherited irreversible effects without fresh foreclosure at every successor.
-Clinical and sleep labels alone establish neither presence nor absence of a UEF.
+This non-normative elaboration explains produced succession and token
+continuity. It introduces no ontological primitive, criterion, threshold or
+diagnostic, establishes no ethical standing and revises no definition fixed
+elsewhere. The relevant canonical owners retain ontological, criterial and
+ethical authority and prevail in any conflict.
 
 ## Why Continuity Requires an Extended Operation
 
@@ -124,22 +105,6 @@ independently individuated stages. Closure under consequence synthesizes these
 roles without adding a third qualification condition. None substitutes for
 another, and concrete operationalization remains an empirical research question.
 
-## General Succession and Qualifying Continuity
-
-Game of Life supplies a bounded comparison between state-dependent successor
-production and an independently installed identical board. Matching later
-states need not imply matching production histories. The proposed general
-organizational relation can be investigated through such comparisons without
-already establishing the numerical continuity of a subject.
-
-A glider's movement or a toad's recurrence does not by itself establish
-continuous owned closure, physically effective irreversible inheritance or
-unique two-sided qualifying continuation. Recruitment and boundary migration
-in the general account also require reconciliation with the full membership
-relation. These model questions do not weaken any clause of `Adj_dia` below.
-A pause in simulation is likewise not, by itself, a verdict about cessation
-of a physical experiential operation or the qualification of its host.
-
 ## Physical Stage Continuity
 
 The present-unity relation requires independent physical justification in each application. The relations below retain their separate conditions; an attribution cannot establish them by referring to an already unified operation. Successor-support non-factorization is no longer a necessary unity or continuity condition.
@@ -147,11 +112,13 @@ The present-unity relation requires independent physical justification in each a
 Fix adjacent non-zero-duration stages $a$ and $b$ at a declared physical grain,
 with independently individuated ownership scopes, typed participant domains,
 realized transition history, interventions, and permissible physical mappings.
-These declarations must not use experience, report, memory, resemblance, or
-the intended identity verdict. They are local physical declarations, not a
-universal verification tuple.
+These declarations must not assume experience or the intended identity verdict.
+Report, memory and resemblance alone do not establish the physical stage relation;
+they can contribute evidence when their connection to the relevant physical
+organization is independently justified. The declarations concern the chosen
+physical comparison, not an exhaustive inventory of every physical fact.
 
-The accepted stage-indexed relation `Adj_dia(a,b)` requires all five conditions:
+The accepted stage-indexed relation $\mathrm{Adj}_{\mathrm{dia}}(a,b)$ requires all five conditions:
 
 1. Continuous closure. Joint present organization and internally borne closure
    spans the relevant transition cuts without a qualifying gap or incompatible
@@ -274,7 +241,7 @@ Memory can fail, distort, or be absent while experience remains present. Experie
 Under IER:
 
 * the independently qualifying total UEF operation is unified,
-* continuity requires produced and inherited succession under the full `Adj_dia` relation.
+* continuity requires produced and inherited succession under the full $\mathrm{Adj}_{\mathrm{dia}}$ relation.
 
 Episodic memory is contingent present organization as lived past. Physically
 effective history is broader than recall, and neither recall nor copied records
@@ -365,6 +332,25 @@ their normative owner. Such destruction is distinct from reversible cessation
 and is not required for the present token to end. This article provides no
 clinical death criterion or verdict about a concrete case.
 
+Capacity to restart does not connect two token operations.
+
+## General Succession and Qualifying Continuity
+
+Game of Life supplies a bounded comparison between state-dependent successor
+production and an independently installed identical board. Matching later
+states need not imply matching production histories. The proposed general
+organizational relation can be investigated through such comparisons without
+already establishing the numerical continuity of a subject.
+
+A glider's movement or a toad's recurrence does not by itself establish
+continuous owned closure, physically effective irreversible inheritance or
+unique two-sided qualifying continuation. Recruitment and boundary migration
+in the general account also require reconciliation with the full membership
+relation. These model questions do not weaken any clause of the
+[full stage relation](IER-continuity.md#physical-stage-continuity), $\mathrm{Adj}_{\mathrm{dia}}$.
+A pause in simulation is likewise not, by itself, a verdict about cessation
+of a physical experiential operation or the qualification of its host.
+
 ## Ethical Orientation
 
 Absence of current operation and retained capacity can matter under the ethical
@@ -391,7 +377,3 @@ bearer. Its stages require nonzero duration and all five continuity conditions.
 Inherited physical history can remain effective without fresh foreclosure or
 recall. Substrate and capacity can persist while a token ends; neither clinical
 labels nor narrative resemblance settle that verdict.
-
-## Intermission - Structural Fact
-
-Capacity to restart does not connect two token operations.

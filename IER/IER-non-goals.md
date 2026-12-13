@@ -103,11 +103,14 @@ This non-goal does not prohibit descriptive research. Physical organization, rep
 
 IER therefore permits local and useful mappings. It does not promise a universal lookup table from structure to quale.
 
-## IER Will Not Become a General Consciousness Detector
+## Concrete Attribution Requires Independent Evidence
 
-IER distinguishes ontological constitution from epistemic access.
+IER distinguishes ontological constitution from the evidence establishing its
+physical instantiation. Full qualification would support attribution under the
+identity proposal. A practical investigation must justify the candidate and
+relations independently; identifying one correlate is insufficient.
 
-It does not aim to provide:
+The supplied account does not establish:
 
 - a behavioral checklist for consciousness;
 - a neural, computational, informational, or architectural shortcut;

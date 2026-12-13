@@ -45,73 +45,27 @@ ier:
     guardrails:
     - IER-canon
     - IER-nonentailment
-  version: 10.12.6
+  version: 10.12.7
 ---
 
 # Processes
 ## Constraint Processes and Constitutive Participation
 
-**Informational Experiential Realism (IER v10.12.6)**\
+**Informational Experiential Realism (IER v10.12.7)**\
 *T2 · Explanatory Elaboration · Non-Normative · Canon-Constrained*
 
 ## Status, Scope, and Authority
 
-This canonical Tier-2 elaboration develops the physical-process vocabulary
-connecting the IER dynamical schema with bilateral constitutive participation.
+This non-normative elaboration connects physical-process vocabulary with
+candidate organization, general organizational membership, intrinsic closure,
+ownership, full constitutive participation and diachronic continuity. Canonical
+definition owners retain their conditions; no general empirical oracle is supplied.
 
-Its relation vocabulary begins with candidate physical organization and the
-proposed general organizational membership relation, then assesses intrinsic
-closure, ownership scope, full bilateral UEF membership and diachronic
-continuity. The article does not supply a
-general empirical oracle for any of those relations.
-
-It:
-
-* introduces no new ontological primitive
-* introduces no criterion, threshold, measurement, or diagnostic for
-  experience
-* does not identify processhood, persistence, feedback, or reciprocal coupling
-  with a Unified Experiential Field (UEF)
-* does not treat mathematical variables or trajectories as additional physical
-  objects
-* does not treat constraint as an agent, force, controller, or selector
-* does not claim that the phosphorylation or steady-jet examples are
-  experiential
-* does not replace the canonical definitions of constraint, intrinsic closure,
-  ownership, participation, or identity.
-
-The article clarifies how physically occurring processes can instantiate and
-alter constraint structure, how several processes can form one candidate
-operation, and why constitutive membership requires more than causal influence
-in either or both directions.
-
-
-## Abstract
-
-IER is expressed through states, transitions, admissible futures, regimes, and
-operations. These terms require a corresponding account of physical process.
-A concentration, temperature, pressure, or membrane potential is a variable or
-configuration. The consumption, replenishment, transport, exchange, and
-transformation through which that variable changes are processes. A process is
-therefore not a static value or an abstract path through state space. It is the
-physically occurring, temporally extended transition-bearing organization
-described by those values and paths.
-
-A *constraint process* is a physical process whose evolving organization
-instantiates, maintains, or changes restrictions on physically available
-continuation. Constraint itself does not act. The physical process acts or
-changes according to physical dynamics; the term *constraint* describes how
-that organization limits admissible transitions.
-
-Processes can affect one another without forming one operation. They can also
-be mutually coupled, indispensable, or jointly stable while their relevant
-continuations remain independently resolvable. Bilateral constitutive
-participation names the stronger relation required for membership in one owned
-operation: a process must help constitute that operation's continuation and
-must have its own continuation constrained, jointly resolved, and inherited
-through that same operation over the same interval and at the same physical
-typing.
-
+The account introduces no ontological primitive, experiential criterion,
+threshold, measurement or diagnostic. Processhood, persistence, feedback and
+reciprocal coupling alone establish no UEF. Variables and trajectories are
+not additional physical objects; constraint is not an agent, force, controller
+or selector. The phosphorylation and steady-jet examples establish no experience.
 
 ## Why IER Needs a Process Vocabulary
 
@@ -150,7 +104,6 @@ The vocabulary has six ordered levels:
 The order blocks an inference from physical influence directly to subject
 membership. Each later classification presupposes the earlier physical
 description without being reducible to it.
-
 
 ## Configurations, Variables, and Processes
 
@@ -192,7 +145,6 @@ descriptions may overlap or place boundaries differently. The relevant demand
 is that the proposed process be physically projectible and not assembled only
 to obtain a desired UEF or subject verdict.
 
-
 ## Processes Persist Through Change
 
 A process can persist without retaining the same material participants or the
@@ -216,7 +168,6 @@ same nozzle and reservoir. What persists is the physically connected
 transition-bearing organization, not the matter considered independently of
 that organization.
 
-
 ## Steady States Are Still Processes
 
 A process can remain active while a measured variable stays approximately
@@ -237,14 +188,11 @@ IER must therefore distinguish:
 
 ```text
 unchanging represented value
-
 from
-
 continuing physical process that maintains that value
 ```
 
 Only the second supplies an occurrent operation through time.
-
 
 ## What a Constraint Process Is
 
@@ -275,7 +223,6 @@ remaining part of a wider independently continuing thermal process. Resource
 replenishment may be constitutive of one reaction regime and externally
 supplied in another. No physical kind is intrinsically internal, external, or
 experiential.
-
 
 ## From Processes to a Candidate Operation
 
@@ -308,55 +255,8 @@ processhood does not anticipate its verdict. *IER-closure-under-consequence*
 explains how production and inheritance belong to one continuing operation
 without turning this process vocabulary into another closure test.
 
-
-## General Organizational Membership
-
-The working proposal is that organizational membership has a general physical
-form that can occur without full UEF qualification. Game of Life is a testbed
-for specifying this relation, not merely a picture of experiential organization.
-Glider and toad trajectories supply candidate positive instances of changing
-participation and successor production; their intrinsic qualification is a
-separate question.
-
-The candidate member is a temporally located process occurrence or role. A
-fixed site can participate during one interval and cease to do so later.
-The proposed bilateral relation concerns how preceding organization produces
-that participation and how the role contributes to producing later organization.
-Both directions require physical typing and discrimination; causal ancestry,
-reciprocal influence and a familiar shape do not supply a definition.
-
-For a declared board, topology, B3/S23 rule and interval, trace births and
-survivals with their full neighborhood conditions, including relevant absences.
-Compare a proposed participant domain with the live footprint and causal
-neighborhood. Separated patterns, an outside-cell perturbation and a collision
-challenge rules that equate common execution or all causal influence with
-membership. The participant domain must follow from the relation rather than
-being fixed by the desired pattern identity.
-
-The full relation below concerns membership in an owned, intrinsically
-constrained operation. It is not asserted that GoL satisfies those clauses
-while lacking intrinsic constraint. What remains prospective is a derivation
-of that supplied owned relation as a specialization of a justified general
-relation, not the statement of owned membership itself. Any proposal to revise
-the supplied relation requires its own justification and coordinated changes;
-none follows from the general research proposal. General
-participation alone does not establish global bearing, non-externalizable joint
-resolution, experience or full numerical continuity.
-
-The bounded [Life relation reference](../apps/game-of-life/research/relations.md)
-specifies access, joint compatibility, production, response aspects, changing
-input interfaces and recurrent generators. Those are typed model relations,
-not complete constitutive-membership certificates. A response aspect groups
-states by observations under a declared action policy; it is not by itself a
-physical component. A maintenance claim must additionally identify its bearer,
-constraining action, relevant loss and actual renewal mechanism.
-
-The relation account does not promise an independent classifier that first
-diagnoses one organization and thereby diagnoses unity. Unity follows under
-the non-diagnosable identity proposal. This preserves inquiry into physical
-roles and competing explanations, together with the full owned-membership
-clauses below. Biological self-production is not imposed as an unproved
-necessary condition of every general physical organization.
+A process can supply a condition without belonging to the operation it
+conditions.
 
 ## Interlocking Is Not Yet Constitutive Membership
 
@@ -385,7 +285,6 @@ The following features remain insufficient separately or together:
 
 They show dependence. They do not show that the processes resolve their
 relevant continuations through one non-externalizable operation.
-
 
 ## Phosphorylation in a Beaker
 
@@ -432,7 +331,6 @@ role within the stated regime.
 The beaker example does not establish a UEF. It isolates the physical
 difference between endogenous interlock and external coupling.
 
-
 ### Applying the Membership Questions to the Resource Loop
 
 For the same stipulated beaker candidate, resource interlock supplies a
@@ -457,12 +355,12 @@ settling its relevant continuation independently.
 A replacement comparison must preserve the relevant alternatives and
 interventions, not merely replay the observed concentration sequence. If an
 interface must reproduce the removed joint resource dynamics to supply those
-alternatives, the resolver may have been moved rather than shown unnecessary.
-Matching the receiving process's complete inputs preserves its responses under
-the same dynamics; it does not by itself establish where resolution occurred. If
+alternatives, the resolver may have been moved rather than shown unnecessary. Matching the receiving process's complete inputs preserves its responses under
+the same dynamics; it does not by itself establish where resolution occurred.
+
+If
 independently completed supply preserves the retained organization without
-that joint resolution, the supplier is external for the tested restriction.
-Generic removal can destroy either support or membership and does not decide
+that joint resolution, the supplier is external for the tested restriction. Generic removal can destroy either support or membership and does not decide
 which relation obtained beforehand. This illustration adds no physical
 membership oracle or experiential attribution.
 
@@ -501,7 +399,6 @@ of one owned restriction:
 These are not two unrelated causal arrows. They are two aspects of membership
 in the same globally organized successor problem.
 
-
 ## The Full Membership Relation
 
 The present-unity relation requires independent physical justification in each application. The relations below retain their separate conditions; an attribution cannot establish them by referring to an already unified operation. Successor-support non-factorization is no longer a necessary unity or continuity condition.
@@ -528,7 +425,6 @@ No clause is sufficient alone. Together they distinguish constitutive
 membership from external influence, realization support, and momentary
 frontier relevance.
 
-
 ## Replacement and Externalization
 
 The contrast can be tested conceptually by asking whether a proposed process
@@ -548,7 +444,6 @@ Cutting a process can destroy the regime, introduce slack, or create a new
 boundary. The question is what relation the original process occupied, not
 whether arbitrary removal leaves behavior unchanged.
 
-
 ## Process Boundaries and Physiological Limits
 
 In organisms, physiology constrains the outer envelope of processes available
@@ -565,7 +460,6 @@ Outside the physiological envelope, environmental processes can still alter
 the organism profoundly. Causal reach is wider than possible organism-level
 participation. This blocks expansion of the subject boundary through every
 dependency while preserving genuine environmental openness.
-
 
 ## Process Parts Are Not Experiential Parts
 
@@ -592,7 +486,6 @@ not
 small experiences combine into a larger experience
 ```
 
-
 ## Turnover, Recruitment, and Release
 
 Constitutive membership is assessed over a non-zero interval, not inferred
@@ -610,7 +503,7 @@ The steady jet illustrates why material turnover need not end a process. It
 does not establish the stronger continuity conditions required by a UEF.
 Numerical persistence additionally requires that the operation produce and
 inherit its successors through the accepted stage-indexed relation
-`Adj_dia(a,b)`: continuous closure, operational successor production, typed
+$\mathrm{Adj}_{\mathrm{dia}}(a,b)$: continuous closure, operational successor production, typed
 consequence inheritance, operation-mediated change, and two-sided unique
 continuation. Branching, fusion, reconstruction, or resemblance alone cannot
 supply that relation.
@@ -620,6 +513,56 @@ explained through closure under consequence. Generic uptake, recurrence,
 state dependence, gradual change, or causal descent cannot substitute for any
 of its jointly required conditions.
 
+## General Organizational Membership
+
+The working proposal is that organizational membership has a general physical
+form that can occur without full UEF qualification. Game of Life is a testbed
+for specifying this relation, not merely a picture of experiential organization.
+Glider and toad trajectories supply candidate positive instances of changing
+participation and successor production; their intrinsic qualification is a
+separate question.
+
+The candidate member is a temporally located process occurrence or role. A
+fixed site can participate during one interval and cease to do so later.
+The proposed bilateral relation concerns how preceding organization produces
+that participation and how the role contributes to producing later organization.
+Both directions require physical typing and discrimination; causal ancestry,
+reciprocal influence and a familiar shape do not supply a definition.
+
+For a declared board, topology, B3/S23 rule and interval, trace births and
+survivals with their full neighborhood conditions, including relevant absences.
+Compare a proposed participant domain with the live footprint and causal
+neighborhood. Separated patterns, an outside-cell perturbation and a collision
+challenge rules that equate common execution or all causal influence with
+membership. The participant domain must follow from the relation rather than
+being fixed by the desired pattern identity.
+
+The [full membership relation](IER-processes.md#the-full-membership-relation) concerns an owned,
+intrinsically constrained operation. It is not asserted that GoL satisfies those clauses
+while lacking intrinsic constraint. What remains prospective is a derivation
+of that supplied owned relation as a specialization of a justified general
+relation, not the statement of owned membership itself.
+
+Any proposal to revise
+the supplied relation requires its own justification and coordinated changes;
+none follows from the general research proposal. General
+participation alone does not establish global bearing, non-externalizable joint
+resolution, experience or full numerical continuity.
+
+The bounded [Life relation reference](../apps/game-of-life/research/relations.md)
+specifies access, joint compatibility, production, response aspects, changing
+input interfaces and recurrent generators. Those are typed model relations,
+not complete constitutive-membership certificates. A response aspect groups
+states by observations under a declared action policy; it is not by itself a
+physical component. A maintenance claim must additionally identify its bearer,
+constraining action, relevant loss and actual renewal mechanism.
+
+Establishing a general organization does not establish all UEF conditions.
+Experiential unity follows under the identity proposal when the full physical
+qualification holds. Physical roles and competing explanations remain
+investigable, with every clause of the full owned-membership relation retaining its force.
+Biological self-production is not imposed as an unproved
+necessary condition of every general physical organization.
 
 ## Non-Claims
 
@@ -636,9 +579,8 @@ This process account does not claim that:
 * a process description uniquely fixes the correct scale or boundary
 * the phosphorylation system or steady jet is experiential
 * the phosphorylation or steady-jet example establishes ownership,
-  constitutive membership, or `Adj_dia`
+  constitutive membership, or $\mathrm{Adj}_{\mathrm{dia}}$
 * process ontology by itself supplies the identity of experience and subject.
-
 
 ## Summary
 
@@ -662,9 +604,3 @@ support, reciprocal coupling, and mere indispensability.
 One qualifying operation may therefore have many physical participants without
 being a sum of experiences. Under the IER identity proposal, the continuing
 operation is itself the total experience and subject.
-
-
-## Intermission - Structural Fact
-
-A process can supply a condition without belonging to the operation it
-conditions.

@@ -1,0 +1,15 @@
+digraph G {
+graph [rankdir=LR, bgcolor="white", labelloc=t, label="Native configuration graph | first 5 updates", fontname="Arial"];
+node [shape=box, style="rounded,filled", fillcolor="#f1f5f9", fontname="Arial"];
+n0 [label="s0\n(1, 1, 1, 1, 0)", fillcolor="#ccfbf1"];
+n1 [label="s1\n(3/2, 31/32, 1, 1, 0)"];
+n2 [label="s2\n(239/128, 1991/2048, 127/128, 1, 0)"];
+n3 [label="s3\n(17559/8192, 130815/131072, 8087/8192, 1, 0)"];
+n4 [label="s4\n(1235791/524288, 8709623/8388608, 518991/524288, 1, 0)"];
+n5 [label="s5\n(84804807/33554432, 583842991/536870912, 33621191/33554432, 1, 0)"];
+n0 -> n1;
+n1 -> n2;
+n2 -> n3;
+n3 -> n4;
+n4 -> n5;
+}

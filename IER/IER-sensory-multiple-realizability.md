@@ -844,7 +844,7 @@ It does not imply that:
 - subjective reports can reveal implementation identity,
 - human analogy provides diagnostic access.
 
-IER's existing non-diagnostic commitments remain intact.
+The full physical qualification and independent evidence requirements remain binding.
 
 The argument establishes only a structural possibility:
 

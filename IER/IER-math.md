@@ -38,51 +38,30 @@ ier:
     guardrails:
     - IER-canon
     - IER-nonentailment
-  version: 10.12.4
+  version: 10.12.7
 ---
 
 # Mathematics
 
 ## Core Mathematical Basis for Informational Experiential Realism
 
-**Informational Experiential Realism (IER v10.12.4)**\
+**Informational Experiential Realism (IER v10.12.7)**\
 *T1 · Mathematical Support · Non-Normative · Canon-Constrained*
-
 
 ## Status, Scope, and Authority
 
-This document is supportive and non-normative.
+This non-normative mathematical support defines the core descriptive basis for
+admissible futures, trajectories, partitions, factorization, reachability
+contraction, directional geometry and reachability margins. It clarifies
+organization and stabilizes terminology through compact notation; it introduces
+no ontological primitive, empirical or diagnostic criterion, epistemic access
+claim or ethical rule. It supplies no probability, optimization, measurement or
+observer-relative interpretation.
 
-It introduces:
-
-* no ontological primitives
-* no empirical or diagnostic criteria
-* no epistemic access claims
-* no ethical rules
-
-The Specification retains normative authority. Canonical definition owners retain their respective structural scope; mathematical support adds no independent experiential criterion.
-
-The purpose of this document is to provide the core mathematical basis used
-to express structural relations in the IER corpus.
-
-This article also explains the core structures built directly from that
-register: admissible futures, trajectories, partitions and factorization,
-reachability contraction, directional geometry, and reachability margins.
-The complete set of accepted supplementary idioms is registered separately in
-*IER-math-addons*. Those forms include directed graphs, dynamical-region
-language, frontier geometry, finite matrices and eigenmodes, stabilization and
-update operators, and local narrative, diagnostic, and representational
-formalisms. They remain grounded in the basis defined here and do not replace
-it.
-
-Mathematics in IER:
-
-* clarifies structural organization
-* stabilizes terminology
-* provides compact notation
-
-It does not introduce probability, optimization, measurement, or observer-relative interpretation.
-
+The Specification retains normative authority, and canonical definition owners
+control their structural relations. Mathematics adds no independent experiential
+criterion. The supplementary idioms in Mathematical Add-ons (*IER-math-addons*)
+remain grounded in this basis and do not replace it.
 
 ## Informational Language Disclaimer
 
@@ -116,45 +95,6 @@ forms are accepted in the supplementary register described in
 *IER-math-addons*. Their representational role does not alter the physical
 meaning of $S$, $T$, $R$, or $A(s)$.
 
-
-## Register Architecture
-
-IER uses one mathematical basis with several accepted explanatory idioms.
-The basis is:
-
-```text
-S                 physically admissible configurations
-T                 lawful flow relation on S x S
-R                 regime-relative subrelation of T
-A(s)              successors admissible from s
-gamma             a path or realized trajectory
-P, pi_i           partitions and projections
-non-factorization  missing recombinations in specified successor support
-contraction        irreversible loss of reachability
-```
-
-Canonical articles may express structures grounded in this basis through the
-following accepted idiom families:
-
-* successor sets, trajectories, partitions, and projections
-* directed graphs and graph paths
-* topology, basins, attractors, phase spaces, and landscapes
-* frontier vectors, future cones, curvature, criticality, margins, finite
-  matrices, and eigenmodes
-* stabilization-set and update operators
-* narrative, diagnostic, analogical, and representational formalisms.
-
-These idioms need not be translated away merely because the same structure
-could be paraphrased using $S$, $T$, $R$, or $A(s)$. Their validity depends on
-clear local typing and consistency with the core basis, not on uniform surface
-notation throughout the corpus.
-
-No accepted form introduces probability or requires advanced mathematics.
-Terms borrowed from topology, geometry, dynamical systems, or linear algebra
-carry only the bounded structural meanings stated by their IER definition
-owners and by *IER-math-addons*.
-
-
 ## Minimal Formal Setup
 
 Let $S$ denote the set of physically admissible global configurations of a system.
@@ -163,6 +103,7 @@ Configurations denote complete physically admissible global organization at a mo
 
 They introduce no change or coordination by themselves.
 
+A description of possible continuation does not choose the actual successor.
 
 ### Transition Relation
 
@@ -180,13 +121,11 @@ means the system can transition from configuration $s$ to configuration $s'$.
 
 No probabilities or observers are assumed.
 
-
 ## Orders of Information
 
 IER distinguishes orders of information by the relational structure specified over the same underlying configuration set.
 
 Each order introduces additional structural commitment.
-
 
 ### Configuration
 
@@ -197,7 +136,6 @@ Configurations describe what exists physically at a moment.
 No change, coordination, or constraint is implied.
 
 Configuration alone is never sufficient for experience.
-
 
 ### Flow
 
@@ -213,7 +151,6 @@ therefore defines a reachability structure.
 
 Flow describes lawful admissible succession, not control, choice, or deliberation.
 
-
 ### Constraint
 
 At the constraint order admissible transitions are restricted.
@@ -228,7 +165,6 @@ Only transitions in $R$ are admissible under that regime.
 
 Constraint structure expresses global restrictions on evolution.
 
-
 ### Coherence
 
 At the coherence order, intrinsic constraint concerns the present organization of activity and its continuation conditions.
@@ -241,7 +177,9 @@ requires; a UEF's boundary is the constitutive extent of its operation, not a
 spatial enclosure. A concrete attribution must justify which activities instantiate
 that relation, distinguish joint resolution from interacting organizations, and
 establish how activity maintains constitutive organization while changing its
-continuation conditions. Neither causal coupling nor organizational maintenance
+continuation conditions.
+
+Neither causal coupling nor organizational maintenance
 alone establishes a UEF. These are requirements on physical application of the
 supplied account, not an additional mechanism left to complete the theory.
 
@@ -259,7 +197,6 @@ coherence      : impose global intrinsic constraint
 ```
 
 The increase in order represents greater structural commitment, not temporal differentiation.
-
 
 ## Admissible Futures
 
@@ -281,7 +218,6 @@ This structure may also be described as:
 
 These names can describe views of declared physical admissibility when their owning articles supply that typing. They are not unqualified identities: a cognitively anticipated choice space is a different relation, and a cone or topology is a stated representation of support.
 
-
 ### Admissibility Domains
 
 Pre-UEF local-resolution availability, physical successors within a qualifying UEF, and cognitively anticipated futures have distinct types. The same relational register can describe those questions without identifying them. An anticipated alternative need not be physically reachable; a graph or cone is a view of declared support, and its appearance establishes neither probability nor a second possibility space. Multiplicity alone implies neither independence-preserving slack nor experiential choice.
@@ -300,13 +236,12 @@ already defined here, such as:
 Topology language introduces no additional state space, geometry, dynamics,
 or ontological primitive.
 
-
 ## Reading a Finite Physical Model
 
 Suppose a model uses binary coordinates for two physical components. At one declared frontier, law permits successors `00`, `01`, `10`, `11`; a physically specified organizational restriction makes `11` unavailable. This stipulation supplies the local comparison between $T$ and operative $R$, with $A(s)=\{00,01,10\}$. It is a conditional teaching model, not a method for inferring restriction from a drawing.
 
 | Object | What the example states |
-| --- | --- |
+| ---------------------- | -------------------------------------------------------------- |
 | $T$ | The four transitions are lawful under the baseline physical conditions. |
 | $R$ | Three remain reachable under the operative organization. |
 | $A(s)$ | Those three successors form one outgoing fibre at this frontier. |
@@ -331,7 +266,6 @@ A trajectory is a structural description of realized continuation.
 
 The actual physical occurrence of the next configuration is called successor realization.
 
-
 ## Reachability Contraction (Collapse)
 
 Collapse corresponds to irreversible contraction of admissible futures.
@@ -353,7 +287,6 @@ Collapse is:
 * exclusive
 * irreversible.
 
-
 ## Directional Geometry of Futures
 
 Admissible futures may be interpreted geometrically as directions of continuation.
@@ -374,7 +307,6 @@ They are:
 
 Vector notation is a geometric shorthand and does not replace the underlying admissible-successor formulation.
 
-
 ## Future Cones
 
 The set of admissible continuation directions forms a future cone.
@@ -391,7 +323,6 @@ Zero spread does not establish a singleton successor set: distinct physical cont
 
 Cone width represents directional spread, not probability.
 
-
 ## Alignment Angles
 
 Let $\vec{v}(t)$ denote the current continuation direction.
@@ -406,7 +337,6 @@ Interpretation:
 
 Apparent decision-like reorientation may be described geometrically as turning within the future cone.
 
-
 ## Separation Angles
 
 For two continuation directions $\vec{e}_i$ and $\vec{e}_j$, define the
@@ -417,7 +347,6 @@ Interpretation:
 * small $\phi_{ij}$ → futures propagate similarly
 * large $\phi_{ij}$ → futures diverge strongly.
 
-
 ## Directional Narrowing
 
 Narrowing may be represented geometrically as contraction of cone width:
@@ -425,7 +354,6 @@ Narrowing may be represented geometrically as contraction of cone width:
 $$ \Omega(t+1) < \Omega(t) $$
 
 This expresses change in directional spread while compared alternatives can remain reachable. Cone narrowing alone does not establish membership loss or predict collapse; narrowing is not required at every successor.
-
 
 ## Reachability Margin
 
@@ -457,6 +385,42 @@ Margins exist only while the continuation remains reachable.
 
 They do not determine collapse.
 
+## Register Architecture
+
+IER uses one mathematical basis with several accepted explanatory idioms.
+The basis is:
+
+| Notation | Meaning |
+| --- | --- |
+| $S$ | physically admissible configurations |
+| $T$ | lawful flow relation on $S \times S$ |
+| $R$ | regime-relative subrelation of $T$ |
+| $A(s)$ | successors admissible from $s$ |
+| $\gamma$ | a path or realized trajectory |
+| $P, \pi_i$ | partitions and projections |
+| non-factorization | missing recombinations in specified successor support |
+| contraction | irreversible loss of reachability |
+
+Canonical articles may express structures grounded in this basis through the
+following accepted idiom families:
+
+* successor sets, trajectories, partitions, and projections
+* directed graphs and graph paths
+* topology, basins, attractors, phase spaces, and landscapes
+* frontier vectors, future cones, curvature, criticality, margins, finite
+  matrices, and eigenmodes
+* stabilization-set and update operators
+* narrative, diagnostic, analogical, and representational formalisms.
+
+These idioms need not be translated away merely because the same structure
+could be paraphrased using $S$, $T$, $R$, or $A(s)$. Their validity depends on
+clear local typing and consistency with the core basis, not on uniform surface
+notation throughout the corpus.
+
+No accepted form introduces probability or requires advanced mathematics.
+Terms borrowed from topology, geometry, dynamical systems, or linear algebra
+carry only the bounded structural meanings stated by their IER definition
+owners and by *IER-math-addons*.
 
 ## Example Scalar Deformation Variables
 
@@ -489,7 +453,6 @@ These variables are application-level descriptors.
 They illustrate how ordinary continuous quantities may deform reachability margins before a discrete collapse event.
 They do not introduce physics beyond the example and do not change the core IER mathematical register.
 
-
 ## Limits of IER Mathematics
 
 The core basis is intentionally elementary. It includes:
@@ -515,7 +478,6 @@ These accepted forms may carry explanatory work in their owning articles.
 They remain downstream of the core basis: none redefines physical
 configuration, lawful flow, admissibility, collapse, or realized continuation.
 
-
 ### Predicate-Defined Subsets
 
 Subsets of existing sets may be defined using standard set-builder notation:
@@ -532,7 +494,6 @@ Such predicates:
 
 They serve only to select elements from already-defined sets based on structural conditions.
 
-
 IER mathematics does not employ:
 
 * probability
@@ -543,7 +504,6 @@ IER mathematics does not employ:
 * functional analysis
 
 Mathematics serves only to express structural admissibility and constraint organization.
-
 
 ## Summary
 
@@ -571,12 +531,10 @@ These forms provide compact notation for structural relations already defined in
 
 They introduce no additional ontology and imply no probabilistic, computational, or observer-relative interpretation.
 
-
 ## Appendix A - Mathematical Background
 
 This appendix summarizes the minimal mathematical concepts assumed in the IER corpus.
 Readers familiar with elementary set theory and relations may skip this appendix.
-
 
 ### Sets and Relations
 
@@ -589,7 +547,6 @@ $$ T \subseteq S \times S $$
 Constraint regime:
 
 $$ R \subseteq T $$
-
 
 ### Partitions and Projection Maps
 
@@ -632,7 +589,6 @@ Thus:
 
 This behavior reflects standard properties of relations under projection and does not introduce new mathematical structure.
 
-
 ### Factorability
 
 A regime $R$ factorizes across partition $P$ if
@@ -642,7 +598,6 @@ $$ (s,s') \in R \iff \forall i,\ (\pi_i(s),\pi_i(s')) \in R_i $$
 A frontier-specific support comparison instead uses the outgoing fibre at a fixed source and its block projections at the same physical typing. Relation-level decomposability and fixed-source support factorization are different questions. A declared exhaustive partition claim requires exhaustive evidence for that mathematical claim, not for a unity verdict.
 
 Failure across a specified cut establishes missing recombinations across that cut only. Neither that result nor an exhaustive non-product result establishes present unity, ownership, constitutive membership, numerical persistence or experience. Singleton or product support alone does not establish disunity. Concrete attribution of the stated present organization requires independent physical evidence.
-
 
 ### Admissible Futures
 
@@ -654,7 +609,6 @@ Time-indexed form:
 
 $$ A_t = { s' \in S \mid (s(t),s') \in R(t) } $$
 
-
 ### Trajectories
 
 A trajectory:
@@ -665,13 +619,11 @@ with
 
 $$ (s_i,s_{i+1}) \in R $$
 
-
 ### Reachability Contraction
 
 Collapse:
 
 $$ A_{t^+} \subset A_{t^-} $$
-
 
 ### Directional Geometry
 
@@ -690,7 +642,6 @@ Separation angle: $\phi_{ij}$
 These quantities are geometric descriptors only.
 
 They do not introduce optimization, probability, or literal spatial embedding.
-
 
 ### Reachability Margin Encoding
 
@@ -717,7 +668,6 @@ Reachability margin is:
 * pre-collapse
 * non-probabilistic.
 
-
 ### Example Scalar Variables
 
 Some application documents introduce ordinary scalar variables for examples.
@@ -741,7 +691,6 @@ where $k > 0$ is a positive scaling constant.
 Here $\Delta$ is the Greek letter delta, conventionally used for change or difference.
 These variables are local to the application example and do not add new IER primitives.
 
-
 ### Logical Notation
 
 Some IER documents use standard logical notation when expressing structural relations or definitions.
@@ -760,34 +709,19 @@ Their use in IER:
 
 These logical forms may also be used inside set-builder expressions defining subsets of already-established structures.
 
-
 ### Mathematical Scope
 
-The core mathematical basis is limited to:
+The core basis and its limits are stated in
+[Limits of IER Mathematics](IER-math.md#limits-of-ier-mathematics); the accepted supplementary
+idioms are in [Register Architecture](IER-math.md#register-architecture) and
+Mathematical Add-ons (*IER-math-addons*). These include directed graphs and
+paths, dynamical-region and topology language, finite frontier matrices and
+eigenmodes, stabilization and update operators, and typed local narrative,
+diagnostic, analogical and representational forms.
 
-* sets
-* relations
-* admissible futures
-* trajectories
-* partitions and projection maps
-* predicate-defined subsets of existing sets
-* vectors as directional notation
-* angles, cone geometry, curvature, and criticality
-* simple scalar ratios
-* elementary inequalities and proportionalities in examples
-
-The accepted supplementary register is defined in *IER-math-addons*. It
-includes directed graphs and paths; topology, basins, attractors, phase spaces,
-and landscapes; bounded finite-matrix and eigenmode notation for frontier
-geometry; stabilization and update operators; and typed local narrative,
-diagnostic, analogical, and representational formalisms.
-
-No probability or optimization is introduced. Semantic or cognitive
-representation is permitted only where an article explicitly defines a local
+No probability or optimization is introduced. No advanced mathematical machinery
+is required. Semantic or cognitive representation requires an explicitly defined local
 representational domain distinct from physical admissibility.
-
-No advanced mathematical machinery is required by the accepted register.
-
 
 ### Appendix Orientation Signal
 
@@ -802,7 +736,3 @@ IER mathematics expresses:
 * graded pre-collapse geometry
 
 Mathematics clarifies structural admissibility only.
-
-## Intermission - Structural Fact
-
-A description of possible continuation does not choose the actual successor.

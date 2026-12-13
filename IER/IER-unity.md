@@ -18,14 +18,14 @@ ier:
   category: regimes_closure
   status: canonical
   filename: IER-unity.md
-  version: 10.12.4
+  version: 10.12.7
 ---
 
 # Experiential Unity
 
 ## Regime Unity Without Aggregation
 
-**Informational Experiential Realism (IER v10.12.4)**\
+**Informational Experiential Realism (IER v10.12.7)**\
 *T2 · Structural Clarification · Non-Normative · Canon-Constrained*
 
 
@@ -52,9 +52,11 @@ definition owners.
 The explanatory account describes physical organization and persistence
 through change, constitutive scope and full token continuity. Under the identity
 proposal, unity is the oneness of that qualifying operation; no further
-phenomenal assembly is required. Identity is not diagnosable. Operating as one
-organization is itself a unity question, not an independently certified physical
-prerequisite from which experiential unity can be inferred.
+phenomenal assembly is required. Operating as one organization is a physical
+question within the full qualification, not a label that establishes its own
+answer. Independently justified qualification supports experiential attribution
+under the proposed identity; it does not independently prove that identity or
+transfer first-person occupancy.
 
 
 ## Why Unity Requires Its Own Name
@@ -323,8 +325,8 @@ container, or binding operation must unify already experiential parts.
 There is no further phenomenal assembly after qualification and individuation.
 That does not mean unity has no explanatory work. The physical account must
 describe the proposed operation, which differentiated activities belong to it,
-and how its organization continues through change. It does not first diagnose
-one organization and then derive experiential unity from that diagnosis. The preceding
+and how its organization continues through change. It does not add an experiential assembly step after independently justified
+physical qualification. The preceding
 structural account carries this work into qualification and individuation;
 the identity consequence does not discharge it by stipulation. Any additional
 unity condition requires a specific physical and explanatory justification.

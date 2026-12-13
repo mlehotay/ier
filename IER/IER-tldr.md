@@ -76,8 +76,8 @@ matching selected channels, behavior, or successor support does not establish
 a particular felt quality.
 
 The identity can be written $u=e=s$. It states the proposed identity rather
-than proving it. [Subjecthood](IER-subjecthood.md) explains origin and being a
-subject without requiring reflection; [Qualia](IER-qualia.md) explains character
+than proving it. Subjecthood (*IER-subjecthood*) explains origin and being a
+subject without requiring reflection; Qualia (*IER-qualia*) explains character
 and the separate correspondence burden.
 
 Concrete subject attribution remains an empirical question. See the expanded
@@ -118,17 +118,17 @@ to the case.
 
 ![IER overview: ordinary physical operation, experiential identity, relational dynamics, explanatory reach, and ethical consequences](../figures/theory/IER-tldr.svg)
 
-For a brief introduction, read [Plain-Language Summary](IER-plain-language-summary.md).
-[Grand Synthesis](IER-grand-synthesis.md) gives the sustained explanation;
+For a brief introduction, read Plain-Language Summary (*IER-plain-language-summary*).
+Grand Synthesis (*IER-grand-synthesis*) gives the sustained explanation;
 [Quick Start](IER-quick-start.md) supplies the fuller technical card.
 
 ## Non-Goals and Assessment
 
 IER specifies constitutive relations; identifying their occurrence in a concrete
-system is a further empirical question. It does not promise an external
-consciousness detector, a mechanism producing an additional experience, or a
-derivation of what makes red red. A detailed physical-to-qualitative mapping is
-not a prerequisite for its account of subjecthood, unity, and persistence.
+system is a further empirical question. No mechanism produces an additional
+experience behind the qualifying operation, and a derivation of what makes red
+red remains a separate explanatory burden. A detailed physical-to-qualitative
+mapping is not a prerequisite for its account of subjecthood, unity, and persistence.
 
 The identity proposal is abductive and a posteriori. Its arguments remain open
 to criticism, and its applications must earn their interpretations. The diagram

@@ -54,7 +54,7 @@ ier:
 
 ## Status, Scope, and Authority
 
-Named full-corpus owners fix the technical meanings used here. [Grand Synthesis](IER-grand-synthesis.md) provides the connected explanation;
+Named full-corpus owners fix the technical meanings used here. Grand Synthesis (*IER-grand-synthesis*) provides the connected explanation;
 [Theory](IER-theory.md) supplies foundational integration; this article states the premises needed for its own explanation.
 
 This article compresses the accepted account and introduces no independent definition, threshold or mechanism. The [Specification](IER-specification.md) retains normative priority. The [Theory](IER-theory.md) integrates the physical relations with the defeasible abductive experiential identity proposal; an overview cannot turn that proposal into a deduction.
@@ -113,10 +113,10 @@ These examples preserve the earlier layered intuition without claiming a complet
 ## Differentiated Activity and Descriptive Adequacy
 
 A continuation model can retain available successors while omitting differences
-in actual timing, rates, pathways, and material interaction. [Qualia](IER-qualia.md)
+in actual timing, rates, pathways, and material interaction. Qualia (*IER-qualia*)
 locates character in that actual differentiated constitutive activity.
-[Relational Aspects](IER-relational-aspects.md) supplies physically justified
-interaction families; [Diachronic Participation](IER-diachronic-participation.md)
+Relational Aspects (*IER-relational-aspects*) supplies physically justified
+interaction families; Diachronic Participation (*IER-diachronic-participation*)
 traces contribution, bearing, and uptake without a later act that makes activity
 felt. Adding a channel label does not restore distinctions a model omits.
 Neither coarse equivalence nor successful physical discrimination alone

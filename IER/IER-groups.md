@@ -15,7 +15,7 @@ ier:
   category: relational_regimes
   status: canonical
   filename: IER-groups.md
-  version: 10.11.6
+  version: 10.12.7
   requires:
     hard:
     - IER-specification
@@ -36,7 +36,7 @@ ier:
 
 ## Coordination and the Burden of Collective Attribution
 
-**Informational Experiential Realism (IER v10.11.6)**\
+**Informational Experiential Realism (IER v10.12.7)**\
 *T2 · Case · Non-Normative · Canon-Constrained*
 
 ## Status, Scope, and Authority
@@ -65,7 +65,7 @@ If a relevant restriction can actually be localized, deferred or externally reso
 
 Shared symbols, goals and recurring activity can support a representation of “us.” Each participant can reproduce that organization while bearing their own current constraint. A shared description establishes neither a shared point of view nor transferable first-person occupancy.
 
-An independently qualifying collective architecture is not excluded by scale or a group label. It would need a separately justified inseparable support problem, owned burden, constitutive membership and full stage continuity. Participants' own qualification does not automatically establish or refute qualification of the larger candidate. Nested physical operation remains possible under independent typing.
+An independently qualifying collective architecture is not excluded by scale or a group label. It would need a separately justified jointly organized continuation, owned burden, constitutive membership and full stage continuity. Participants' own qualification does not automatically establish or refute qualification of the larger candidate. Nested physical operation remains possible under independent typing.
 
 ## Parasocial and Celebrity Cases
 

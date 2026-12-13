@@ -36,14 +36,14 @@ ier:
     guardrails:
     - IER-canon
     - IER-nonentailment
-  version: 10.12.6
+  version: 10.12.7
 ---
 
 # Intrinsic Closure
 
 ## Present Organization and Concrete Physical Attribution
 
-**Informational Experiential Realism (IER v10.12.6)**\
+**Informational Experiential Realism (IER v10.12.7)**\
 *T2 · Structural Clarification · Non-Normative · Canon-Constrained*
 
 ## Reader Notice
@@ -52,22 +52,14 @@ Present unity concerns the organization producing continuation. Successor-suppor
 
 ## Status, Scope, and Authority
 
-This canonical Tier-2 article fixes the structural meaning of intrinsic
-closure in terms of physically admissible continuation. It distinguishes the
-synchronic frontier condition from the diachronic relation through which a
-bounded operation continues across stages.
+This non-normative definition owner distinguishes present intrinsic closure
+from the diachronic relation through which a bounded operation continues.
+The Specification retains normative authority; ownership, participation,
+continuity and experiential identity retain their separate canonical conditions.
 
-It introduces:
-
-- no ontological primitive;
-- no probability, information measure, causal-strength measure, or threshold;
-- no empirical consciousness diagnostic;
-- no rule that infers a UEF from integration, coupling, or complexity; and
-- no replacement for the canonical owners of ownership, participation,
-  continuity, or experiential identity.
-
-The IER Specification retains normative authority. This article is a formal
-and explanatory definition owner within those constraints.
+The account introduces no ontological primitive, probability, information or
+causal-strength measure, threshold or empirical consciousness diagnostic.
+Integration, coupling and complexity alone supply no rule for inferring a UEF.
 
 ## Synchronic Closure
 
@@ -81,7 +73,9 @@ requires; a UEF's boundary is the constitutive extent of its operation, not a
 spatial enclosure. A concrete attribution must justify which activities instantiate
 that relation, distinguish joint resolution from interacting organizations, and
 establish how activity maintains constitutive organization while changing its
-continuation conditions. Neither causal coupling nor organizational maintenance
+continuation conditions.
+
+Neither causal coupling nor organizational maintenance
 alone establishes a UEF. These are requirements on physical application of the
 supplied account, not an additional mechanism left to complete the theory.
 
@@ -89,16 +83,13 @@ Candidate scope, physical variables, grain, interval, operative restriction and 
 
 The physical formulation must not presuppose an experiential subject or numerical token continuity. The Specification retains its further UEF requirements, including generation and maintenance of constraint. Self-updating conditions alone do not discharge them.
 
-The following support comparisons retain their mathematical meaning. They are not a replacement closure test. For a physically interpreted relation $R$ at a fixed frontier:
-
-$$ A(s)=\{s'\in S\mid(s,s')\in R\}. $$
-
-The supplied physical account does not promise a future unity diagnostic.
-Unity follows under the identity proposal, which is not diagnosable; calling
-an operation one organization is already a unity claim. Specified production,
-access, compatibility, interface and maintenance relations can be investigated
-without converting their conjunction into a separately certified unity verdict.
-The full Specification conditions and the physical questions they pose remain.
+Calling a candidate one organization does not establish the full physical
+qualification. Production, access, compatibility, interface and maintenance
+relations can supply relevant evidence, but each finding must be justified at
+the same candidate scope and assessed with the remaining UEF conditions. If
+that full qualification is established, experiential unity follows under the
+identity proposal. The physical findings do not independently prove the proposal
+or transfer first-person occupancy. No additional unity event is required.
 
 ## Organizational Relations and Intrinsic Realization
 
@@ -107,7 +98,9 @@ closure. Game of Life is proposed to instantiate participation, changing
 boundaries and successor production without thereby establishing the
 intrinsic conditions of a UEF. The proposed general membership relation and
 its derivation or specialization remain research questions, as discussed in
-[Processes](IER-processes.md#general-organizational-membership). The owned
+[Processes](IER-processes.md#general-organizational-membership).
+
+The owned
 constitutive-membership relation is already stated in
 [Processes](IER-processes.md#the-full-membership-relation): contribution,
 global bearing, joint resolution, diachronic uptake, and common physical
@@ -127,7 +120,85 @@ Direction of travel and changing screen shape are likewise not measurements
 of canonical bias or curvature without a justified mapping. The remaining
 Specification and full continuity conditions retain their separate force.
 
+## Ownership After Synchronic Closure
+
+Ownership asks where a restriction is non-externalizably borne and resolved. This is distinct from the present-organization question and cannot be derived from product or non-product successor support.
+
+External matter, energy, forcing, perturbation and support need not defeat a candidate organization or become constitutive members. Conversely, reciprocal influence and indispensable support do not establish membership. A responsive interface reproducing removed dynamics is not automatically independent resolution. The full membership relation specifies the constitutive distinction; concrete applications must establish it without assuming the operation they are meant to identify.
+
+## Diachronic Closure
+
+Diachronic closure asks whether independently individuated stages belong to
+one continuing operation. It is not another pointwise factorization test.
+
+The stage-indexed relation $\mathrm{Adj}_{\mathrm{dia}}(a,b)$ requires all of the following:
+
+1. continuous closure through the transition;
+2. operational production of the later organization by the earlier
+   operation;
+3. typed consequence inheritance through the realized transition history;
+4. operation-mediated recruitment, release, turnover, or boundary change;
+   and
+5. unique one-to-one continuation in both successor and predecessor
+   directions.
+
+No clause is independently sufficient. The stages must be fixed without assuming
+experiential attribution or the desired persistence verdict. Memory, report and
+resemblance alone do not establish the physical relation; independently justified
+connections to its conditions can contribute evidence.
+
+Closure under consequence names the explanatory unity of this production and
+inheritance. It is not a further kind of closure or a second continuity
+pipeline.
+
+Joint continuation is not yet continued identity.
+
+## Ordinary Succession and Inherited Change
+
+Operational succession does not require a fresh collapse at every adjacent
+pair. A continuing operation may realize a lawful successor while preserving
+the membership of $A(s)$, even as margins, costs, fragility, or directional
+organization change.
+
+When collapse occurs, strict reachability contraction, welding, propagation,
+sedimentation, and re-entry retain their distinct conditions. Previously
+generated history-bearing deformation may remain effective during later
+ordinary succession without being freshly collapsed, welded, propagated,
+sedimented, or re-entered at every step.
+
+This distinction prevents diachronic closure from being reduced either to a
+series of atomic collapses or to generic causal continuity.
+
+## Non-Triviality
+
+Several structures can resemble diachronic closure without satisfying it:
+
+- an orbit supplies lawful succession but not necessarily owned closure or
+  typed irreversible inheritance;
+- a feedback controller supplies recurrence and history-sensitive response
+  while arbitration or resolution may remain external;
+- a buffer or checkpoint can preserve a record without preserving the token
+  operation across a gap;
+- a copied state can resemble an earlier state without inheriting its
+  operation; and
+- an externally installed successor can be causally prepared without being
+  produced by the earlier operation.
+
+Reconstruction after a failure of $\mathrm{Adj}_{\mathrm{dia}}$ begins a new token if a qualifying
+operation exists. Matching structure, matter, function, memory, or behavior
+does not bridge the failed adjacency.
+
+## Relation to a Unified Experiential Field
+
+Present organization is part of the intended physical account of a UEF, whose complete qualification still requires the Specification, ownership, constitutive membership, continuity and the identity proposal. Concrete application of the stated relations requires independent evidence; no abstract controller, chemical example, organism or artificial system is certified by this formulation.
+
+Self-updating activity does not imply self-sustenance, saturation, non-externalizable bearing, numerical persistence or experience. The identity proposal is not a deduction from either a support equation or generic feedback.
+
 ## Partitions and Common-Fibre Projections
+
+The following support comparisons retain their mathematical meaning. They are not a replacement closure test. For a physically interpreted relation $R$ at a fixed frontier:
+
+$$ A(s)=\{s'\in S\mid(s,s')\in R\}. $$
 
 For a physically meaningful partition
 
@@ -196,7 +267,7 @@ simply deletes an abstract pair. An investigation must justify the physical
 availability and unavailability of the combinations under its lawful relation
 and interventions. No probability weights or frequency estimates enter the
 comparison. The example is the same bounded distinction illustrated in
-*IER-coherence*, [Appendix A](IER-coherence.md#appendix-a---factorization-examples); it proves non-factorization only across the stated
+*IER-coherence*, Appendix A; it proves non-factorization only across the stated
 partition. It establishes no present-unity or membership verdict.
 
 ## Non-Factorizable Reachability
@@ -254,77 +325,6 @@ The formulation of present organization alone also does not establish:
 
 Repeating local dependence findings does not supply the required physical organization, successor production, typed inheritance or numerical identity.
 
-## Ownership After Synchronic Closure
-
-Ownership asks where a restriction is non-externalizably borne and resolved. This is distinct from the present-organization question and cannot be derived from product or non-product successor support.
-
-External matter, energy, forcing, perturbation and support need not defeat a candidate organization or become constitutive members. Conversely, reciprocal influence and indispensable support do not establish membership. A responsive interface reproducing removed dynamics is not automatically independent resolution. The full membership relation specifies the constitutive distinction; concrete applications must establish it without assuming the operation they are meant to identify.
-
-## Diachronic Closure
-
-Diachronic closure asks whether independently individuated stages belong to
-one continuing operation. It is not another pointwise factorization test.
-
-The stage-indexed relation `Adj_dia(a,b)` requires all of the following:
-
-1. continuous closure through the transition;
-2. operational production of the later organization by the earlier
-   operation;
-3. typed consequence inheritance through the realized transition history;
-4. operation-mediated recruitment, release, turnover, or boundary change;
-   and
-5. unique one-to-one continuation in both successor and predecessor
-   directions.
-
-No clause is independently sufficient. The stages must be fixed without using
-memory, report, resemblance, experiential attribution, or the desired
-persistence verdict.
-
-Closure under consequence names the explanatory unity of this production and
-inheritance. It is not a further kind of closure or a second continuity
-pipeline.
-
-## Ordinary Succession and Inherited Change
-
-Operational succession does not require a fresh collapse at every adjacent
-pair. A continuing operation may realize a lawful successor while preserving
-the membership of $A(s)$, even as margins, costs, fragility, or directional
-organization change.
-
-When collapse occurs, strict reachability contraction, welding, propagation,
-sedimentation, and re-entry retain their distinct conditions. Previously
-generated history-bearing deformation may remain effective during later
-ordinary succession without being freshly collapsed, welded, propagated,
-sedimented, or re-entered at every step.
-
-This distinction prevents diachronic closure from being reduced either to a
-series of atomic collapses or to generic causal continuity.
-
-## Non-Triviality
-
-Several structures can resemble diachronic closure without satisfying it:
-
-- an orbit supplies lawful succession but not necessarily owned closure or
-  typed irreversible inheritance;
-- a feedback controller supplies recurrence and history-sensitive response
-  while arbitration or resolution may remain external;
-- a buffer or checkpoint can preserve a record without preserving the token
-  operation across a gap;
-- a copied state can resemble an earlier state without inheriting its
-  operation; and
-- an externally installed successor can be causally prepared without being
-  produced by the earlier operation.
-
-Reconstruction after a failure of `Adj_dia` begins a new token if a qualifying
-operation exists. Matching structure, matter, function, memory, or behavior
-does not bridge the failed adjacency.
-
-## Relation to a Unified Experiential Field
-
-Present organization is part of the intended physical account of a UEF, whose complete qualification still requires the Specification, ownership, constitutive membership, continuity and the identity proposal. Concrete application of the stated relations requires independent evidence; no abstract controller, chemical example, organism or artificial system is certified by this formulation.
-
-Self-updating activity does not imply self-sustenance, saturation, non-externalizable bearing, numerical persistence or experience. The identity proposal is not a deduction from either a support equation or generic feedback.
-
 ## Summary
 
 Present unity consists in one self-updating organization whose constituent activities jointly transform the conditions of their own continuation.
@@ -335,12 +335,10 @@ requires; a UEF's boundary is the constitutive extent of its operation, not a
 spatial enclosure. A concrete attribution must justify which activities instantiate
 that relation, distinguish joint resolution from interacting organizations, and
 establish how activity maintains constitutive organization while changing its
-continuation conditions. Neither causal coupling nor organizational maintenance
+continuation conditions.
+
+Neither causal coupling nor organizational maintenance
 alone establishes a UEF. These are requirements on physical application of the
 supplied account, not an additional mechanism left to complete the theory.
 
 Same-fibre support mathematics is retained as support mathematics, with no necessary or sufficient unity verdict. Diachronic closure separately concerns production and inheritance under the full continuity relation. Closure under consequence synthesizes those relations; it does not complete their missing physical individuation.
-
-## Intermission - Structural Fact
-
-Joint continuation is not yet continued identity.

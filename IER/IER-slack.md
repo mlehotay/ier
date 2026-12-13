@@ -33,45 +33,29 @@ ier:
     - IER-canon
     - IER-nonentailment
     - IER-diagnostics
-  version: 10.12.4
+  version: 10.12.7
 ---
 
 # Slack
 
 ## Why Informational Slack Structurally Precludes Experience
 
-**Informational Experiential Realism (IER v10.12.4)**\
+**Informational Experiential Realism (IER v10.12.7)**\
 *T1 · Foundational Clarification · Non-Normative · Canon-Constrained*
 
 ## Status, Scope, and Authority
 
+This non-normative article derives the slack exclusion within the Specification's
+commitments. It introduces no primitive, criterion, threshold, diagnostic,
+epistemic access claim, ethical rule or permission. The Specification prevails
+in any conflict; canonical definition owners retain their structural scope.
 
-*Derived Structural Argument - Non-Normative*
-
-
-This document is non-normative.
-
-It:
-
-* introduces no new primitives
-* introduces no criteria, thresholds, or diagnostics
-* introduces no epistemic access claims
-* introduces no ethical rules or permissions
-
-The Specification retains normative authority. Canonical definition owners retain their respective structural scope.
-
-If any statement in this document conflicts with the Specification,
-the Specification takes precedence and the conflicting statement is void.
-
-All informational language is used strictly as descriptive shorthand for:
-
-> physically instantiated state distinctions that modulate a system’s own future dynamics under intrinsic constraint,
-> as defined in [Physical Information](IER-specification.md#physical-information-derived).
-
-No informational, semantic, representational, or agentive primitives are introduced.
-
-Nothing here supplies phenomenal certification or an empirical attribution oracle. Independently justified physical inquiry remains possible.
-
+Informational language describes physically instantiated state distinctions that
+modulate a system's own future dynamics under intrinsic constraint, as defined
+in [Physical Information](IER-specification.md#physical-information-derived).
+It adds no informational, semantic, representational or agentive primitive.
+The argument supplies neither phenomenal certification nor an empirical
+attribution oracle; independently justified physical inquiry remains possible.
 
 ## Scope of This Document
 
@@ -104,7 +88,6 @@ This follows without appeal to:
 * empirical thresholds
 
 The argument is organizational, not empirical.
-
 
 ## Relational Accommodation and Informational Slack
 
@@ -144,7 +127,7 @@ Unified Experiential Field (UEF).
 
 A qualifying UEF operation must be independently physically individuated. Present unity targets a joint self-updating organization, whose concrete physical instantiation requires independent justification. Support factorization alone supplies neither disunity nor a pathway of independent resolution; non-product support supplies neither unity nor ownership or experience.
 
-Ownership asks where the relevant restriction is non-externalizably borne. Constitutive membership requires contribution, global bearing, joint resolution, diachronic uptake, and common physical typing together. Temporal identity requires all five `Adj_dia` clauses: continuous owned closure, operational successor production, typed consequence inheritance, operation-mediated change, and unique successor and predecessor.
+Ownership asks where the relevant restriction is non-externalizably borne. Constitutive membership requires contribution, global bearing, joint resolution, diachronic uptake, and common physical typing together. Temporal identity requires all five $\mathrm{Adj}_{\mathrm{dia}}$ clauses: continuous owned closure, operational successor production, typed consequence inheritance, operation-mediated change, and unique successor and predecessor.
 
 Under IER's identity proposal, the qualifying token operation is the total experience-as-process and subject. Ordinary succession need not narrow reachability or contain a fresh collapse. Foreclosure, when sustainment fails, remains a distinct event.
 
@@ -154,7 +137,6 @@ If any required relation fails for the stated candidate, it does not operate
 as that UEF. This excludes experience at the tested operation and scope under
 the identity proposal; it does not exclude another independently qualifying
 operation in the same physical system.
-
 
 ## Informational Slack (Structural Characterization)
 
@@ -176,7 +158,6 @@ Slack is scoped to pre-UEF local resolution under an independently stated candid
 Slack is defined without reference to experience.
 It concerns physically available resolution of the stated burden; it does not
 require a new foreclosure event or follow from support factorization alone.
-
 
 ## Multiplicity Is Not Slack
 
@@ -224,6 +205,7 @@ not complete the burden while preserving the qualifying operation.
 IER contains no second “resolution topology.”
 All predicates operate over a single admissibility structure.
 
+Several continuations can remain reachable without independently resolving the same burden.
 
 ## Localization Implies No Globally Binding Present
 
@@ -248,7 +230,6 @@ But a Unified Experiential Field requires:
 Therefore:
 
 > If the relevant burden is independently localizable within the tested candidate, that candidate does not qualify as a UEF at that scope. A proper operation elsewhere or at another scale is not thereby excluded.
-
 
 ## Deferral Implies No Internally Borne Inevitability
 
@@ -279,7 +260,6 @@ Therefore:
 
 > If the relevant burden is indefinitely deferrable through an independence-preserving pathway, the stated candidate cannot qualify as a UEF for that restriction, scope, and interval.
 
-
 ## External Resolution Implies No Intrinsic Constraint
 
 If constraint can be externally resolved, then:
@@ -302,7 +282,6 @@ that case the receiving operation still has to bear and resolve it.
 Therefore:
 
 > If the relevant burden is externally resolvable while independence is preserved, the proposed ownership scope fails for that burden. This does not exclude another independently qualifying scope.
-
 
 ## Slack Guarantees Identity Failure
 
@@ -333,7 +312,6 @@ This does not exclude a proper subsystem or overlapping operation that independe
 This is not probabilistic.
 It is structural incompatibility.
 
-
 ## Slack vs. Buffering Capacity (Clarification)
 
 This document uses informational slack in the criterial sense fixed by the Specification.
@@ -351,7 +329,6 @@ clause fails, that separate failure governs the token verdict.
 No law of salience, agency loss, valence, fatigue or recovery follows merely
 from calling the margin buffering capacity. Canonical collapse retains its
 foreclosure meaning rather than naming an unspecified loss of control.
-
 
 ## No Gradients, No Borderline Cases
 
@@ -373,7 +350,6 @@ If it does not, that candidate does not instantiate experience under the
 identity proposal at the tested scope. Satisfaction of this necessary
 condition alone does not establish the remaining qualifying relations.
 
-
 ## Observable Comparisons and Attribution
 
 A selected output or description interface can omit the physical distinctions that decide slack, closure, or ownership. Equal outputs at that interface do not establish equal complete physical organization or experiential status.
@@ -394,7 +370,6 @@ This document:
 No new commitments are introduced.
 Existing commitments are made structurally unavoidable.
 
-
 ## Summary
 
 Under Informational Experiential Realism:
@@ -409,15 +384,10 @@ Multiplicity without slack remains compatible with intrinsic constraint, includi
 > Experience is not guaranteed by complexity, intelligence, or integration.
 > It requires an unusually strict organizational condition.
 
-
 ### Navigational Note
 
 For related arguments and consequences, see:
 
-* *IER-diagnostics* - why experience cannot be detected or certified
+* *IER-diagnostics* - physical attribution, selected-observable limits, and structural privacy
 * *IER-contrast* - why slack-admitting frameworks are incompatible with IER
 * *IER-saturation* - concrete intuition for *how* informational slack disappears
-
-## Intermission - Structural Fact
-
-Several continuations can remain reachable without independently resolving the same burden.

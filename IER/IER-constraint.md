@@ -15,7 +15,7 @@ ier:
   category: foundations
   status: canonical
   filename: IER-constraint.md
-  version: 10.12.4
+  version: 10.12.7
   provides: []
   requires:
     hard:
@@ -39,74 +39,43 @@ ier:
 
 ## Constraint as Lawful Restriction on Admissible Continuation
 
-**Informational Experiential Realism (IER v10.12.4)**\
+**Informational Experiential Realism (IER v10.12.7)**\
 *T1 · Foundational Clarification · Canon-Constrained · Non-Normative*
 
 ## Status, Scope, and Authority
 
-
-This document is explanatory and non-normative.
-
-It:
-
-* introduces no new ontological primitives
-* does not redefine intrinsic constraint
-* introduces no probabilistic or informational measures
-* introduces no causal or teleological mechanisms
-* establishes no criteria, thresholds, or diagnostics
-
-The *IER-specification* and the Tier-1 foundation layer retain ontological and structural authority.
-
-This document is foundation-level but does not override the specification.
-
-If any statement here conflicts with the specification, the specification prevails.
+This foundation-level explanation is non-normative. It introduces no ontological
+primitive, probabilistic or informational measure, causal or teleological
+mechanism, criterion, threshold or diagnostic, and does not redefine intrinsic
+constraint. The Specification and Tier-1 foundations retain ontological and
+structural authority; the Specification prevails in any conflict.
 
 ## Orientation
 
-In many scientific and philosophical traditions the word *constraint* is interpreted as:
+Constraint describes lawful restriction without selecting a successor. It
+determines which transitions between configurations are physically admissible,
+not which admissible transition occurs. All frontier dynamics occur within
+that structure of possible continuation.
 
-* a force that pushes systems
-* a rule that selects outcomes
-* an informational limitation
-* a control mechanism
-* an optimization pressure
-
-These interpretations are incompatible with Informational Experiential Realism.
-
-IER uses the term constraint in a strictly structural sense.
-
-Constraint does not:
-
-* act
-* push
-* evaluate
-* choose
-* select among alternatives.
-
-Constraint only determines which transitions between configurations are physically admissible.
-
-Constraint therefore defines the structure of possible continuation.
-
-All frontier dynamics occur within that structure.
+A force that pushes, a rule selecting outcomes, informational limitation,
+control mechanism or optimization pressure is not constraint in IER's sense.
+Constraint does not act, push, evaluate or choose.
 
 ### Structural Clarifications
 
-Within this document, two derived properties of constraint are used:
+* *Slack* is independence-preserving absorption, localization, deferral or
+  external resolution in the pre-UEF domain.
+* *Saturation* is exhaustion of those pathways, not fewer reachable futures.
 
-* *Slack* refers to independence-preserving absorption, localization, deferral, or external resolution in the pre-UEF domain.
-* *Saturation* refers to exhaustion of those pathways, not reduction in the number of reachable futures.
+Neither multiplicity nor saturation establishes a UEF. Ownership, bilateral
+constitutive membership, continuity and the identity proposal retain their
+separate roles. Slack and saturation add no primitive; they describe admissible
+transition structure.
 
-Neither multiplicity nor saturation establishes a UEF. Ownership, bilateral constitutive membership, continuity, and the identity proposal retain their separate roles.
-
-These are not additional primitives. They are descriptive properties of admissible transition structure.
-
-Multiplicity of admissible futures does not imply probability, likelihood, or selection.
-It is a structural property only.
-
-Information is not treated as content, message, or representation.
-It is defined strictly as physically instantiated distinctions in admissible transition structure.
-
-Admissible futures are the set of physically possible continuations permitted by the system’s constraint structure. This multiplicity is structural only and does not imply probability, uncertainty, or selection.
+Information is physically instantiated distinctions in admissible transition
+structure, not content, message or representation. Admissible futures are the
+physically possible continuations permitted by that structure. Their
+multiplicity implies no probability, likelihood, uncertainty or selection.
 
 ## Constraint in the Dynamical Schema
 
@@ -289,45 +258,14 @@ Constraint therefore functions as a general structural description of lawful res
 
 ## Blocked Misinterpretations
 
-Within Informational Experiential Realism, constraint must not be interpreted as:
-
-* a force acting on a system
-* informational content
-* optimization pressure
-* a selector among alternatives
-* a rule evaluating outcomes
-* a computational program
-* a semantic restriction.
-
-Constraint introduces no agency, evaluation, or teleology.
-
-Constraint is lawful restriction on admissible continuation.
-
-Nothing more.
+Constraint is lawful restriction on admissible continuation. It is not a force,
+informational content, optimization pressure, selector, outcome-evaluating rule,
+computational program or semantic restriction. It introduces no agency,
+evaluation or teleology.
 
 ## Structural Summary
 
-Constraint is:
-
-* lawful
-* structural
-* non-agentive
-* non-informational
-* non-teleological.
-
-Constraint determines which continuations are physically admissible.
-
-Within the continuation structure defined by constraint:
-
-* intrinsic closure may arise
-* incompatibility may appear
-* exclusion may occur
-* collapse may irreversibly foreclose futures.
-
-Constraint itself performs none of these operations.
-
-Constraint defines the space of possible continuation within which frontier dynamics unfold.
-
-## Intermission - Structural Fact
-
-Constraint describes lawful restriction without selecting a successor.
+Constraint is lawful, structural, non-agentive, non-informational and
+non-teleological. It determines which continuations are physically admissible.
+Intrinsic closure, incompatibility, exclusion and irreversible foreclosure may
+occur within that structure; constraint itself performs none of those operations.
