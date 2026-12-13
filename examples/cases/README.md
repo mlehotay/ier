@@ -1,10 +1,11 @@
-# Everyday Cases
+# Worked Cases
 
-Worked interpretations of familiar activities and social encounters through
-Informational Experiential Realism (IER).
+Physical explanations and worked interpretations of familiar activities and
+social encounters, accompanying Informational Experiential Realism (IER).
 
 ## Choose a case
 
+- [Phosphorylation in a Beaker](phosphorylation.md): an illustrated introduction to ATP consumption, regeneration and endogenous resource loops; a conceptual example, not a tested laboratory protocol or UEF attribution.
 - [Playing Fetch](playing-fetch.md): how a forgiving activity can survive failures of its immediate task.
 - [Restaurant Underdetermination](restaurant-underdetermination.md): how one visible event can prompt different concerns and anticipated futures.
 - [Malicious Compliance With Reality](malicious-compliance.md): lawful physical activity and owned trajectory formation.

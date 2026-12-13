@@ -1,9 +1,10 @@
 # Examples
 
-Examples offer three ways into Informational Experiential Realism (IER):
+Examples offer several ways into Informational Experiential Realism (IER):
 
 - [Analogies](analogies/README.md): familiar physical systems illustrating qualitative differentiation, constraint, unity, and persistence.
 - [Everyday cases](cases/README.md): worked interpretations of play and social encounters, focusing on continuation and differing expectations.
+- [Phosphorylation in a Beaker](cases/phosphorylation.md): six diagrams explaining ATP consumption, regeneration and the distinction between endogenous resource loops and independent supply.
 - [Spinning Wheel](collections/spinning-wheel/README.md): mechanical coupling, productive differentiation and an explicitly speculative cosmic-tapestry companion.
 - [The Epistemic Kettle](collections/epistemic-kettle/README.md): behavioral evidence, intervention and rival explanations of an opaque temperature-control program.
 
