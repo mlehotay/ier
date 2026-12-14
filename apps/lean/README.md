@@ -25,6 +25,9 @@ and the generic `Stage` type carries no duration or temporal order.
 Vector pickup supplies toy predicates and qualification by stipulation. The
 slack example takes pathway predicates and theory implications as inputs. The
 kettle and Life examples compute results within explicitly defined finite models.
+The thermostat implements an exact-rational recurrence with bounded relation
+witnesses, a supplier impossibility result and native contact-event balance.
+Its full UEF qualification remains unresolved, rather than excluded.
 The [formalization plan](IER-lean-plan.md) describes future work beyond these
 examples; its proposed coverage is not current implementation.
 
@@ -62,6 +65,10 @@ transport and the Stapled Net.
 - [Epistemic Kettle](epistemic-kettle-explained.md): rival predictions,
   discriminating trials, and remaining observational equivalence, using
   [epistemic-kettle.lean](epistemic-kettle.lean).
+- [Thermostat](thermostat-explained.md): the v3 recurrence, switching, return,
+  supplier and wear witnesses, and event balance, using
+  [thermostat.lean](thermostat.lean). An optional
+  [comparison script](check_thermostat.py) checks 104 endpoints against Python.
 - [Explanation](IER-lean-explained.md): the definitions, four results, and their
   application limits.
 - [Formalization plan](IER-lean-plan.md): scope, implementation sequence,
@@ -83,14 +90,18 @@ The unity file includes four `#print axioms` commands for inspecting proof
 dependencies. Its physical membership and continuity predicates are parameters;
 applying the lemmas requires evidence for the stated premises.
 
-From the development repository root, `make check-lean` checks all four files
-and puts the unity import artifact in `build/lean/`.
+From the development repository root, `make check-lean` checks all five modules
+and puts the unity and thermostat import artifacts in `build/lean/`.
 Use `make check-lean LEAN=/path/to/lean` to select a toolchain explicitly.
 The standalone [Makefile](Makefile) also ships in the public export. From this
-directory, `make` (or `make check-lean`) checks all four files and writes
-`build/lean/IER-unity.olean`. Use `make clean-lean` to remove generated Lean
+directory, `make` (or `make check-lean`) checks all five modules and writes
+`build/lean/{IER-unity,thermostat}.olean`. Use `make clean-lean` to remove generated Lean
 artifacts, or `make LEAN=/path/to/lean` to choose a toolchain. The root Makefile
 includes this same implementation.
+
+For the thermostat alone, run `make check-thermostat` here. The optional
+`make check-thermostat-parity` also requires Python 3 and the sibling Machines
+project, and checks generated equalities against its pinned v3 engine.
 
 ## Slack formalization
 

@@ -355,6 +355,12 @@ not blind confirmation, independent personnel review or physical experiments.
 
 ## UEF correspondence and remaining qualification
 
+The [Lean model](../../lean/thermostat-explained.md) translates this recurrence
+and checks bounded return, joint-guard, supplier and wear results, plus general
+native contact-event balance. Its 104 endpoint comparisons agree with the pinned
+Python engine. This is not a formalization of the complete R1–R6 experiment set
+or a proof of the qualification obligations below.
+
 The positive evidence concerns activity producing and changing its continuation
 conditions. The [Specification](../../../IER/IER-specification.md#unified-experiential-field-uef),
 [Intrinsic Closure](../../../IER/IER-intrinsic-closure.md),

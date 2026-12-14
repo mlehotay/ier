@@ -78,6 +78,15 @@ implemented coverage.
 | Track canonical claim coverage | Registry inputs and a proposed record format are identified below | No claim-to-declaration coverage table or full-core audit is implemented |
 
 The present code is the Hello Lean relational skeleton described in the README.
+The [thermostat module](thermostat-explained.md), added on 13 December,
+implements the exact v3 rational recurrence, bounded return/compatibility/wear
+witnesses, a declared supplier-contract obstruction and general finite native
+contact-event balance. It includes 90 oracle checks and an optional 104-endpoint
+comparison against the pinned Python source. It does not formalize every R1–R6
+experiment, define physical membership/ownership or settle thermostat UEF
+qualification. The general physical-framework and theory-coverage work above
+remains open.
+
 It is not the completed six-layer formalization. Rab and Stapled Net remain
 proposed applications, not checked Lean models.
 
