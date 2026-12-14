@@ -1,5 +1,5 @@
 # Requires: python3, node, repository-root Make targets; Graphviz dot for regeneration
-# Provides: combined machine checks; thermostat relations and replayable evidence; research regeneration
+# Provides: combined machine checks; thermostat relations and replayable evidence; research regeneration; clean
 # Writes: photodiode/data/results.json; thermostat/{data,figures,explorers}/*; OUTPUT_DIR/* (research-relations only)
 PYTHON ?= python3
 
@@ -22,3 +22,8 @@ verify-relations:
 
 thermostat-research:
 	$(MAKE) -C thermostat rebuild
+
+.PHONY: clean
+clean:
+	$(MAKE) -C thermostat clean
+	$(MAKE) -C photodiode clean

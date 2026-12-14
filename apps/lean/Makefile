@@ -1,5 +1,5 @@
 # Requires: Lean 4 command-line toolchain
-# Provides: check-lean, check-thermostat, check-thermostat-parity, clean-lean
+# Provides: check-lean, check-thermostat, check-thermostat-parity, clean, clean-lean
 # Writes: $(LEAN_BUILD_DIR)/{IER-unity,thermostat}.olean
 
 LEAN_SOURCE_DIR := $(abspath $(dir $(lastword $(MAKEFILE_LIST))))
@@ -21,6 +21,9 @@ check-thermostat: ## Check the exact thermostat recurrence and bounded relation 
 
 check-thermostat-parity: check-thermostat ## Compare Lean with the sibling Machines Python model
 	LEAN_PATH="$(abspath $(LEAN_BUILD_DIR))" python3 "$(LEAN_SOURCE_DIR)/check_thermostat.py" --lean "$(LEAN)"
+
+.PHONY: clean
+clean: clean-lean
 
 clean-lean: ## Remove generated Lean artifacts from build and example directories
 	@for dir in "$(LEAN_BUILD_DIR)" "$(LEAN_SOURCE_DIR)"; do \

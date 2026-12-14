@@ -1,5 +1,5 @@
 # Requires: python3, node; Graphviz dot for regenerating figures
-# Provides: current model/explorer checks, relation tests, generated datasets
+# Provides: current model/explorer checks, relation tests, generated datasets, clean
 # Writes: data/*, figures/{regulator,signatures,semaphores}/*, explorer reference JS; OUTPUT_DIR/*
 PYTHON ?= python3
 NODE ?= node
@@ -41,3 +41,9 @@ semaphore-data:
 
 archives-data:
 	$(MAKE) -C archives rebuild
+
+.PHONY: clean
+clean:
+	$(MAKE) -C archives clean
+	rm -rf data
+	find . -type d -name '__pycache__' -prune -exec rm -rf {} +
