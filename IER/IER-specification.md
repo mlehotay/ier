@@ -407,7 +407,7 @@ governance, or cross-scale process overlap.
 
 Lower- and higher-scale UEFs may coexist where each independently qualifies and
 their roles are coherent, as elaborated in
-[Multiscale UEFs](https://github.com/mlehotay/ier/blob/main/IER/IER-multiscale-uefs.md). Physical or
+*IER-multiscale-uefs*. Physical or
 process parthood does not entail phenomenal containment, shared first-person
 access, content inheritance, or subject fusion. No anatomical scale is
 privileged and no actual cellular or organism-level UEF is certified here.
@@ -581,7 +581,7 @@ violation, including:
 
 Nothing in this specification implies that the absence of experiential moral harm renders an action morally permissible, justified, or insignificant.
 
-[Harm](https://github.com/mlehotay/ier/blob/main/IER/IER-harm.md) provides non-normative analysis of the forms, mechanisms,
+*IER-harm* provides non-normative analysis of the forms, mechanisms,
 and examples of experiential moral harm.
 
 ### E4 - Responsibility Scales; Standing Does Not

@@ -549,12 +549,11 @@ none follows from the general research proposal. General
 participation alone does not establish global bearing, non-externalizable joint
 resolution, experience or full numerical continuity.
 
-The bounded [Life relation reference](../apps/game-of-life/research/relations.md)
-specifies access, joint compatibility, production, response aspects, changing
-input interfaces and recurrent generators. Those are typed model relations,
-not complete constitutive-membership certificates. A response aspect groups
-states by observations under a declared action policy; it is not by itself a
-physical component. A maintenance claim must additionally identify its bearer,
+The Life model distinguishes access, joint compatibility, production, response
+aspects, changing input interfaces and recurrent generators. Those are typed
+model relations, not complete constitutive-membership certificates. A response
+aspect groups states by observations under a declared action policy; it is not
+by itself a physical component. A maintenance claim must additionally identify its bearer,
 constraining action, relevant loss and actual renewal mechanism.
 
 Establishing a general organization does not establish all UEF conditions.

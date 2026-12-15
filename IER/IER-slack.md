@@ -318,7 +318,7 @@ This document uses informational slack in the criterial sense fixed by the Speci
 
 Separately, an already qualifying operation may have variable tolerance for a
 specified additional recruitment or physical variation. The
-[recruitment-margin interpretation](IER-spoons.md) concerns this tolerance,
+recruitment-margin interpretation in *IER-spoons* concerns this tolerance,
 not an independent pathway completing the same owned restriction.
 
 A changed margin alone does not establish onset, cessation, fractional
