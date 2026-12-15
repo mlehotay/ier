@@ -276,7 +276,7 @@ Suppose a model uses binary coordinates for two physical components. At one decl
 | $T$ | The four transitions are lawful under the baseline physical conditions. |
 | $R$ | Three remain reachable under the operative organization. |
 | $A(s)$ | Those three successors form one outgoing fibre at this frontier. |
-| Actual successor `01` | One supported transition occurs; occurrence alone is not foreclosure of the other two. |
+| Actual successor `01` | One transition occurs. This alone does not foreclose the others. |
 | Projected supports | Both are $\{0,1\}$; their product also contains the unavailable `11`. |
 
 The last row shows non-factorization across this specified cut. It does not establish a mathematical claim over an entire declared partition family, and neither result establishes present unity, ownership, constitutive membership, continuity, or experience. Projecting a global relation over several source configurations would mix their different outgoing fibres; the product comparison must remain conditioned on the same source frontier.
