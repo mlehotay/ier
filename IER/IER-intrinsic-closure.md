@@ -98,14 +98,14 @@ closure. Game of Life is proposed to instantiate participation, changing
 boundaries and successor production without thereby establishing the
 intrinsic conditions of a UEF. The proposed general membership relation and
 its derivation or specialization remain research questions, as discussed in
-[Processes](IER-processes.md#general-organizational-membership).
+*IER-processes*.
 
 The owned
 constitutive-membership relation is already stated in
-[Processes](IER-processes.md#the-full-membership-relation): contribution,
-global bearing, joint resolution, diachronic uptake, and common physical
-typing must hold together. Applying that supplied relation requires physical
-justification; it does not await completion of the more general proposal.
+*IER-processes*: contribution, global bearing, joint resolution, diachronic
+uptake, and common physical typing must hold together. Applying that supplied
+relation requires physical justification; it does not await completion of the
+more general proposal.
 
 The hypothesis is that GoL updates Shannon information without intrinsic
 informational tension. State distinctions are updated and successors produced,

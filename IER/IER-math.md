@@ -446,7 +446,7 @@ measurement or epistemic authority.
 
 Optional geometry, scalar encodings, graphs, finite matrices, locally typed
 operators and representational forms are described in *IER-math-addons* and
-their owning articles. Mathematical elementaryness does not make an application
+their owning articles. Mathematical elementariness does not make an application
 encoding a basic definition. No advanced mathematical theory is required by
 this register; bounded external comparisons retain their stated scopes.
 

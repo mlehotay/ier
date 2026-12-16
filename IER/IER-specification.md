@@ -381,12 +381,12 @@ Experience exists only within a bounded regime of coherent intrinsic constraint.
 ### Principle 4 - Temporal Continuity
 
 Experiential continuity requires ongoing produced and inherited operation
-under shared intrinsic constraint. [Continuity](IER-continuity.md) elaborates
-the joint requirements of
-continuous owned closure, operational successor production, typed consequence
-inheritance, operation-mediated change, and unique two-sided continuation.
-An embodied system or retained capacity can persist after an experiential
-token ends; later re-instantiation does not restore that numerical identity.
+under shared intrinsic constraint. *IER-continuity* elaborates the joint
+requirements of continuous owned closure, operational successor production,
+typed consequence inheritance, operation-mediated change, and unique two-sided
+continuation. An embodied system or retained capacity can persist after an
+experiential token ends; later re-instantiation does not restore that numerical
+identity.
 
 ### Principle 5 - Categorical Onset
 

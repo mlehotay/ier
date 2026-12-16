@@ -52,10 +52,10 @@ in any conflict; canonical definition owners retain their structural scope.
 
 Informational language describes physically instantiated state distinctions that
 modulate a system's own future dynamics under intrinsic constraint, as defined
-in [Physical Information](IER-specification.md#physical-information-derived).
-It adds no informational, semantic, representational or agentive primitive.
-The argument supplies neither phenomenal certification nor an empirical
-attribution oracle; independently justified physical inquiry remains possible.
+in *IER-physical-information*. It adds no informational, semantic,
+representational or agentive primitive. The argument supplies neither
+phenomenal certification nor an empirical attribution oracle; independently
+justified physical inquiry remains possible.
 
 ## Scope of This Document
 

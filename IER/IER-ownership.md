@@ -224,7 +224,7 @@ in the UEF sense. The proposed organizational relation investigated through
 Game of Life concerns production of participating roles and their contribution
 to later organization. Its intrinsically constrained form must additionally
 establish where the relevant restriction is internally borne and resolved.
-The [general membership discussion](IER-processes.md#general-organizational-membership)
+The general membership discussion in *IER-processes*
 does not silently replace the full five-clause relation.
 
 The proposed non-experiential reading is that GoL's Shannon state distinctions

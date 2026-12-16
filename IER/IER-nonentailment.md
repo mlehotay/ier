@@ -231,8 +231,8 @@ However, the existence of experience does not entail:
 - moral ranking by probability
 - permission to downgrade others under uncertainty
 
-Ethical commitments are fixed by the Specification, including
-[Principle 13](IER-specification.md#principle-13---precaution-under-experiential-uncertainty), and elaborated in Ethics. Categorical
+Ethical commitments are fixed by *IER-specification*, including Principle 13,
+and elaborated in Ethics. Categorical
 standing does not entail absolute preservation of every possible UEF.
 Termination is not identical with suffering; harm, duration, necessity,
 conflict, and uncertainty require separate assessment. Precaution applies to

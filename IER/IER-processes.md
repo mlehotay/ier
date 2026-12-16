@@ -537,7 +537,7 @@ challenge rules that equate common execution or all causal influence with
 membership. The participant domain must follow from the relation rather than
 being fixed by the desired pattern identity.
 
-The [full membership relation](IER-processes.md#the-full-membership-relation) concerns an owned,
+The full membership relation in *IER-processes* concerns an owned,
 intrinsically constrained operation. It is not asserted that GoL satisfies those clauses
 while lacking intrinsic constraint. What remains prospective is a derivation
 of that supplied owned relation as a specialization of a justified general

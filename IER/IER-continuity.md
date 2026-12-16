@@ -347,7 +347,7 @@ continuous owned closure, physically effective irreversible inheritance or
 unique two-sided qualifying continuation. Recruitment and boundary migration
 in the general account also require reconciliation with the full membership
 relation. These model questions do not weaken any clause of the
-[full stage relation](IER-continuity.md#physical-stage-continuity), $\mathrm{Adj}_{\mathrm{dia}}$.
+full stage relation in *IER-continuity*, $\mathrm{Adj}_{\mathrm{dia}}$.
 A pause in simulation is likewise not, by itself, a verdict about cessation
 of a physical experiential operation or the qualification of its host.
 
