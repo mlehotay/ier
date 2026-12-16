@@ -1,9 +1,9 @@
 ---
 ier:
   aligned_with:
-  - certification: 10.12.6-core-theory
-    reviewed_on: '2026-12-10'
-    review: e2fe1cb0d69030fd6e82f64dc5db7eccb36445ad:traceability/reviews/core-theory-10.12.6-current-annotations.md#member-participation
+  - certification: 10.12.7-core-theory
+    reviewed_on: '2026-12-16'
+    review: 92ba8fa7bb669fa76f3343c1a9f7b35445aa827a:traceability/reviews/core-theory-10.12.7-current-annotations.md#member-participation
   - certification: 10.12.5-public-repo-canon
     reviewed_on: '2026-12-05'
     review: df9aa54a1eee461a81844ea3f22746886d4e76bc:traceability/reviews/public-repo-canon-10.12.5-current-annotations.md#member-42
@@ -165,10 +165,10 @@ organization. This connection does not identify participation with diachronic
 uptake, all five membership clauses, or subject continuity. A channel can
 remain available while its actual recruitment changes.
 
-`IER-diachronic-participation.md` develops this
+*IER-diachronic-participation* develops this
 connection as an explanation of actual differentiated continuation under
 identity. Uptake is within the operation, rather than a later conversion into
-feeling. `IER-dynamic-slack.md` explains how changed accommodation
+feeling. *IER-dynamic-slack* explains how changed accommodation
 can alter recruitment or, where the full relation changes, constitutive scope.
 Weak recruitment is not release; independent resolution of the same owned
 restriction has different consequences from accommodation of another variation.

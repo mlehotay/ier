@@ -1,9 +1,9 @@
 ---
 ier:
   aligned_with:
-  - certification: 10.12.6-core-theory
-    reviewed_on: '2026-12-10'
-    review: e2fe1cb0d69030fd6e82f64dc5db7eccb36445ad:traceability/reviews/core-theory-10.12.6-current-annotations.md#member-math
+  - certification: 10.12.7-core-theory
+    reviewed_on: '2026-12-16'
+    review: 92ba8fa7bb669fa76f3343c1a9f7b35445aa827a:traceability/reviews/core-theory-10.12.7-current-annotations.md#member-math
   - certification: 10.12.5-public-repo-canon
     reviewed_on: '2026-12-05'
     review: df9aa54a1eee461a81844ea3f22746886d4e76bc:traceability/reviews/public-repo-canon-10.12.5-current-annotations.md#member-35
@@ -381,12 +381,12 @@ The earlier identification with all-partitions successor-support non-factorizati
 
 The orders are produced by progressive enrichment of relational structure over the same configuration set.
 
-```
-configuration  : specify S
-flow           : introduce T
-constraint     : restrict R as a subset of T
-coherence      : impose global intrinsic constraint
-```
+| Order | Structural commitment |
+| --- | --- |
+| Configuration | Specify the configuration set $S$. |
+| Flow | Introduce the transition relation $T$. |
+| Constraint | Restrict $T$ to the subset $R$. |
+| Coherence | Impose global intrinsic constraint. |
 
 The increase in order represents greater structural commitment, not temporal differentiation.
 

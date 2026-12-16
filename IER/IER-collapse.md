@@ -1,9 +1,9 @@
 ---
 ier:
   aligned_with:
-  - certification: 10.12.6-core-theory
-    reviewed_on: '2026-12-10'
-    review: e2fe1cb0d69030fd6e82f64dc5db7eccb36445ad:traceability/reviews/core-theory-10.12.6-current-annotations.md#member-collapse
+  - certification: 10.12.7-core-theory
+    reviewed_on: '2026-12-16'
+    review: 92ba8fa7bb669fa76f3343c1a9f7b35445aa827a:traceability/reviews/core-theory-10.12.7-current-annotations.md#member-collapse
   - certification: 10.12.5-public-repo-canon
     reviewed_on: '2026-12-05'
     review: df9aa54a1eee461a81844ea3f22746886d4e76bc:traceability/reviews/public-repo-canon-10.12.5-current-annotations.md#member-9
@@ -138,48 +138,14 @@ It occurs only where admissible futures remain structurally open and must be bor
 
 ## Collapse in the Resolution Pipeline
 
-Collapse is one stage in the canonical pipeline:
+Collapse is one stage in the canonical pipeline:\
+[![Reproduction, then participation, binding, soft bonding, curvature, collapse, welding, propagation, and sedimentation.](../figures/theory/collapse-resolution-pipeline.svg){width=184px}]{.flow-diagram}
 
-```
-reproduction
--> participation
--> binding
--> soft bonding
--> curvature
--> collapse
--> welding
--> propagation
--> sedimentation
-```
-
-The local ordering around collapse is:
-
-```
-binding
--> soft bonding
--> curvature
--> collapse
--> welding
--> propagation
-```
-
-This ordering matters.
-
-* Binding establishes frontier relevance.
-* Soft bonding establishes reversible coupling.
-* Curvature deforms reachability geometry while futures remain reachable.
-* Collapse irreversibly forecloses futures.
-* Welding integrates collapse into structural history.
-* Propagation redistributes welded deformation forward.
-* Sedimentation stabilizes accumulated historical deformation over time.
-
-Collapse is therefore:
-
-* after pre-collapse reversible deformation
-* before any post-collapse historical integration
-* not identical with the post-collapse sequence
-
-Collapse alone does not perform the distinct historical incorporation role.
+Before collapse, binding establishes frontier relevance, soft bonding establishes
+reversible coupling, and curvature deforms reachability geometry while futures
+remain reachable. Collapse irreversibly forecloses futures. Welding then
+integrates the resulting deformation into structural history, propagation
+redistributes it forward, and sedimentation stabilizes its accumulated effects.
 
 ## Collapse and Continuous Frontier Operation
 
@@ -291,23 +257,9 @@ collapse events, governs continuity of the token operation.
 
 ## Collapse vs Action
 
-Collapse alone is not action.
-
-In the irreversible action account, the episode requires:
-
-* ownership of intrinsic constraint within the same UEF
-* collapse at the history - future boundary
-* welding and propagation through organism - environment coupling
-
-A useful compression is:
-
-```
-collapse
--> welding
--> propagation
-```
-
-when discussing the irreversible action account. Observable movement alone
+An irreversible action episode requires ownership of intrinsic constraint within
+the same UEF. Collapse occurs at the history–future boundary, followed by welding
+and propagation through organism–environment coupling. Observable movement alone
 does not establish a fresh foreclosure episode.
 
 Two clarifications prevent drift:
@@ -438,18 +390,6 @@ Collapse is:
 * not failure
 * not selection
 * not traversal
-
-The canonical local sequence is:
-
-```
-binding
--> soft bonding
--> curvature
--> collapse
--> welding
--> propagation
--> sedimentation
-```
 
 > Collapse marks what is no longer reachable.
 > Welding integrates the resulting deformation into history.

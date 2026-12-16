@@ -1,9 +1,9 @@
 ---
 ier:
   aligned_with:
-  - certification: 10.12.6-core-theory
-    reviewed_on: '2026-12-10'
-    review: e2fe1cb0d69030fd6e82f64dc5db7eccb36445ad:traceability/reviews/core-theory-10.12.6-current-annotations.md#member-processes
+  - certification: 10.12.7-core-theory
+    reviewed_on: '2026-12-16'
+    review: 92ba8fa7bb669fa76f3343c1a9f7b35445aa827a:traceability/reviews/core-theory-10.12.7-current-annotations.md#member-processes
   - certification: 10.12.5-public-repo-canon
     reviewed_on: '2026-12-05'
     review: df9aa54a1eee461a81844ea3f22746886d4e76bc:traceability/reviews/public-repo-canon-10.12.5-current-annotations.md#member-46
@@ -184,15 +184,8 @@ thermal balance, maintained pressure, and other non-equilibrium organizations.
 A static value can be the visible result of ongoing opposed or interlocking
 processes.
 
-IER must therefore distinguish:
-
-```text
-unchanging represented value
-from
-continuing physical process that maintains that value
-```
-
-Only the second supplies an occurrent operation through time.
+Only the continuing physical process that maintains the value supplies an
+occurrent operation through time.
 
 ## What a Constraint Process Is
 
@@ -299,15 +292,8 @@ availability and, by consuming ATP, helps produce the next nucleotide-resource
 configuration. Free inorganic phosphate is not the direct phosphoryl donor in
 the kinase-mediated reaction considered here.
 
-In an endogenous resource loop:
-
-```text
-present ATP availability
-    -> constrains present phosphorylation
-    -> phosphorylation changes the ATP/ADP configuration
-    -> regeneration changes later ATP availability
-    -> later availability constrains subsequent phosphorylation
-```
+In an endogenous resource loop:\
+[![Present ATP availability constrains present phosphorylation. Phosphorylation changes the ATP/ADP configuration. Regeneration changes later ATP availability, which constrains subsequent phosphorylation.](../figures/phosphorylation/07-resource-loop-sequence.svg){width=320px}]{.flow-diagram}
 
 The resource process and phosphorylation process can therefore be examined as
 candidate parts of one successor-producing organization. Present availability
@@ -475,16 +461,6 @@ If a participating process independently sustains another UEF at another
 scale, that lower-scale operation is a numerically distinct subject. Physical
 overlap or process parthood does not transfer its phenomenal contents into the
 higher-scale UEF and does not provide the higher operation's unity.
-
-The distinction is therefore:
-
-```text
-physical processes constitute one operation
-
-not
-
-small experiences combine into a larger experience
-```
 
 ## Turnover, Recruitment, and Release
 
