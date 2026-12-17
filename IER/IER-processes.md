@@ -293,7 +293,7 @@ configuration. Free inorganic phosphate is not the direct phosphoryl donor in
 the kinase-mediated reaction considered here.
 
 In an endogenous resource loop:\
-[![Present ATP availability constrains present phosphorylation. Phosphorylation changes the ATP/ADP configuration. Regeneration changes later ATP availability, which constrains subsequent phosphorylation.](../figures/phosphorylation/07-resource-loop-sequence.svg){width=320px}]{.flow-diagram}
+![Present ATP availability constrains present phosphorylation. Phosphorylation changes the ATP/ADP configuration. Regeneration changes later ATP availability, which constrains subsequent phosphorylation.](../figures/phosphorylation/07-resource-loop-sequence.svg)
 
 The resource process and phosphorylation process can therefore be examined as
 candidate parts of one successor-producing organization. Present availability

@@ -139,7 +139,7 @@ It occurs only where admissible futures remain structurally open and must be bor
 ## Collapse in the Resolution Pipeline
 
 Collapse is one stage in the canonical pipeline:\
-[![Reproduction, then participation, binding, soft bonding, curvature, collapse, welding, propagation, and sedimentation.](../figures/theory/collapse-resolution-pipeline.svg){width=184px}]{.flow-diagram}
+![Reproduction, then participation, binding, soft bonding, curvature, collapse, welding, propagation, and sedimentation.](../figures/theory/collapse-resolution-pipeline.svg)
 
 Before collapse, binding establishes frontier relevance, soft bonding establishes
 reversible coupling, and curvature deforms reachability geometry while futures
