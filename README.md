@@ -71,6 +71,7 @@ research question.
 
 ## Explore
 
+- **Seed Second Edition** is available in [paperback](https://www.amazon.com/dp/1067942521) and [Kindle](https://www.amazon.com/dp/B0HWGKBYQ6).
 - [Where IER lives](MAP.md): theory sources, books, papers, teaching materials,
   purchase and library routes, and the authority of each partition.
 - [Theory overview](IER/IER-model-overview.md): an entry point to the selected canonical articles.

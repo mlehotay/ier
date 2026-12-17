@@ -12,14 +12,13 @@ and publication framing, with no independent theoretical authority.
 | [PhilPeople publications](https://philpeople.org/profiles/michael-lehotay/publications) | The seed book and working papers, linked through their scholarly records | A route to identifiable publication versions and downloads. Books and papers present the theory at their edition or revision; they do not independently amend canonical sources. |
 | [PhilPeople teaching materials](https://philpeople.org/profiles/michael-lehotay/teaching_materials) | TLDR, Précis, the philosophical reading map, The Stapled Net, and The Billowed Sail | Learning routes and worked explanations. Each item retains its source role; teaching prominence grants no additional authority. |
 | [NKI Press: IER](https://nkipress.floatingeye.net/ier.html) and [publication catalogue](https://nkipress.floatingeye.net/publications.html) | Publisher introduction, book and working-paper descriptions, and links to reading and purchase routes | Publisher information, publication identity, and discovery. |
-| [Amazon Canada: seed book](https://www.amazon.ca/dp/1067942505) | Purchase route for the published seed book | Retail access to a particular edition. A retail listing does not determine current theory. |
-| [WorldCat library record](https://canada.on.worldcat.org/oclc/1612921565) | Catalogue record for the seed book and a route to library discovery | Bibliographic and library access information. Consult the catalogue and holding library for availability. |
+| [Amazon: Second Edition paperback](https://www.amazon.com/dp/1067942521) and [Kindle](https://www.amazon.com/dp/B0HWGKBYQ6) | Purchase routes for Seed Second Edition | Retail access to the Second Edition |
+| [WorldCat library record](https://canada.on.worldcat.org/oclc/1612921565) | Catalogue record for the First Edition and a route to library discovery | Bibliographic and library access information. Consult the catalogue and holding library for availability. |
 
-The seed book is *Informational Experiential Realism: The Identity and Structure
-of Experience*. Its [PhilPapers record](https://philpapers.org/rec/LEHIER)
-provides the free-download route also reached through PhilPeople. The Amazon
-and library routes above concern that published book, rather than every later
-revision of its sources.
+The book is *Informational Experiential Realism: The Identity and Structure
+of Experience*. The [First Edition PhilPapers record](https://philpapers.org/rec/LEHIER)
+provides a free download. The Second Edition is available through the retail
+links above.
 
 ## Inside the Public Repository
 
@@ -46,8 +45,8 @@ change its stated authority or establish publication readiness.
 
 ## Book and Working Papers
 
-The seed book records the compact first published edition. The working
-papers develop particular arguments for scholarly discussion:
+Seed Second Edition is the short orientation book. The working papers
+develop particular arguments for scholarly discussion.
 
 - [The Identification Problem for Physicalist Theories of Experience](https://philpapers.org/rec/LEHTIP-2).
 - [Informational Experiential Realism: Experience as a Continuing Physical Operation](https://philpapers.org/rec/LEHIER-2).
@@ -87,8 +86,8 @@ books and working papers keep their own edition and revision identities.
   concrete application; this exposition establishes no particular UEF.
   [Theoretical Completion](IER/IER-theoretical-completion.md) distinguishes
   completion of the account from attribution and continuing evaluation.
-- For a stable book edition: download the seed book, buy it, or consult the
-  library record. Cite the edition actually read.
+- For a book edition: buy the Second Edition, download the First Edition
+  or locate the First Edition through the library record. Cite the edition read.
 - For a source passage: record the file and a Git commit or tag, rather than
   relying only on a moving `main` link. The repository's
   [citation file](https://github.com/mlehotay/ier/blob/main/CITATION.cff) supplies

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="184" height="327" viewBox="0 -12 184 327" role="img" aria-labelledby="title">
+  <title id="title">Resolution pipeline</title>
+  <rect width="184" height="315" fill="#fff"/>
+  <g fill="none" stroke="#555" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M92 26v9m-3-3 3 3 3-3"/>
+    <path d="M92 62v9m-3-3 3 3 3-3"/>
+    <path d="M92 98v9m-3-3 3 3 3-3"/>
+    <path d="M92 134v9m-3-3 3 3 3-3"/>
+    <path d="M92 170v9m-3-3 3 3 3-3"/>
+    <path d="M92 206v9m-3-3 3 3 3-3"/>
+    <path d="M92 242v9m-3-3 3 3 3-3"/>
+    <path d="M92 278v9m-3-3 3 3 3-3"/>
+  </g>
+  <g font-family="sans-serif" font-size="15" text-anchor="middle" fill="#222">
+    <rect x="1" y="1" width="182" height="25" rx="4" fill="#fff" stroke="#777"/>
+    <text x="92" y="19">Reproduction</text>
+    <rect x="1" y="37" width="182" height="25" rx="4" fill="#fff" stroke="#777"/>
+    <text x="92" y="55">Participation</text>
+    <rect x="1" y="73" width="182" height="25" rx="4" fill="#fff" stroke="#777"/>
+    <text x="92" y="91">Binding</text>
+    <rect x="1" y="109" width="182" height="25" rx="4" fill="#fff" stroke="#777"/>
+    <text x="92" y="127">Soft bonding</text>
+    <rect x="1" y="145" width="182" height="25" rx="4" fill="#fff" stroke="#777"/>
+    <text x="92" y="163">Curvature</text>
+    <rect x="1" y="181" width="182" height="25" rx="4" fill="#e2e2e2" stroke="#444"/>
+    <text x="92" y="199" font-weight="bold">Collapse</text>
+    <rect x="1" y="217" width="182" height="25" rx="4" fill="#fff" stroke="#777"/>
+    <text x="92" y="235">Welding</text>
+    <rect x="1" y="253" width="182" height="25" rx="4" fill="#fff" stroke="#777"/>
+    <text x="92" y="271">Propagation</text>
+    <rect x="1" y="289" width="182" height="25" rx="4" fill="#fff" stroke="#777"/>
+    <text x="92" y="307">Sedimentation</text>
+  </g>
+</svg>
