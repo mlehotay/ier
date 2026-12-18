@@ -1,19 +1,13 @@
 # Informational Experiential Realism (IER)
 
-Current development era: v10.12.7; opened 11 December 2026.
+The **v10.12.8** development era opened 17 December 2026. Use this version
+when citing the source. See [CITATION.cff](CITATION.cff) for citation metadata.
 
-Source citation version: v10.12.7; 11 December 2026, as recorded in
-[CITATION.cff](CITATION.cff). This identifies the development era; publication
-editions and hosted releases keep their own dates and identities.
-
-v10.12.7 follows the v10.12.6 Subjecthood integration, explicit ethical grounding,
-and scoped core review. It begins with revisions to diagnostics and
-certifiability: independently justified physical qualification supports
-experiential attribution under the identity proposal, while establishing those
-relations does not independently prove the identity. Concrete physical case
-studies, qualitative correspondence, and publication work continue with their
-own evidence and review requirements. Historical certifications retain their
-recorded source boundaries.
+The v10.12.7 diagnostics revision clarifies when independently justified
+physical qualification supports experiential attribution under the identity
+proposal. The proposal's warrant and the evidence for concrete physical cases
+and qualitative correspondences remain distinct questions. Core reviews and
+publications retain their recorded source and edition scopes.
 
 IER is a physicalist theory of experience. Its central claim is:
 
@@ -79,7 +73,7 @@ research question.
 - [Applications](apps/README.md): exploratory projects in philosophy, neuroscience, literature, and toy systems.
 - [Machines](apps/machines/README.md): thermostat and photodiode models, offline explorers and reproducible relation tests, with their qualification limits.
 - [Lean relational skeleton](apps/lean/README.md): mathematical consequences within stipulated models, not a proof or empirical validation of IER; a [plan](apps/lean/IER-lean-plan.md) describes further core relations and bounded models.
-- [Changelog](CHANGELOG.md): version milestones from the Seed release through the current v10.12.7 era.
+- [Changelog](CHANGELOG.md): version milestones through v10.12.7.
 
 ## Project details
 
