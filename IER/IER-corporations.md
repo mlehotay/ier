@@ -42,9 +42,9 @@ ier:
 
 ## Status, Scope, and Authority
 
-Named full-corpus owners fix the technical meanings used here. [Theory](IER-theory.md) provides the public integrated account; this article states the premises needed for its own explanation.
+Named full-corpus owners fix the technical meanings used here. *IER-theory* provides the public integrated account; this article states the premises needed for its own explanation.
 
-This article examines whether organizational or legal personhood implies experiential subjecthood. It applies *Informational Slack* (*IER-slack*), [Intrinsic Closure](IER-intrinsic-closure.md), [Ownership](IER-ownership.md), [Processes](IER-processes.md) and [Continuity](IER-continuity.md). It supplies no legal conclusion, corporate reform programme or empirical verdict about every organization.
+This article examines whether organizational or legal personhood implies experiential subjecthood. It applies *Informational Slack* (*IER-slack*), *IER-intrinsic-closure*, *IER-ownership*, *IER-processes* and *IER-continuity*. It supplies no legal conclusion, corporate reform programme or empirical verdict about every organization.
 
 The earlier “formal impossibility proof” treated delegation, postponement and external enforcement as necessarily sufficient evidence of slack. That inference is replaced here by a conditional argument with an explicit physical burden. Organizational labels alone settle neither presence nor absence of experience.
 
@@ -60,7 +60,7 @@ The full physical qualification is not a checklist of high integration, internal
 
 ## The Corporate Candidate and Its Boundary
 
-[Social Systems](IER-social-systems.md) distinguishes institutions, organizations, companies and corporations. Delegated roles, procedures, records and external enforcement motivate investigation of corporate coordination. Their prevalence or legal meaning is not a physical qualification theorem.
+*IER-social-systems* distinguishes institutions, organizations, companies and corporations. Delegated roles, procedures, records and external enforcement motivate investigation of corporate coordination. Their prevalence or legal meaning is not a physical qualification theorem.
 
 Before testing a collective candidate, declare physical variables, grain, restriction, interval, interventions, boundary and permissible comparisons independently of the intended verdict. Neither a charter nor shared branding supplies a constitutive physical boundary. Qualifying human participants do not automatically form one larger subject or exclude independently qualifying nesting.
 
@@ -94,7 +94,7 @@ A distributed artificial or biological system could in principle be structurally
 
 ## Harm, Standing and Accountability
 
-No demonstrated collective UEF follows from ordinary organizational success. That does not erase experiential damage to qualifying participants, other moral wrongs or legal and institutional accountability. *Ethics* (*IER-ethics*) and *Responsibility* (*IER-responsibility*) retain their normative bridges and attribution limits.
+No demonstrated collective UEF follows from ordinary organizational success. That does not erase experiential damage to qualifying participants, other moral wrongs or legal and institutional accountability. *IER-ethics* and *IER-responsibility* retain their normative bridges and attribution limits.
 
 Institutional arrangements can increase costs, restrict practical options and affect UEF-sustaining capacity. A legal loss suffered by an organization is not thereby experiential suffering, but its effects on subjects can be consequential. Neither denying a collective attribution nor invoking distributed responsibility licenses indifference.
 

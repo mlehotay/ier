@@ -49,7 +49,7 @@ This article defines sedimentation as stabilization of accumulated inherited
 deformation that constrains later continuation. It introduces no primitive,
 experience threshold, memory mechanism, or additional pipeline stage.
 The Specification retains normative authority; Collapse, Welding,
-*Propagation*, *Re-Entry*, and *Continuity* retain their respective conditions.
+*IER-propagation*, *IER-re-entry*, and *IER-continuity* retain their respective conditions.
 
 ## The Structural Problem
 
@@ -124,7 +124,7 @@ cognition, recall, binding, or a complete resolution episode.
 ## History, Memory, and Identity
 
 History can remain effective without episodic recall. Episodic memory is a
-contingent present phenomenon under its owner's account. Failure to remember
+contingent present phenomenon as described in *IER-memory*. Failure to remember
 does not itself erase effective history, and a copied record does not restore
 an earlier token.
 

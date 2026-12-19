@@ -67,7 +67,7 @@ It:
 The governing corpus retains all binding authority.
 
 The Specification governs normative authority. History - Future Boundary,
-*Binding*, *Bonding*, *Resolution*, *Truth*, and *Correctness* retain their
+*IER-binding*, *IER-bonding*, *IER-resolution*, *IER-truth*, and *IER-correctness* retain their
 respective definitions.
 
 Those owners take precedence over conflicting statements here.
@@ -113,7 +113,7 @@ or a revelation of its ultimate constitution.
 
 ## Sensory Relation and Intrinsic Nature
 
-*Sensory Multiple Realizability* keeps external referent, transduction,
+*IER-sensory-multiple-realizability* keeps external referent, transduction,
 constitutive organization, and phenomenology distinct. Shared sensory mode
 labels do not establish complete phenomenal identity or an inverse map to
 external nature. Boundary, history, and dynamics remain relevant to any
@@ -165,7 +165,7 @@ exhausted. IER makes no positive claim about that constitution and does not
 undertake to identify ultimate stuff. It is unavailable to experiential
 access: phenomenology concerns UEF-relative constraint organization, not the
 intrinsic nature of an external cause. See Russellian Monism and
-*Sensory Multiple Realizability*.
+*IER-sensory-multiple-realizability*.
 
 ### Reality-for-a-UEF
 
@@ -321,7 +321,7 @@ This architecture explains:
 * Why reversible cognition need not incur fresh foreclosure: reversibility
   does not imply universally cheap physical operation.
 * Why history is stable: completion is irreversible.
-* Why deformation need not end identity: persistence is separately governed by the jointly required conditions of *Continuity*.
+* Why deformation need not end identity: persistence is separately governed by the jointly required conditions of *IER-continuity*.
 * Why disagreement persists: conviction does not entail completion.
 * Why truth remains external: constraint exceeds experiential organization.
 * Why irreversible completion does not certify correctness: it supplies no

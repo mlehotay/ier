@@ -110,7 +110,7 @@ At each frontier state:
 * Collapse occurs when sustainment of a connected region of admissible futures
 becomes structurally unsustainable under intrinsic constraint.
 
-For local geometry, see *Frontier Geometry*.
+For local geometry, see *IER-frontier-geometry*.
 
 Collapse, when it occurs, belongs to lawful physical evolution under the
 current organization of intrinsic constraint. Geometry describes that
@@ -269,7 +269,7 @@ Ownership conditions refine this by clarifying:
 
 The lineage clarification supplies no libertarian chooser, probability-based
 selection mechanism, or controller acting on geometry. It does not replace
-the diachronic account in *Free Will*.
+the diachronic account in *IER-free-will*.
 
 Variation in ownership phenomenology does not grade structural ownership
 or imply indeterminism.
@@ -278,7 +278,7 @@ It describes lineage dominance.
 
 ## Relation to Authorship
 
-From *Authorship*:
+From *IER-authorship*:
 
 > Authorship is the diachronic dependence of present frontier geometry on prior atomic collapses welded under ownership within the same UEF.
 
@@ -299,7 +299,7 @@ membership, determine the ownership boundary, or certify numerical continuity.
 External influence is compatible with internally borne resolution and is not
 identical with independence-preserving external resolution of that burden.
 
-Lineage continuity belongs within the full token relation in *Continuity*.
+Lineage continuity belongs within the full token relation in *IER-continuity*.
 A copied history, generic causal ancestry, or retained capacity cannot substitute
 for produced and inherited continuation. Felt authorship, coercion, or imposition
 supplies no privileged access to that physical verdict or to external truth.

@@ -38,7 +38,7 @@ established explanation of disability, fatigue, recovery, or treatment outcomes.
 
 The interpretation distinguishes recruitment margin from consumed resources,
 independently available resolution pathways, and the proposed distributed
-pathway enablers discussed in [Semaphores](IER-semaphores.md). It does not
+pathway enablers discussed in *IER-semaphores*. It does not
 introduce a conserved currency or an additional qualification condition.
 
 ## Interpreting Capacity Reports
@@ -56,9 +56,9 @@ independent evidence in any empirical application.
 
 ## Experiential Systems and Intrinsic Constraint (Minimal IER Background)
 
-The [Specification](IER-specification.md) governs UEF qualification.
-[Participation](IER-participation.md) concerns recruitment; the full membership
-relation in [Processes](IER-processes.md#the-full-membership-relation) determines
+The *IER-specification* governs UEF qualification.
+*IER-participation* concerns recruitment; the full membership
+relation in *IER-processes* (“The Full Membership Relation”) determines
 constitutive inclusion. Increased recruitment does not by itself establish
 membership, a larger subject, or loss of qualification.
 
@@ -97,7 +97,7 @@ or prove that energy use, effort or motivation is irrelevant to physical cost.
 
 ## Buffering Capacity vs. Informational Slack
 
-[Slack](IER-slack.md) distinguishes relational accommodation from
+*IER-slack* distinguishes relational accommodation from
 ownership-specific informational slack. Informational slack concerns a pathway
 that independently resolves the same relevant restriction, at the same
 candidate scope and interval, through localization, deferral or external
@@ -108,7 +108,7 @@ Spoon margin concerns further recruitment within an already qualifying
 operation. Its exhaustion does not itself establish informational saturation,
 new unity or loss of intrinsic constraint. Nor does available recruitment
 margin automatically establish a pathway independently resolving the owned
-burden. [Saturation](IER-saturation.md) retains its specific regime-entry scope.
+burden. *IER-saturation* retains its specific regime-entry scope.
 
 A distributed “spoon” can instead depict an enabling locus in the access
 hypothesis. Such loci are not automatically units of recruitment margin.
@@ -123,7 +123,7 @@ later limit to earlier recruitment. A narrative of “borrowing future capacity�
 is not itself a conservation law or an established recovery mechanism.
 
 Delayed overload, failure or loss of regime stability is not canonical
-[collapse](IER-collapse.md#collapse-vs-regime-transition-and-boundary-failure).
+*IER-collapse* (“Collapse vs Regime Transition and Boundary Failure”).
 Collapse requires its separately justified irreversible connected-region
 foreclosure. A capacity report, a delayed change or a sudden outward failure
 does not establish that event. Neither ordinary succession nor continued use

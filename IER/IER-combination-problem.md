@@ -48,7 +48,7 @@ ier:
 
 This article explains the accepted IER position. It introduces no primitives,
 criteria for experience, diagnostic procedures, or epistemic authority.
-*Specification* and the governing canonical owners retain authority.
+*IER-specification* and the governing canonical owners retain authority.
 Its comparisons do not establish novelty or refute every neighboring theory.
 
 ## Abstract
@@ -82,20 +82,20 @@ Physical parthood is enough to state the compositional distinction.
 The accepted owners divide the explanation rather than supplying a single
 integration score.
 
-* *Intrinsic Closure* develops present organization rather than requiring nonfactorization of the
+* *IER-intrinsic-closure* develops present organization rather than requiring nonfactorization of the
   outgoing continuation fibre across every predeclared physically meaningful
   nontrivial partition, at a fixed candidate, grain, frontier, interval,
   intervention family, and restriction policy. The present-organization formulation alone does
   not establish ownership, membership, continuity, or experience.
-* *Processes* governs participant membership through contribution,
+* *IER-processes* governs participant membership through contribution,
   global bearing, joint nonexternalizable resolution, diachronic uptake,
   and common typing. Causal contact alone is insufficient.
-* *Continuity* independently specifies `Adj_dia(a,b)` between stages
+* *IER-continuity* independently specifies `Adj_dia(a,b)` between stages
   of nonzero duration. It requires continuous owned closure, operational
   successor production, typed effective inheritance, operation-mediated
   participant change, and unique successor and predecessor within the fixed
   comparison domain. A token is a maximal one-to-one chain.
-* *Closure Under Consequence* explains their conjunction. It is an
+* *IER-closure-under-consequence* explains their conjunction. It is an
   explanatory synthesis, not a third criterion or attribution algorithm.
 
 Participating differences matter within the same owned continuation; its global

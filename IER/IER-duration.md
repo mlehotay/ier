@@ -43,9 +43,9 @@ ier:
 
 ## Status, Scope, and Authority
 
-Named full-corpus owners fix the technical meanings used here. [Theory](IER-theory.md) provides the public integrated account; this article states the premises needed for its own explanation.
+Named full-corpus owners fix the technical meanings used here. *IER-theory* provides the public integrated account; this article states the premises needed for its own explanation.
 
-*Time* (*IER-time*) and [Continuity](IER-continuity.md) govern physical temporal relations. This article develops a possible phenomenological explanation, rather than a proven constitutive definition of felt duration or a ban on physical timing mechanisms. It adds no threshold, internal time substance or diagnostic.
+*IER-time* and *IER-continuity* govern physical temporal relations. This article develops a possible phenomenological explanation, rather than a proven constitutive definition of felt duration or a ban on physical timing mechanisms. It adds no threshold, internal time substance or diagnostic.
 
 ## Abstract
 

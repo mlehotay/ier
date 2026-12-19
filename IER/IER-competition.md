@@ -174,8 +174,8 @@ Action and refusal provide a parallel concerning explanatory perspectives.
 Walking away can enact one continuation while refusing further participation
 in another. The same event can have an outward consequence and maintain
 non-entry or release. The descriptions retain distinct conditions, as explained
-in [Action](IER-action.md#action-and-refusal) and
-[Refusal](IER-refusal.md#action-and-refusal-can-co-occur).
+in *IER-action* (“Action and Refusal”) and
+*IER-refusal* (“Action and Refusal Can Co-Occur”).
 
 In the financial example, withdrawing an electricity allocation and enabling
 a grocery purchase may be connected aspects of one reorganization. They may
@@ -206,7 +206,7 @@ demand. It also need not initiate the newly possible activity. Other enabling
 conditions may be absent. Returning access to a reusable site differs from
 replacing consumed material or energy.
 
-[Semaphores](IER-semaphores.md) develops this access-and-release perspective.
+*IER-semaphores* develops this access-and-release perspective.
 The image concerns how incompatible commitments are prevented or reconciled.
 It does not require a literal permission token or an allocator separate from
 the ordinary physical processes. An access arrangement does not perform the
@@ -240,8 +240,8 @@ likewise be physically real without establishing a qualifying operation.
 
 The physical account must identify occurring activities, what conditions they
 transform, which structures persist, what is externally supplied, and which
-activities maintain constitutive organization. [Processes](IER-processes.md)
-retains the full membership relation; [Ownership](IER-ownership.md) distinguishes
+activities maintain constitutive organization. *IER-processes*
+retains the full membership relation; *IER-ownership* distinguishes
 supplied conditions from external resolution. Recruitment or prominence alone
 does not settle membership, and local uptake does not establish full token
 continuity.
@@ -255,8 +255,8 @@ independently proving identity or introducing a further phenomenal assembly.
 ## Slack, Saturation, and Foreclosure
 
 Buffering, deferral, localization, or external resolution can preserve
-independence despite competing demands. [Slack](IER-slack.md) concerns those
-independence-preserving pathways. Canonical [saturation](IER-saturation.md)
+independence despite competing demands. *IER-slack* concerns those
+independence-preserving pathways. Canonical *IER-saturation*
 concerns their exhaustion in the pre-UEF domain; an empty financial balance or
 occupied binding site does not establish saturation.
 
@@ -281,7 +281,7 @@ qualifying unity, which physical mechanisms realize the proposed relation,
 and whether the correspondence explains more than a change of vocabulary.
 Neither shared scarcity nor successful coordination establishes experiential
 identity. The hypothesis does not discharge the qualification, boundary,
-maintenance, or continuity relations required by [Unity](IER-unity.md).
+maintenance, or continuity relations required by *IER-unity*.
 
 ## Intermission — Structural Fact
 

@@ -41,9 +41,9 @@ ier:
 
 ## Status, Scope, and Authority
 
-Named full-corpus owners fix the technical meanings used here. [Theory](IER-theory.md) provides the public integrated account; this article states the premises needed for its own explanation.
+Named full-corpus owners fix the technical meanings used here. *IER-theory* provides the public integrated account; this article states the premises needed for its own explanation.
 
-This article distinguishes social organization from experiential qualification. [Specification](IER-specification.md), [Ownership](IER-ownership.md), [Processes](IER-processes.md) and [Continuity](IER-continuity.md) own the physical and identity relations. *Ethics* (*IER-ethics*) owns harm, standing and precaution. No new collective entity, moral calculus or institutional design rule is introduced.
+This article distinguishes social organization from experiential qualification. *IER-specification*, *IER-ownership*, *IER-processes* and *IER-continuity* own the physical and identity relations. *IER-ethics* owns harm, standing and precaution. No new collective entity, moral calculus or institutional design rule is introduced.
 
 ## Abstract
 
@@ -59,7 +59,7 @@ Organizations are bounded participant structures instantiating institutional rol
 
 Rules, incentives, signaling, enforcement and records can coordinate behavior and change individual continuation. Ordinary coordination alone does not establish collective closure, ownership or membership. The earlier inference that a social label proves failure of those relations was too strong.
 
-Where an actual independence-preserving local, deferred or external resolution pathway is established for the collective candidate's relevant restriction, that slack excludes qualification at the same scope and interval. An organizational chart or replaceable role alone does not demonstrate such a physical pathway. [Corporations](IER-corporations.md) develops this conditional exclusion.
+Where an actual independence-preserving local, deferred or external resolution pathway is established for the collective candidate's relevant restriction, that slack excludes qualification at the same scope and interval. An organizational chart or replaceable role alone does not demonstrate such a physical pathway. *IER-corporations* develops this conditional exclusion.
 
 A differently organized distributed candidate remains subject to independent assessment. Nesting or overlap requires separate physical typing; neither aggregate intelligence nor the presence of already qualifying participants supplies a new subject by summation.
 

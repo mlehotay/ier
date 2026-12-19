@@ -144,23 +144,23 @@ Within an independently qualifying continuing UEF, this owned trajectory
 formation is diachronic freedom. Saying that correction occurs through
 diachronic freedom identifies the same physical activity at this explanatory
 level; it does not add freedom as a force that generates a second process.
-[Closure Under Consequence](IER-closure-under-consequence.md) explains how
+*IER-closure-under-consequence* explains how
 successor production and inherited consequence belong to one continuing
 operation under the full relation stack.
 
-The [Gymnast](IER-gymnast.md) illustrates this distinction. Ongoing adjustments
+The *IER-gymnast* illustrates this distinction. Ongoing adjustments
 can change correction margins while landing families remain reachable. Some
 families can later become irreversibly unreachable. The shaping activity and
 the foreclosure are different contributions to one trajectory. The example
 supplies neither the actual corrective dynamics nor experiential qualification
 merely by describing a jump.
 
-[Ship Steering](IER-ship-steering.md) adds inherited momentum and delayed
+*IER-ship-steering* adds inherited momentum and delayed
 redirection: present corrective activity can matter before a visible course
 change appears. The response changes the conditions of later response without
 an additional executive or a fresh foreclosure at every adjustment.
 
-[Skydiving](IER-skydiving.md) extends the analogy to steering under inherited
+*IER-skydiving* extends the analogy to steering under inherited
 conditions, conditional loss of landing regions, and consequence across later
 activity. Neither landing nor successful steering alone establishes a UEF,
 and touchdown must not be identified with every pipeline role at once.
@@ -168,7 +168,7 @@ and touchdown must not be identified with every pipeline role at once.
 A centrifugal governor provides a functional analogy for recurrent regulation:
 the regulated activity changes the regulator, whose physical response changes
 the activity. No further executive is required to activate that coupling.
-[Cybernetics](IER-cybernetics.md) develops the analogy and its limits. Feedback
+*IER-cybernetics* develops the analogy and its limits. Feedback
 alone supplies no UEF verdict, and this illustrative organization is not a
 requirement that every experiential operation contain a distinct controller.
 
@@ -206,6 +206,14 @@ physical resolution is not earlier realized history.
 
 Diachronic freedom occupies this unfinished relation. The path is constrained
 by its history without being present as a completed path.
+
+## The Complete Conditional Resolution Episode
+
+![Reproduction, participation, binding, soft bonding, curvature, collapse, welding, propagation, and sedimentation in a complete episode.](../figures/theory/collapse-resolution-pipeline.svg)
+
+The complete sequence applies where the physical roles are established.
+Participation, binding or reversible shaping can occur during ordinary
+succession without a complete episode.
 
 ## Reversible Curvature
 

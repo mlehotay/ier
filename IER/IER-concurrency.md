@@ -41,9 +41,9 @@ ier:
 
 ## Status, Scope, and Authority
 
-Named full-corpus owners fix the technical meanings used here. [Theory](IER-theory.md) provides the public integrated account; this article states the premises needed for its own explanation.
+Named full-corpus owners fix the technical meanings used here. *IER-theory* provides the public integrated account; this article states the premises needed for its own explanation.
 
-This article explains co-presence within an independently qualifying operation. It adds no scheduling mechanism, participation capacity law or diagnostic of subjecthood. [Ownership](IER-ownership.md), [Processes](IER-processes.md), *Binding* (*IER-binding*) and *Attention* (*IER-attention*) retain their separate definitions.
+This article explains co-presence within an independently qualifying operation. It adds no scheduling mechanism, participation capacity law or diagnostic of subjecthood. *IER-ownership*, *IER-processes*, *IER-binding* and *IER-attention* retain their separate definitions.
 
 ## Abstract
 
@@ -59,7 +59,7 @@ The earlier conclusion that no concurrency or conflict is possible was too stron
 
 Within one UEF, differentiated processes participate in the total experience-as-process. More than one participating structure can be frontier-relevant at once. If removing either a task organization or a threat organization changes admissible continuation under the same typing, both bind. Their joint effect remains part of one globally owned problem; neither thereby becomes a separate owner.
 
-Binding does not replace the five constitutive membership conditions. A causal support can matter counterfactually without being a member, and membership over an interval is not a momentary depth score. [Continuity](IER-continuity.md) independently governs the token through changes in content and participation.
+Binding does not replace the five constitutive membership conditions. A causal support can matter counterfactually without being a member, and membership over an interval is not a momentary depth score. *IER-continuity* independently governs the token through changes in content and participation.
 
 ## Participation Depth and Conditional Examples
 

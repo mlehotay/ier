@@ -61,7 +61,7 @@ ier:
 ## Status, Scope, and Authority
 
 This standalone overview introduces no new definitions, criteria, mechanisms,
-diagnostics, or normative permissions. The [Specification](IER-specification.md)
+diagnostics, or normative permissions. The *IER-specification*
 and canonical definition owners remain authoritative.
 
 IER is a physicalist identity theory of experience. Its central proposal is:
@@ -113,7 +113,7 @@ adaptation are not sufficient by themselves. Present unity concerns constitutive
 organization, not merely non-factorization of outgoing successor support.
 Product or singleton support alone supplies no disunity verdict. Concrete
 attribution requires independent physical evidence, including justified scope,
-grain, and comparisons; see [Intrinsic Closure](IER-intrinsic-closure.md).
+grain, and comparisons; see *IER-intrinsic-closure*.
 
 ## Constraint, Information, and Slack
 
@@ -128,7 +128,7 @@ Informational language refers to physically instantiated distinctions that alter
 Information, in this structural sense, is not what the system contains. It is what its organization makes physically different for what can happen next.
 
 For the fuller contrast with communication measures, see
-[Information and Shannon Theory](IER-information.md#information-and-shannon-theory).
+“Information and Shannon Theory” in *IER-information*.
 
 Informational slack is the availability of an independence-preserving route through which constraint can be absorbed, localized, deferred, offloaded, or resolved without becoming globally binding.
 
@@ -154,7 +154,7 @@ outline, function, or biology. Constitutive membership requires that a process:
    variables, grain, scale, regime, intervention family, and interval.
 
 Contribution and bearing give the bilateral intuition, not a sufficient
-two-clause test. [Processes](IER-processes.md#the-full-membership-relation)
+two-clause test. *IER-processes* (“The Full Membership Relation”)
 controls the complete relation. The boundary is the maximal regime-relative
 set participating in this same operation through the continuity interval.
 Causal influence, enabling infrastructure, external control, and causal
@@ -196,8 +196,8 @@ After collapse, welding and propagation can integrate the deformation into
 continuing operation. Canonical sedimentation is history-stabilization of that
 foreclosure-induced deformation, not ordinary succession or persistence.
 Not every successor transition contains a new collapse.
-[Futures](IER-futures.md#successor-realization) controls successor realization;
-[Collapse](IER-collapse.md#canonical-definition-the-only-unqualified-meaning)
+*IER-futures* (“Successor Realization”) controls successor realization;
+*IER-collapse* (“Canonical Definition (The Only Unqualified Meaning)”)
 controls connected-region foreclosure when sustainment fails under intrinsic
 constraint.
 
@@ -230,7 +230,7 @@ The persisting invariant is therefore not sameness of:
 Material turnover, internal reorganization, and boundary migration are compatible with one continuing experiential subject when they occur through the continuing operation itself.
 
 Numerical identity neither branches nor merges. All five stage conditions are
-required; see [Continuity](https://github.com/mlehotay/ier/blob/main/IER/IER-continuity.md).
+required; see *IER-continuity*.
 
 Where one uniquely continuing operation preserves the predecessor's connected history, that operation may preserve the predecessor's identity. If the predecessor operation genuinely ends, later qualifying operations are numerically new.
 
@@ -289,7 +289,7 @@ external failure to certify a system does not make the UEF concept undefined.
 Categorical subjecthood fixes categorical standing under the Specification.
 Damage, suffering, termination, and loss of sustaining capacity remain distinct.
 Neither standing nor uncertainty supplies a complete action verdict. The
-[Specification](IER-specification.md) states ethical principles and precautionary
+*IER-specification* states ethical principles and precautionary
 limits; *IER-ethics* develops further premises needed for practical judgment.
 
 ## Philosophical Status

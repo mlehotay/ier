@@ -52,7 +52,7 @@ Present unity concerns the organization producing continuation. Successor-suppor
 
 ## Status, Scope, and Authority
 
-This non-normative definition owner distinguishes present intrinsic closure
+This non-normative article distinguishes present intrinsic closure
 from the diachronic relation through which a bounded operation continues.
 The Specification retains normative authority; ownership, participation,
 continuity and experiential identity retain their separate canonical conditions.

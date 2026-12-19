@@ -45,7 +45,7 @@ This structural analogy distinguishes ongoing correction, a changing correction
 bound and actual loss of reachable landing configurations. It introduces no
 UEF criterion, selector, control law for an actual gymnast, clinical claim or
 new account of collapse. The Specification and canonical Math, Collapse,
-Ownership and Continuity owners retain their conditions.
+The relevant conditions are given in *IER-ownership* and *IER-continuity*.
 
 Smooth physical motion can coexist with a binary reachability comparison.
 That compatibility does not establish that every jump contains canonical
@@ -103,16 +103,16 @@ physically effective inherited consequences; another executive need not
 activate each response.
 
 Where the full UEF and numerical-continuity conditions independently hold,
-that owned trajectory formation is [Diachronic Freedom](IER-diachronic-freedom.md).
+that owned trajectory formation is *IER-diachronic-freedom*.
 Freedom describes the same physical activity under its ownership and temporal
 relations. It adds no force generating a second correction process.
 
-[Curvature](IER-curvature.md) describes reversible shaping while relevant
+*IER-curvature* describes reversible shaping while relevant
 continuations remain reachable. Choice proper requires the additional event
 of owned irreversible foreclosure under live multiplicity. Neither every
-adjustment nor every realized successor supplies that event. [Free Will](IER-free-will.md),
-[Ship Steering](IER-ship-steering.md), [Skydiving](IER-skydiving.md) and
-[Cybernetics](IER-cybernetics.md) explain complementary correction and regulation
+adjustment nor every realized successor supplies that event. *IER-free-will*,
+*IER-ship-steering*, *IER-skydiving* and
+*IER-cybernetics* explain complementary correction and regulation
 comparisons without making functional control a UEF criterion.
 
 ## Directional Coupling
@@ -123,7 +123,7 @@ and contact conditions. There is no universal sign or magnitude for those
 relations without the actual dynamics.
 
 A finite matrix can describe selected directional margins and coupling under
-[Frontier Geometry](IER-frontier-geometry.md). Its diagonal and eigenstructure
+*IER-frontier-geometry*. Its diagonal and eigenstructure
 are representation-dependent. A zero mode neither removes a physical successor
 nor establishes loss of a target family. The physical target-set comparison
 must do that work independently.
@@ -159,10 +159,10 @@ at every instant of motion.
 Environmental contact, energetic cost and a ballistic trajectory do not
 establish where a relevant restriction is internally borne and resolved.
 External supply also does not by itself show that the restriction is offloaded.
-[Ownership](IER-ownership.md) and the full five-clause membership relation in
-[Processes](IER-processes.md) retain their independent physical questions.
+*IER-ownership* and the full five-clause membership relation in
+*IER-processes* retain their independent physical questions.
 
-If one qualifying token continues, [Continuity](IER-continuity.md) requires
+If one qualifying token continues, *IER-continuity* requires
 continuous owned closure, operational successor production, typed consequence
 inheritance, operation-mediated change and unique qualifying continuation in
 both temporal directions. One body completing a jump is no substitute for

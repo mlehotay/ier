@@ -44,9 +44,9 @@ ier:
 
 ## Status, Scope, and Authority
 
-Named full-corpus owners fix the technical meanings used here. [Theory](IER-theory.md) provides the public integrated account; this article states the premises needed for its own explanation.
+Named full-corpus owners fix the technical meanings used here. *IER-theory* provides the public integrated account; this article states the premises needed for its own explanation.
 
-This article develops a translation proposal, not an empirical dictionary or diagnostic. [Participation](IER-participation.md), *Bias* (*IER-bias*), *Cognition* (*IER-cognition*), *Binding* (*IER-binding*) and [Continuity](IER-continuity.md) own the underlying relations. Ordinary phrases are not sufficient physical descriptions, and the same phrase can motivate different reconstructions in different settings.
+This article develops a translation proposal, not an empirical dictionary or diagnostic. *IER-participation*, *IER-bias*, *IER-cognition*, *IER-binding* and *IER-continuity* own the underlying relations. Ordinary phrases are not sufficient physical descriptions, and the same phrase can motivate different reconstructions in different settings.
 
 ## Abstract
 
@@ -98,7 +98,7 @@ Reflection, evidence or practice can change orientation reversibly. Learning nee
 
 Heart and gut expressions can concern real bodily participation. The metaphor alone establishes neither a causal location, a separate organ subject nor the absence of one independently qualifying at another scope. Independent evidence remains necessary for specific biological or qualitative mappings.
 
-Likewise, “this feels right” can matter organizationally without being a truth certificate. An assertion may still be accurate for reasons established separately. *Truth* (*IER-truth*) and *Knowledge* (*IER-knowledge*) preserve that distinction.
+Likewise, “this feels right” can matter organizationally without being a truth certificate. An assertion may still be accurate for reasons established separately. *IER-truth* and *IER-knowledge* preserve that distinction.
 
 ## Worked Example — Public Speaking
 

@@ -39,9 +39,9 @@ ier:
 
 ## Status, Scope, and Authority
 
-Named full-corpus owners fix the technical meanings used here. [Theory](IER-theory.md) provides the public integrated account; this article states the premises needed for its own explanation.
+Named full-corpus owners fix the technical meanings used here. *IER-theory* provides the public integrated account; this article states the premises needed for its own explanation.
 
-This article develops a structural account of representation without adding semantic substances or an inner interpreter. It does not forbid physically instantiated symbolic storage, copying, comparison or search. *Cognition* (*IER-cognition*), *Ideas* (*IER-ideas*), *Trajectory* (*IER-trajectory*) and [Nonentailment](IER-nonentailment.md) retain their respective scopes.
+This article develops a structural account of representation without adding semantic substances or an inner interpreter. It does not forbid physically instantiated symbolic storage, copying, comparison or search. *IER-cognition*, *IER-ideas*, *IER-trajectory* and *IER-nonentailment* retain their respective scopes.
 
 ## Abstract
 
@@ -57,7 +57,7 @@ An ASL discourse and an English account may preserve a specified relation while 
 
 A representational trace and its target are distinct in the comparison studied here. Having a map does not make its user the territory; having a description of a UEF does not instantiate that described operation. A system can also represent features of itself, so the distinction is not a universal prohibition on overlap between representing and represented systems.
 
-Representation of a qualifying operation does not establish that either the trace or its receiver qualifies. [Continuity](IER-continuity.md) separately requires continuous owned closure, produced succession, typed inheritance, operation-mediated change and two-sided uniqueness. Matching records or stories cannot substitute for that relation.
+Representation of a qualifying operation does not establish that either the trace or its receiver qualifies. *IER-continuity* separately requires continuous owned closure, produced succession, typed inheritance, operation-mediated change and two-sided uniqueness. Matching records or stories cannot substitute for that relation.
 
 ## Transformation and Selected Preservation
 
@@ -66,6 +66,16 @@ Representation in this structural account is transformation that preserves selec
 A road map can preserve connectivity while distorting distance. Musical notation can preserve specified pitch and rhythm relations without reproducing the performance's sound. An equation can preserve an idealized dependence while omitting relevant physical variables. The adequacy of each depends on its stated task and conditions.
 
 A purported representation can fail to preserve its intended target accurately. A false map or an impossible fictional arrangement can still organize activity around represented content. Calling it representational does not certify correspondence or physical admissibility. Accuracy requires its own comparison and evidence.
+
+## Records and Contextual Reference
+
+A record can preserve selected contextual associations through its physical
+organization. For example, an index can link a note to a date or a file,
+and a caption can identify a depicted place. Identifying that association
+requires specifying the source, trace, relation and subsequent use.
+A record can also contain incomplete or revised associations. Locating
+and using an apparently relevant record does not certify that it accurately
+describes its target.
 
 ## Preservation, Compression, Loss and Gain
 
@@ -92,7 +102,7 @@ These are illustrative affordances, not exhaustive linguistic facts, fixed dimen
 
 A receiver can use a present trace to reconstruct organization relevant to a task. Compatibility between produced and reconstructed organization needs evidence; it is not guaranteed by transmission or intention. Physical copying can participate in this process without copying the experience of the source operation.
 
-Consider a meeting conveyed by a transcript and a recording. A transcript might preserve the sequence of commitments while omitting prosody. A recording might preserve prosodic cues while requiring more time to locate a commitment. The recipient's reconstruction depends on capabilities and task, not simply the amount of data. This comparison provides an explicit bridge to [McLuhan](IER-mcluhan.md).
+Consider a meeting conveyed by a transcript and a recording. A transcript might preserve the sequence of commitments while omitting prosody. A recording might preserve prosodic cues while requiring more time to locate a commitment. The recipient's reconstruction depends on capabilities and task, not simply the amount of data. This comparison provides an explicit bridge to *IER-mcluhan*.
 
 ## Ideas, Trajectories and Artificial Systems
 

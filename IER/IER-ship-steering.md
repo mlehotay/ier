@@ -281,12 +281,12 @@ This is like trying to turn a fully loaded ship at high speed.
 
 A changing robustness margin alone does not decide numerical identity.
 Token persistence requires the complete stage relation in
-[Continuity](IER-continuity.md).
+*IER-continuity*.
 
 These are comparisons to investigate, not consequences of a robustness value
 alone. The reports “fluid” or “effortful” require their own qualitative
 correspondence; no universal feeling, monotonic cost law, or compulsion profile
-follows. The qualified use of effort in [Bias](IER-bias.md) supplies no
+follows. The qualified use of effort in *IER-bias* supplies no
 freedom or effective-control verdict by itself.
 
 ## Freedom Reframed
@@ -306,9 +306,9 @@ Freedom is not:
 
 This metaphor illustrates owned deformation and inherited consequence.
 It supplies no independent definition of freedom, effective control, or
-responsibility. [Agency](IER-agency.md) and [Choice](IER-choice.md) retain
+responsibility. *IER-agency* and *IER-choice* retain
 the distinction between owned continuation, effective exercise, and owned
-foreclosure under live multiplicity; [Free Will](IER-free-will.md) explains
+foreclosure under live multiplicity; *IER-free-will* explains
 micro-adjustment without an additional executive.
 
 The ship adds an important temporal distinction: corrective activity can be
@@ -318,14 +318,14 @@ alter the conditions of further response. A delayed change of heading need
 not mean that present activity has made no difference.
 
 Within an independently qualifying continuing UEF, owned time-extended
-trajectory formation is [Diachronic Freedom](IER-diachronic-freedom.md).
+trajectory formation is *IER-diachronic-freedom*.
 Freedom describes that same physical activity under its ownership and temporal
 relations; it is not a further cause moving the rudder. The history-future
 boundary is where continuation occurs, not a controller component.
 
-The governor in [Cybernetics](IER-cybernetics.md) explains recurrent regulation.
-[Gymnast](IER-gymnast.md) isolates changing correction margins and conditional
-foreclosure; [Skydiving](IER-skydiving.md) connects steering to later consequence.
+The governor in *IER-cybernetics* explains recurrent regulation.
+*IER-gymnast* isolates changing correction margins and conditional
+foreclosure; *IER-skydiving* connects steering to later consequence.
 The [Billowed Sail](../examples/analogies/billowed-sail.md) distinguishes
 continuing drive, load-bearing, and reversible adjustment without continual
 irreversible rewriting. None establishes a UEF merely by exhibiting regulation,
@@ -395,8 +395,8 @@ Nothing stands outside it.
 ## Appendix A - Formal Sketch of the Curvature Analogy
 
 This is analogical notation for a declared physical comparison, not an
-empirical threshold or a new operator. [Math](IER-math.md) and
-[Collapse](IER-collapse.md) control typing and contraction.
+empirical threshold or a new operator. *IER-math* and
+*IER-collapse* control typing and contraction.
 
 Let:
 

@@ -133,7 +133,7 @@ structural product form nor cardinality of $A_{\text{pre}}(s)$ establishes that
 pathway by itself.
 
 It is not a measure of ordinary accommodation within an already qualifying
-UEF. [Slack](IER-slack.md#relational-accommodation-and-informational-slack)
+UEF. *IER-slack* (“Relational Accommodation and Informational Slack”)
 distinguishes broader relational accommodation from independent resolution of
 the operation's owned restriction. The latter is incompatible with qualification
 at that same scope and interval; accommodating another variation need not be.
@@ -277,7 +277,7 @@ Imagined futures are not foreclosed merely by ceasing to be imagined. The physic
 
 Suppose a qualifying operation anticipates crossing a bridge that is physically unavailable under the declared conditions. The imagined crossing can belong to its anticipated content while failing to correspond to any member of physical $A_{\text{UEF}}(s)$. Yet the present physical activity of planning can itself participate in the operation and alter its continuation. Content and the organization doing the anticipating have different roles.
 
-Learning that the bridge is unavailable does not, by itself, foreclose a previously reachable crossing: it may correct anticipation of an alternative that was already physically unavailable. Conversely, an independently established physical loss of a previously reachable crossing can change support whether or not it was anticipated. The event must meet the collapse owner's physical and temporal conditions; disappointment, a changed list, or an updated map cannot establish it.
+Learning that the bridge is unavailable does not, by itself, foreclose a previously reachable crossing: it may correct anticipation of an alternative that was already physically unavailable. Conversely, an independently established physical loss of a previously reachable crossing can change support whether or not it was anticipated. The event must meet the physical and temporal conditions in *IER-collapse*; disappointment, a changed list, or an updated map cannot establish it.
 
 ## Domain IV - Counterfactual Reference
 

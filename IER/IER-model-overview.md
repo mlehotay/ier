@@ -55,9 +55,9 @@ ier:
 ## Status, Scope, and Authority
 
 Named full-corpus owners fix the technical meanings used here. Grand Synthesis (*IER-grand-synthesis*) provides the connected explanation;
-[Theory](IER-theory.md) supplies foundational integration; this article states the premises needed for its own explanation.
+*IER-theory* supplies foundational integration; this article states the premises needed for its own explanation.
 
-This article compresses the accepted account and introduces no independent definition, threshold or mechanism. The [Specification](IER-specification.md) retains normative priority. The [Theory](IER-theory.md) integrates the physical relations with the defeasible abductive experiential identity proposal; an overview cannot turn that proposal into a deduction.
+This article compresses the accepted account and introduces no independent definition, threshold or mechanism. The *IER-specification* retains normative priority. The *IER-theory* integrates the physical relations with the defeasible abductive experiential identity proposal; an overview cannot turn that proposal into a deduction.
 
 ## Abstract
 
@@ -65,7 +65,7 @@ This overview separates physical qualification, actual succession, conditional f
 
 ## Orientation: One Operation, Several Descriptions
 
-Begin with physically instantiated configurations, lawful transitions and a justified candidate operation. Fix its variables, grain, interval, interventions and restriction independently of the desired experiential verdict. [Intrinsic Closure](IER-intrinsic-closure.md) describes the present-unity account: one self-updating organization whose activities jointly transform continuation conditions. The necessary support-factorization condition is withdrawn. [Ownership](IER-ownership.md) assesses non-externalizable bearing and resolution. [Processes](IER-processes.md) fixes constitutive membership through contribution, global bearing, joint resolution, diachronic uptake and common typing.
+Begin with physically instantiated configurations, lawful transitions and a justified candidate operation. Fix its variables, grain, interval, interventions and restriction independently of the desired experiential verdict. *IER-intrinsic-closure* describes the present-unity account: one self-updating organization whose activities jointly transform continuation conditions. The necessary support-factorization condition is withdrawn. *IER-ownership* assesses non-externalizable bearing and resolution. *IER-processes* fixes constitutive membership through contribution, global bearing, joint resolution, diachronic uptake and common typing.
 
 These are separate burdens. Feedback, correlation, connection, energy expenditure or a compelling self-report does not discharge them. An external influence can change an operation without becoming a member or completing its owned resolution.
 
@@ -75,13 +75,13 @@ For an operative transition relation $R$ on physically typed configurations $S$,
 
 $$ A(s)=\{s'\in S\mid (s,s')\in R\}. $$
 
-This is the outgoing successor fibre at $s$. *Choice Space* (*IER-choice-space*) describes configurations and transitions as a directed graph. *Topology* (*IER-topology*) concerns organized admissible continuation. These registers describe one physical structure; the fibre is not the whole graph, and a displayed route must respect the actual configuration-dependent transitions.
+This is the outgoing successor fibre at $s$. *IER-choice-space* describes configurations and transitions as a directed graph. *IER-topology* concerns organized admissible continuation. These registers describe one physical structure; the fibre is not the whole graph, and a displayed route must respect the actual configuration-dependent transitions.
 
-*Frontier Geometry* (*IER-frontier-geometry*) can describe directions, angles, spreads and margins where their physical interpretation is justified. Several successors may share one direction. A narrow cone, zero displayed margin or degenerate matrix therefore does not by itself prove support loss. Geometrical change and successor membership must be assessed separately.
+*IER-frontier-geometry* can describe directions, angles, spreads and margins where their physical interpretation is justified. Several successors may share one direction. A narrow cone, zero displayed margin or degenerate matrix therefore does not by itself prove support loss. Geometrical change and successor membership must be assessed separately.
 
 ## Ordinary Succession and Conditional Foreclosure
 
-Lawful successor realization can occur while relevant alternative reachability is preserved. *Curvature* (*IER-curvature*) and soft bonding describe reversible organization in their stated scopes. *Binding* (*IER-binding*) asks whether removal of participating structure would change admissible continuation; it is not already collapse, and does not itself establish that the bound structure can be physically removed reversibly.
+Lawful successor realization can occur while relevant alternative reachability is preserved. *IER-curvature* and soft bonding describe reversible organization in their stated scopes. *IER-binding* asks whether removal of participating structure would change admissible continuation; it is not already collapse, and does not itself establish that the bound structure can be physically removed reversibly.
 
 When an independently justified collapse occurs, the relevant comparison shows atomic irreversible foreclosure of a connected reachable region. A complete episode can include welding, propagation and sedimentation in their distinct roles. The strict before-after inclusion concerns the same physically comparable root and domain, rather than arbitrary fibres at two different configurations.
 
@@ -89,15 +89,15 @@ Continuation is not a succession of compulsory collapses. Previously inherited c
 
 ## History, Trajectories and Numerical Identity
 
-Physically effective history shapes present continuation. Records and storage can be part of physical organization; they are not containers holding earlier experience. *Memory* (*IER-memory*) concerns contingent present experiential re-entry, rather than every historical influence.
+Physically effective history shapes present continuation. Records and storage can be part of physical organization; they are not containers holding earlier experience. *IER-memory* concerns contingent present experiential re-entry, rather than every historical influence.
 
-A *Trajectory* (*IER-trajectory*) describes ordered actual continuation. Structural signatures compress recurring geometry under their stated models; neither a trajectory nor a signature exhausts every counterfactual distinction in continuation.
+A *IER-trajectory* describes ordered actual continuation. Structural signatures compress recurring geometry under their stated models; neither a trajectory nor a signature exhausts every counterfactual distinction in continuation.
 
-[Continuity](IER-continuity.md) requires all five stage conditions: continuous owned closure, operational successor production, typed consequence inheritance, operation-mediated change, and unique successor and predecessor in a pre-fixed comparison domain. Turnover can preserve this relation; resemblance, replay, dormant capacity and a selected path cannot substitute for it. Organizational regime change is distinct from constitutive cessation. A qualifying gap ends the token, while other failed clauses can end it without a gap.
+*IER-continuity* requires all five stage conditions: continuous owned closure, operational successor production, typed consequence inheritance, operation-mediated change, and unique successor and predecessor in a pre-fixed comparison domain. Turnover can preserve this relation; resemblance, replay, dormant capacity and a selected path cannot substitute for it. Organizational regime change is distinct from constitutive cessation. A qualifying gap ends the token, while other failed clauses can end it without a gap.
 
 ## Cognition and Human-Scale Appearance
 
-*Cognition* (*IER-cognition*) jointly requires reproduction, participation, frontier relevance and reversible organization. Imagination, planning, interpretation and memory name conditional roles whose ordinary labels do not automatically satisfy that conjunction. A larger activity can also contain a separately identified foreclosure episode.
+*IER-cognition* jointly requires reproduction, participation, frontier relevance and reversible organization. Imagination, planning, interpretation and memory name conditional roles whose ordinary labels do not automatically satisfy that conjunction. A larger activity can also contain a separately identified foreclosure episode.
 
 | Explanatory question | Maintained account and limit |
 | --- | --- |
@@ -108,7 +108,7 @@ A *Trajectory* (*IER-trajectory*) describes ordered actual continuation. Structu
 | What changed through action? | Ordinary activity and collapse-related propagated effects must be distinguished. |
 | What persists? | Recurring organization can describe traits; numerical identity requires the full stage relation. |
 
-These examples preserve the earlier layered intuition without claiming a complete qualitative correspondence. *Agency* (*IER-agency*) is derived capacity within a qualifying UEF, rather than a selector added to physical dynamics.
+These examples preserve the earlier layered intuition without claiming a complete qualitative correspondence. *IER-agency* is derived capacity within a qualifying UEF, rather than a selector added to physical dynamics.
 
 ## Differentiated Activity and Descriptive Adequacy
 

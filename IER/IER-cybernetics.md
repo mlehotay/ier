@@ -151,25 +151,25 @@ In this functional sense, regulation is compatible with IER's rejection of
 an inner chooser. Physical controller components can exist; the rejection
 concerns an additional selector standing apart from the operation's dynamics.
 
-The [Gymnast](IER-gymnast.md) brings that analogy to trajectory formation.
+The *IER-gymnast* brings that analogy to trajectory formation.
 In the stipulated correction case, bodily conditions affect ongoing adjustment,
 and the adjustment changes later conditions and correction margins. If the
 full UEF and continuity conditions independently hold, that owned time-extended
-formation is [Diachronic Freedom](IER-diachronic-freedom.md). Freedom names the
+formation is *IER-diachronic-freedom*. Freedom names the
 process under its ownership and temporal relations; it does not supply a
 second cause of bodily correction.
 
-[Ship Steering](IER-ship-steering.md) adds delayed response under inherited
+*IER-ship-steering* adds delayed response under inherited
 momentum. Regulation can be effective before a visible redirection appears.
-[Skydiving](IER-skydiving.md) extends the illustration to steering under
+*IER-skydiving* extends the illustration to steering under
 inherited conditions and later consequence. Touchdown is not an automatic
 identification of collapse, ratification, and historical incorporation.
 
 The history-future boundary is the locus of this ongoing physical activity,
 not a governor installed inside the subject. Reversible shaping can contribute
-without a fresh irreversible event. [Choice](IER-choice.md) proper occurs only
-where live alternatives undergo owned foreclosure. [Free Will](IER-free-will.md)
-explains micro-adjustment and [Closure Under Consequence](IER-closure-under-consequence.md)
+without a fresh irreversible event. *IER-choice* proper occurs only
+where live alternatives undergo owned foreclosure. *IER-free-will*
+explains micro-adjustment and *IER-closure-under-consequence*
 explains produced and inherited continuation. Neither the feedback analogy nor
 the success of a correction establishes experiential qualification.
 
@@ -311,7 +311,7 @@ Modularity, buffering, checkpointing, remote storage, reversible simulation, and
 
 A corporation senses market conditions, preserves internal variables, coordinates action, records history, allocates resources, adapts strategy, and attempts to continue. It is cybernetic in a broad and useful sense.
 
-Delegation, departments, contracts, courts, personnel replacement, capital markets and dissolution motivate questions about corporate resolution. Those organizational labels alone do not demonstrate independence-preserving slack. An exclusion would require showing how the same relevant burden is localized, deferred or independently completed while preserving the candidate's successor-producing organization at justified scope and interval. Coordination alone establishes neither a collective subject nor its absence; the conditional argument in [Corporations](IER-corporations.md) retains that physical burden.
+Delegation, departments, contracts, courts, personnel replacement, capital markets and dissolution motivate questions about corporate resolution. Those organizational labels alone do not demonstrate independence-preserving slack. An exclusion would require showing how the same relevant burden is localized, deferred or independently completed while preserving the candidate's successor-producing organization at justified scope and interval. Coordination alone establishes neither a collective subject nor its absence; the conditional argument in *IER-corporations* retains that physical burden.
 
 IER therefore distinguishes a system that shapes constraint for subjects from a system that bears intrinsic constraint as a subject. Ordinary institutional regulation provides no bridge from the first to the second.
 

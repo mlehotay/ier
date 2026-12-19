@@ -254,7 +254,7 @@ occurs, is foreclosure; welding incorporates its result.
 Curvature is not freedom by itself.
 
 Geometric deformation can describe an aspect of owned diachronic freedom;
-it does not replace that owner’s conditions or require every lawful action
+it does not replace the conditions of *IER-diachronic-freedom* or require every lawful action
 to instantiate this entire sequence.
 
 ## Curvature and Action

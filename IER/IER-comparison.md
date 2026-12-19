@@ -40,11 +40,11 @@ ier:
 
 ## Status, Scope, and Authority
 
-Named full-corpus owners fix the technical meanings used here. [Theory](IER-theory.md) provides the public integrated account; this article states the premises needed for its own explanation.
+Named full-corpus owners fix the technical meanings used here. *IER-theory* provides the public integrated account; this article states the premises needed for its own explanation.
 
 This document compares IER with selected theories, theory families, metaphysical
 positions, and research programs concerning experience or consciousness. It
-applies the methodological constraints of *IER rubric*.
+applies the methodological constraints of *IER-rubric*.
 
 It:
 
@@ -57,7 +57,7 @@ It:
 The profiles are concise reconstructions, not substitutes for the cited primary
 literature. Rapidly developing theories must be read relative to the versions
 identified here. IER's own profile is constrained by the IER canon; if it
-conflicts with the *IER specification*, the specification prevails.
+conflicts with the *IER-specification*, the specification prevails.
 
 
 Every row should be read under one or more of these labels:
@@ -365,7 +365,7 @@ ordinary fallible evidence.
 
 ## The IER Premises Used in Comparison
 
-[Intrinsic Closure](IER-intrinsic-closure.md), [Ownership](IER-ownership.md), [Processes](IER-processes.md) and [Continuity](IER-continuity.md) answer separate physical questions. Passing an outgoing-support test alone does not establish a subject. The experience-as-process identity remains *abductive and a posteriori* (*IER-identity*), rather than a deduction from the physical schema.
+*IER-intrinsic-closure*, *IER-ownership*, *IER-processes* and *IER-continuity* answer separate physical questions. Passing an outgoing-support test alone does not establish a subject. The experience-as-process identity remains *abductive and a posteriori* (*IER-identity*), rather than a deduction from the physical schema.
 
 Several structures can jointly bind within one operation, and local regime change does not automatically end the token. No ban on physical representation, symbolic comparison, timing or stochastic description follows from rejecting an extra observer. Qualitative correspondence and complete physical instantiation remain independent burdens. Comparisons must use these full premises rather than an abbreviated “single regime” slogan.
 

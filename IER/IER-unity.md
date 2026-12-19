@@ -46,7 +46,7 @@ It:
 
 All authority over experiential identity remains in the Specification.
 The structural conditions discussed here remain governed by
-*IER coherence*, *IER intrinsic closure*, and the other canonical
+*IER-coherence*, *IER-intrinsic-closure*, and the other canonical
 definition owners.
 
 The explanatory account describes physical organization and persistence
@@ -157,8 +157,8 @@ express this relation. Neither shared scarcity, reciprocal regulation, nor
 molecular binding competition alone establishes constitutive membership or experiential
 qualification. The hypothesis's universal necessity and sufficiency remain
 unsettled, and a molecular count does not redefine experiential organizational
-margin. `IER-competition.md` develops the proposed correspondence;
-`IER-semaphores.md` develops the proposal that physical successor
+margin. *IER-competition* develops the proposed correspondence;
+*IER-semaphores* develops the proposal that physical successor
 indicators gate pathways through site retention and relocation, with their
 coordination described through frontier geometry, bias, and curvature. These
 remain proposed physical aspects of the account. Neither article supplies an
@@ -177,7 +177,7 @@ A member is proposed as a temporally located process occurrence or role.
 Earlier organization produces its participation, and it contributes to later
 organization. The relevant domain must be derived from a justified relation,
 not identified by stipulation with the live outline, causal neighborhood or
-whole simulation. [Processes](IER-processes.md#general-organizational-membership)
+whole simulation. *IER-processes* (“General Organizational Membership”)
 explains this development question and its distinction from full UEF membership.
 
 Intrinsic constraint remains a further physical assessment. The hypothesis
@@ -199,7 +199,7 @@ Those activities transform conditions governing later activity. Variables
 describe the conditions; processes perform the transformations. A steady
 concentration can involve continuing consumption and replenishment, so an
 unchanged measured value need not mean inactivity. These distinctions follow
-[Processes](IER-processes.md#configurations-variables-and-processes).
+*IER-processes* (“Configurations, Variables, and Processes”).
 
 Changing continuation conditions does not by itself establish production or
 maintenance of constitutive organization. Consuming a shared reagent can
@@ -232,7 +232,7 @@ sedimented substrate. Inherited organization can condition continuation beyond
 current membership, and several operations can use common substrate. Retained
 capacity alone does not individuate the currently occurring operation.
 
-[Ownership](IER-ownership.md#core-relation-where-the-restriction-is-borne)
+*IER-ownership* (“Core Relation: Where the Restriction Is Borne”)
 distinguishes supplied conditions from external resolution. A supplier or bath
 can affect activity, receive its effects and be indispensable while resolving
 its relevant continuation separately. Removal effects therefore do not decide
@@ -242,7 +242,7 @@ may have relocated the resolver instead. The comparison needs common physical
 typing and a justified interval, grain and intervention context. It is not a
 completed boundary algorithm.
 
-The [membership relation](IER-processes.md#the-full-membership-relation)
+The membership relation (“The Full Membership Relation” in *IER-processes*)
 retains all five clauses: constitutive contribution, global bearing, joint
 resolution, diachronic uptake and common typing. Reciprocal influence alone
 does not supply their conjunction. Participation and attention concern
@@ -260,13 +260,13 @@ can also persist together. The relevant questions concern what produces later
 organization and how earlier consequences remain physically effective within it.
 
 Local uptake helps specify a process's membership role. It does not establish
-the full [continuity relation](IER-continuity.md): continuous owned closure,
+the full continuity relation (*IER-continuity*): continuous owned closure,
 successor production, typed consequence inheritance, operation-mediated change
 and two-sided uniqueness. Repeated local organization, endpoint resemblance,
 copied records, memories and retained substrate cannot bridge a failed stage
 relation. Effective inheritance need not involve fresh collapse at every advance.
 
-[Closure under consequence](IER-closure-under-consequence.md) synthesizes the
+*IER-closure-under-consequence* synthesizes the
 assessed organization, production and inheritance within one operation. It
 cannot establish its own premises. The account must trace physical uptake
 without assuming the same-token verdict that the full relation is meant to
@@ -532,7 +532,7 @@ substitutable for regime unity.
 ## Explanatory Scope and Continuing Research
 
 The persistence-first account supplies unity's place within qualification and
-individuation. [Theoretical Completion](IER-theoretical-completion.md) separates
+individuation. *IER-theoretical-completion* separates
 that formulation from the evidence needed for particular physical applications.
 
 Applications and further assessment must justify their claims concerning:

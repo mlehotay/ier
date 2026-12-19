@@ -42,11 +42,11 @@ ier:
 
 ## Status, Scope, and Authority
 
-Named full-corpus owners fix the technical meanings used here. [Theory](IER-theory.md) provides the public integrated account; this article states the premises needed for its own explanation.
+Named full-corpus owners fix the technical meanings used here. *IER-theory* provides the public integrated account; this article states the premises needed for its own explanation.
 
 The target is selected arguments in Marshall McLuhan's *Understanding Media: The Extensions of Man* (1964), especially chapters 1 and 2 and the introduction's electronic interdependence discussion. This is a bounded reconstruction, not an endorsement of technological determinism or a complete history of media.
 
-[Representation](IER-representation.md), *Attention* (*IER-attention*), *Behaviour Layer* (*IER-behaviour-layer*), [Social Systems](IER-social-systems.md) and [Continuity](IER-continuity.md) retain their respective meanings. The comparisons introduce no collective experiencer, new semantic substance or quantitative media law.
+*IER-representation*, *IER-attention*, *IER-behaviour-layer*, *IER-social-systems* and *IER-continuity* retain their respective meanings. The comparisons introduce no collective experiencer, new semantic substance or quantitative media law.
 
 ## Abstract
 
@@ -62,7 +62,7 @@ Sources: [chapter 1 primary excerpt hosted by MIT](https://web.mit.edu/allanmc/w
 
 ## Representation Before a Social Conclusion
 
-[Representation](IER-representation.md) treats preservation of selected organizational relations across transformation under a declared mapping and task. A present trace can support reconstruction without reproducing the target operation or guaranteeing accurate correspondence.
+*IER-representation* treats preservation of selected organizational relations across transformation under a declared mapping and task. A present trace can support reconstruction without reproducing the target operation or guaranteeing accurate correspondence.
 
 A channel can make some relations explicit and leave others to a receiver. Timing, sequencing, spatial relations, revisability and access are possible dimensions. Their actual preservation depends on implementation, conventions, capabilities and use. A text can include a diagram; a recording can be indexed; speech can be scripted. Medium names alone are inadequate physical specifications.
 

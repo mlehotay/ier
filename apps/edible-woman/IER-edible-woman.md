@@ -450,7 +450,7 @@ The cake condenses this history into action. Its construction follows a recogniz
 - Peter's departure changes the continuation;
 - Marian's hunger and eating register another reorganization.
 
-None of this requires a selector outside the pipeline. Under the stipulated reading, the action can be described as authored because Marian bears and redistributes the relevant constraint across the trajectory; its depiction does not independently establish physical ownership. The cake is not proof that she was previously non-agentive. It is a new organization of agency that makes direct refusal more available than displaced refusal.
+Under the stipulated reading, the confrontation is interpreted through trajectory authorship because Marian bears and redistributes the relevant constraint across the course of activity. The depicted sequence does not independently establish physical ownership or a technical action episode. The cake is not proof that she was previously non-agentive. It is a new organization of agency that makes direct refusal more available than displaced refusal.
 
 ### Disengagement and Rebinding
 

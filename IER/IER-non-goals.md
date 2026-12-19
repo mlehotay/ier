@@ -54,7 +54,7 @@ IER characterizes the unity, ownership boundary, constitutive participation, qua
 Its positive case is abductive and a posteriori. The physical regime can be specified without using experience as a physical input, but physical specifiability does not deductively prove the identity claim.
 
 The non-goals below preserve that project’s form and boundary.
-[Theoretical Completion](IER-theoretical-completion.md) explains why continuing
+*IER-theoretical-completion* explains why continuing
 physical attribution and critical evaluation do not make the central account
 an unfinished theory.
 

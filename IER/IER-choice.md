@@ -73,7 +73,7 @@ All uses of *information*, *informational structure*, *choice space*, *state*, *
 They refer exclusively to:
 
 > physically instantiated state distinctions that modulate a system’s own future dynamics under intrinsic constraint,
-> as defined in [*Physical Information*](IER-specification.md#physical-information-derived).
+> as defined in “Physical Information (Derived)” in *IER-specification*.
 
 No representational, semantic, deliberative, or epistemic notions are introduced.
 
@@ -251,17 +251,17 @@ An ongoing correction does not require an extra chooser to make physical
 regulation effective. Current organization shapes the response to physical
 conditions, and the response changes the conditions of subsequent activity.
 Within a qualifying continuing UEF, owned trajectory formation is part of
-*Diachronic Freedom*. Freedom describes that activity;
+*IER-diachronic-freedom*. Freedom describes that activity;
 it does not add a cause behind it.
 
-The *Gymnast* illustrates the distinction. Adjustments can change
+The *IER-gymnast* illustrates the distinction. Adjustments can change
 the margins for several landing families while those families remain reachable.
 An owned irreversible loss of live alternatives is the further event of choice
 proper. Ordinary correction, a realized successor, and an irreversible choice
-must therefore be assessed separately. *Free Will* develops
+must therefore be assessed separately. *IER-free-will* develops
 micro-adjustment without a separate executive.
 
-*Skydiving* keeps that extended activity distinct from the
+*IER-skydiving* keeps that extended activity distinct from the
 final landing. Touchdown does not itself establish a fresh foreclosure, and
 it does not exhaust the earlier shaping or later inherited consequence.
 

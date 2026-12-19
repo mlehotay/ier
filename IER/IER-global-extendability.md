@@ -77,7 +77,7 @@ then some global continuation must realize it
 Pointwise product support permits combination of represented subsystem
 successors at that frontier. It does not guarantee a further global trajectory.
 
-However, *Non Product State Spaces* establishes that admissible futures need not factorize into independently combinable subsystem continuations.
+However, *IER-non-product-state-spaces* establishes that admissible futures need not factorize into independently combinable subsystem continuations.
 
 Within such structures:
 
@@ -90,7 +90,7 @@ This document clarifies that distinction.
 
 ## Reachability Is Not Extendability
 
-*Reachability Margin* defines reachability as a binary boundary condition:
+*IER-reachability-margin* defines reachability as a binary boundary condition:
 
 ```text id="7m2r5w"
 reachable
@@ -111,7 +111,7 @@ It does not guarantee:
 * coherent propagation,
 * or participation in any globally sustainable trajectory.
 
-As *Stabilization* states:
+As *IER-stabilization* states:
 
 > “Immediate reachability does not guarantee continued existence of admissible successors.”
 
@@ -199,7 +199,7 @@ cannot coexist globally
 
 Some combinations fail to belong to the admissible successor structure even while remaining locally coherent.
 
-As established in *Non Product State Spaces*:
+As established in *IER-non-product-state-spaces*:
 
 > Individually projected results need not coexist in one globally admissible successor.
 
@@ -276,7 +276,7 @@ These layers must not be conflated.
 
 ## Extendability and Stabilization
 
-*Stabilization* defines stabilization in terms of extendable trajectories supporting coherent continuation under intrinsic constraint.
+*IER-stabilization* defines stabilization in terms of extendable trajectories supporting coherent continuation under intrinsic constraint.
 
 The stabilization set is $\Upsilon(A_{t^+})$.
 
@@ -304,7 +304,7 @@ Only the local continuation fails to participate in any extendable admissible tr
 
 ## Extendability and Settlement
 
-[Settlement](IER-settlement.md#what-settlement-is-minimal-definition) uses a
+*IER-settlement* (“What Settlement Is (Minimal Definition)”) uses a
 bounded sense: irreversible foreclosure has left a single dynamically supportable
 continuation in a declared comparison domain. Ordinary realization of one
 successor is insufficient; already-singular continuation need not involve a
@@ -329,7 +329,7 @@ Static nonmembership in the extendable set is not removal of a previously
 admissible physical successor. Settlement or collapse additionally requires
 actual irreversible contraction under a physically justified comparison.
 
-As *Resolution* emphasizes:
+As *IER-resolution* emphasizes:
 
 > Generic physical resolution need not be experiential agency.
 

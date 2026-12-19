@@ -84,7 +84,7 @@ inventory of all possible organizational patterns.
 | Excursion | Departure and return within ongoing organization | Temporary deviation without regime replacement | Returning pattern within state evolution |
 | Navigation | Reversible frontier-relevant organization and continuation | Participation, binding, soft bonding, or curvature before any collapse in that episode | Can occur during within-regime evolution; no selector |
 | Successor realization | State and actual operative successor | Lawful continuation actually occurs | Does not entail atomic foreclosure |
-| Pipeline resolution | Ordered transformations in a conditional episode | Reproduction through sedimentation in the pipeline owner's order | Not required at every successor; can preserve a regime |
+| Pipeline resolution | Ordered transformations in a conditional episode | Reproduction through sedimentation in the order described in *IER-pipeline* | Not required at every successor; can preserve a regime |
 | Collapse | Operative reachability before and after a physical event | Atomic irreversible membership contraction | Distinct from cost change, welding, generic breakdown, and cessation |
 | Organizational transition | Organization before, during, and after reconfiguration | Specified organization changes, is restored, or is stabilized | Broad family; need not replace regime or contain collapse |
 | Regime transition | Different persistent experiential organizations connected by an interval | Regime replacement | Subtype of organizational transition; token may persist |

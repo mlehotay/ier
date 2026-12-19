@@ -63,9 +63,9 @@ Constraint does not act, push, evaluate or choose.
 
 ### Structural Clarifications
 
-* *Slack* is independence-preserving absorption, localization, deferral or
+* *IER-slack* is independence-preserving absorption, localization, deferral or
   external resolution in the pre-UEF domain.
-* *Saturation* is exhaustion of those pathways, not fewer reachable futures.
+* *IER-saturation* is exhaustion of those pathways, not fewer reachable futures.
 
 Neither multiplicity nor saturation establishes a UEF. Ownership, bilateral
 constitutive membership, continuity and the identity proposal retain their

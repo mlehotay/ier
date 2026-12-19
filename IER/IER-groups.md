@@ -41,9 +41,9 @@ ier:
 
 ## Status, Scope, and Authority
 
-Named full-corpus owners fix the technical meanings used here. [Theory](IER-theory.md) provides the public integrated account; this article states the premises needed for its own explanation.
+Named full-corpus owners fix the technical meanings used here. *IER-theory* provides the public integrated account; this article states the premises needed for its own explanation.
 
-This article examines coordination regimes, rather than assert an empirical survey of every group. *Relationships* (*IER-relationships*) owns relational descriptions; [Ownership](IER-ownership.md), [Processes](IER-processes.md) and [Continuity](IER-continuity.md) own physical qualification. Group labels add no subject criterion or ethical prescription.
+This article examines coordination regimes, rather than assert an empirical survey of every group. *IER-relationships* owns relational descriptions; *IER-ownership*, *IER-processes* and *IER-continuity* own physical qualification. Group labels add no subject criterion or ethical prescription.
 
 ## Abstract
 
@@ -51,7 +51,9 @@ Role- and norm-mediated group coordination does not by itself establish collecti
 
 ## Regime Identification
 
-In the role-mediated group case, participants coordinate through roles, norms, artifacts and procedures. Persistence of the organization can outlast a participant and can be represented as one agent. Such organizational unity is not evidence of a UEF by itself.
+In the role-mediated group case, participants coordinate through roles, norms, artifacts and procedures. Persistence of the organization can outlast a participant and can be represented as one agent. Such organizational unity is not evidence of a UEF by itself. A recurring
+procedure can organize a different participation-relative situation at each
+encounter, even with the same participants and setting.
 
 People in groups can also form friendships, exchange vulnerability and reshape one another's practical continuations. Group coordination is compatible with those relations; the earlier claim that groups never accommodate another's intrinsic constraint was unwarranted. Neither accommodation nor intimacy fuses experiential tokens.
 
@@ -77,7 +79,7 @@ This is a conditional comparison, not a diagnosis or a rule placing every mediat
 
 Misaligned roles, excessive demands and constrained exit can damage coordination and can harm qualifying participants where the ethical conditions are established. Organizational breakdown does not by itself prove UEF collapse, nor does continuing institutional function establish participants' safety.
 
-*Ethics* (*IER-ethics*) and *Responsibility* (*IER-responsibility*) retain their normative premises. Lack of demonstrated collective experience does not erase legal accountability, moral wrongs or the effects of organizational action. Standing is not summed upward from members or discounted through an efficiency description.
+*IER-ethics* and *IER-responsibility* retain their normative premises. Lack of demonstrated collective experience does not erase legal accountability, moral wrongs or the effects of organizational action. Standing is not summed upward from members or discounted through an efficiency description.
 
 ## Neighboring Regimes and Summary
 

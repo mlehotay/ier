@@ -40,11 +40,11 @@ ier:
 
 ## Status, Scope, and Authority
 
-Named full-corpus owners fix the technical meanings used here. [Theory](IER-theory.md) provides the public integrated account; this article states the premises needed for its own explanation.
+Named full-corpus owners fix the technical meanings used here. *IER-theory* provides the public integrated account; this article states the premises needed for its own explanation.
 
-[Continuity](IER-continuity.md) fixes the canonical specious-present meaning. It concerns physically coherent operation across nonzero duration, without assigning a universal measured minimum. This article's phenomenological proposal is additional explanatory work, rather than a replacement definition.
+*IER-continuity* fixes the canonical specious-present meaning. It concerns physically coherent operation across nonzero duration, without assigning a universal measured minimum. This article's phenomenological proposal is additional explanatory work, rather than a replacement definition.
 
-*Time* (*IER-time*) describes operation-relative temporal asymmetry. Clock-indexed physical description and physically implemented buffering or timing are permitted. They are not a container holding earlier experience or a sufficient subject criterion.
+*IER-time* describes operation-relative temporal asymmetry. Clock-indexed physical description and physically implemented buffering or timing are permitted. They are not a container holding earlier experience or a sufficient subject criterion.
 
 ## Abstract
 
@@ -64,15 +64,15 @@ Second, this article proposes that actively co-determining organization may cont
 
 ## Reversible Co-Determination and Integration Envelopes
 
-*Integration Envelopes* (*IER-integration-envelopes*) describes recoverability of a locally reversible organization before its relaxation or foreclosure. Current participation, binding, soft bonding and curvature can sustain related structure while the relevant alternatives remain reachable.
+*IER-integration-envelopes* describes recoverability of a locally reversible organization before its relaxation or foreclosure. Current participation, binding, soft bonding and curvature can sustain related structure while the relevant alternatives remain reachable.
 
-An earlier syllable can still condition the organization of a word without an earlier experience being replayed. A current record or buffer can physically support that organization, but neither its presence nor its absence establishes qualifying operation. *Memory* (*IER-memory*) concerns present episodic re-entry; effective history is broader than recall.
+An earlier syllable can still condition the organization of a word without an earlier experience being replayed. A current record or buffer can physically support that organization, but neither its presence nor its absence establishes qualifying operation. *IER-memory* concerns present episodic re-entry; effective history is broader than recall.
 
 Envelope loss concerns the specified recoverable organization. It does not prove that every causal effect elsewhere has vanished, that all memory is impossible, or that the UEF token ended.
 
 ## Salience and Joint Recruitment
 
-*Salience* (*IER-salience*) describes graded recruitment organization. Stronger recruitment may help related elements remain jointly consequential, or may disrupt their organization. Neither direction is a universal law of felt thickness.
+*IER-salience* describes graded recruitment organization. Stronger recruitment may help related elements remain jointly consequential, or may disrupt their organization. Neither direction is a universal law of felt thickness.
 
 A melody example makes the comparison concrete. Suppose earlier-note effects remain physically effective while current notes recruit one organized phrase. That supports a co-determination description. If attention changes and the phrase organization disperses, that local organization may cease to be recoverable even though records and other historical effects remain. The listener's numerical identity must be assessed separately.
 
@@ -80,7 +80,7 @@ A melody example makes the comparison concrete. Suppose earlier-note effects rem
 
 A particular reversible organization can end through relaxation, reconfiguration or foreclosure under the respective owners. Collapse is atomic irreversible support loss at a physically justified comparison. It does not imply that all organization in the UEF loses coherence or that the entire present ends.
 
-[Event Segmentation](IER-event-segmentation.md) separately proposes how propagated, cognitively registered consequences can articulate a collapse-associated event boundary. A perceptual or narrative boundary can also be described without establishing that physical foreclosure occurred. Event segmentation is therefore not a stopwatch for constitutive windows.
+*IER-event-segmentation* separately proposes how propagated, cognitively registered consequences can articulate a collapse-associated event boundary. A perceptual or narrative boundary can also be described without establishing that physical foreclosure occurred. Event segmentation is therefore not a stopwatch for constitutive windows.
 
 ## Nested Scales and External Scaffolding
 

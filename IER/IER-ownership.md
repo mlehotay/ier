@@ -124,6 +124,8 @@ recruitment and release; neither anatomy nor all causal dependence defines
 the subject's membership scope.
 
 An influence on the operation need not be a member or owner of it.
+*IER-authorship* asks how the incorporated effects of
+earlier owned foreclosure shape the current course within the same token.
 
 ## Ownership, Agency, and Access
 
@@ -245,5 +247,5 @@ preserving the distinct obligations of membership and ownership.
 
 Ownership is not endorsement, responsibility, desert, or permission. Experiential
 standing does not scale with clarity of mineness, recall, or effective control.
-The ethical owner governs harm and responsibility; this translation provides
+*IER-ethics* gives the conditions for harm and responsibility; this translation provides
 no clinical classification or independent moral verdict.

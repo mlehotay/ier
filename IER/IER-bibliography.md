@@ -8,7 +8,7 @@
 ## Status, Scope, and Authority
 
 This non-normative, non-criterial reading guide introduces no theory or criteria. The
-[Specification](IER-specification.md) governs IER's normative commitments;
+*IER-specification* governs IER's normative commitments;
 canonical definition owners govern their physical relations.
 
 ## Purpose and Use
@@ -25,7 +25,7 @@ proposal need not add a separate bearer behind that occurrence. A *process*
 continues through time and can change while continuing. Those distinctions,
 rather than familiarity with technical vocabulary, are the starting point.
 
-The [Specification](https://github.com/mlehotay/ier/blob/main/IER/IER-specification.md) controls IER's normative commitments;
+The *IER-specification* controls IER's normative commitments;
 canonical definition owners control their physical relations. This list adds
 no theory or empirical attribution rule. Readers already comfortable with the
 debates can instead use [IER in Philosophical Context: A Reading Map](https://github.com/mlehotay/ier/blob/main/apps/philosophy/IER-philosophy-of-mind-curriculum.md)
@@ -35,8 +35,8 @@ to enter by argument, precedent or objection.
 
 ### Meet the Proposal in IER's Own Words
 
-Begin with the [Quick Start](https://github.com/mlehotay/ier/blob/main/IER/IER-quick-start.md), then the [Précis](https://github.com/mlehotay/ier/blob/main/IER/IER-precis.md).
-Use the [Specification](https://github.com/mlehotay/ier/blob/main/IER/IER-specification.md) to check the identity commitment,
+Begin with the *IER-quick-start*, then the *IER-precis*.
+Use the *IER-specification* to check the identity commitment,
 UEF conditions and inference limits as questions arise; a first reading need
 not master every definition.
 
@@ -96,7 +96,7 @@ James DiFrisco, “Biological Processes: Criteria of Identity and Persistence”
 (2018), in *Everything Flows*, 76-95,
 [DOI](https://doi.org/10.1093/oso/9780198779636.003.0004), is a useful next reading
 for separating identification at one stage from persistence between stages.
-Return to [IER Continuity](https://github.com/mlehotay/ier/blob/main/IER/IER-continuity.md): its produced-and-inherited
+Return to *IER-continuity*: its produced-and-inherited
 relation includes continuous owned closure and unique qualifying continuation
 in both directions. Recurrence, memory and retained capacity alone do not
 establish that relation. Biological or personal continuity can answer different
@@ -274,7 +274,7 @@ Sebo, J. (2025). *The moral circle: Who matters, what matters, and why*. W. W. N
 
 ## Comparisons, Examples and Source Limits
 
-[Kierkegaard](https://github.com/mlehotay/ier/blob/main/IER/IER-kierkegaard.md) and [McLuhan](https://github.com/mlehotay/ier/blob/main/IER/IER-mcluhan.md) reconstruct
+*IER-kierkegaard* and *IER-mcluhan* reconstruct
 selected primary passages in their own contexts. Their source links and
 comparison limits remain with those articles. Existential self-relation,
 media participation and IER's numerical subject identity are different relations.

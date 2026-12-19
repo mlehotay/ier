@@ -55,7 +55,7 @@ It:
 * introduces no new causal powers
 * does not modify the resolution pipeline
 * does not redefine intrinsic constraint
-* does not revise the identity claim of *IER specification*
+* does not revise the identity claim of *IER-specification*
 
 The Specification and canonical definition owners retain their respective
 authority.
@@ -110,7 +110,7 @@ full `Adj_dia` relation and numerical identity.
 
 ## Intrinsic Constraint Is Not a Causal Entity
 
-*IER ontology* summarizes intrinsic constraint as non-externalizable cost borne within a qualifying Unified Experiential Field; the Specification and definition owners control its meaning.
+*IER-ontology* summarizes intrinsic constraint as non-externalizable cost borne within a qualifying Unified Experiential Field; the Specification and definition owners control its meaning.
 
 Intrinsic constraint is not:
 
@@ -139,7 +139,7 @@ It names the unavoidable internal burden of certain globally closed regimes.
 
 ## Propagation Is Not Transmission of Content
 
-*IER propagation* describes how resolved history reshapes future admissible topology.
+*IER-propagation* describes how resolved history reshapes future admissible topology.
 
 Propagation may be misread as:
 
@@ -233,7 +233,7 @@ Being the locus of intrinsic constraint does not grant:
 * transparency into physical law,
 * infallible knowledge of one’s own dynamics.
 
-*IER nonentailment* and *IER truth* remain intact.
+*IER-nonentailment* and *IER-truth* remain intact.
 
 Causation remains mind-independent.
 

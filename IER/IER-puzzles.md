@@ -41,7 +41,7 @@ ier:
 
 ## Status, Scope, and Authority
 
-Named full-corpus owners fix the technical meanings used here. [Theory](IER-theory.md) provides the public integrated account; this article states the premises needed for its own explanation.
+Named full-corpus owners fix the technical meanings used here. *IER-theory* provides the public integrated account; this article states the premises needed for its own explanation.
 
 This document is an explanatory map of how IER bears on several classic problems, arguments, and thought experiments concerning consciousness. It introduces no new ontological primitives, experiential criteria, thresholds, diagnostics, or grounds of ethical standing. It neither establishes nor revises the IER identity claim. It applies that claim conditionally and distinguishes what follows from it from what remains an independent philosophical or empirical question.
 
@@ -65,9 +65,9 @@ These differences matter. A representation is not an instantiation. Behavioral, 
 
 ## The Conditional Physical and Identity Premises
 
-The identity proposal applies to a qualifying operation, not any causally connected system or computational description. [Intrinsic Closure](IER-intrinsic-closure.md), [Ownership](IER-ownership.md) and [Processes](IER-processes.md) retain their separate burdens. [Continuity](IER-continuity.md) requires all five clauses: continuous owned closure, operational production, typed inheritance, operation-mediated change and two-sided uniqueness. Ordinary succession need not contain fresh collapse.
+The identity proposal applies to a qualifying operation, not any causally connected system or computational description. *IER-intrinsic-closure*, *IER-ownership* and *IER-processes* retain their separate burdens. *IER-continuity* requires all five clauses: continuous owned closure, operational production, typed inheritance, operation-mediated change and two-sided uniqueness. Ordinary succession need not contain fresh collapse.
 
-*Identity* (*IER-identity*) distinguishes the abductive, a posteriori experiential proposal from the physical relation schema. The modal arguments below are conditional consequences of that proposal, not independent proof of it. Complete qualitative correspondence remains open even where an identity commitment excludes freely varying experience at fixed complete constitutive organization.
+*IER-identity* distinguishes the abductive, a posteriori experiential proposal from the physical relation schema. The modal arguments below are conditional consequences of that proposal, not independent proof of it. Complete qualitative correspondence remains open even where an identity commitment excludes freely varying experience at fixed complete constitutive organization.
 
 ## Description and Instantiation
 
@@ -247,4 +247,4 @@ The cases are bounded to these primary argument sources; their IER responses are
 - Jackson, “Epiphenomenal Qualia” (1982), [DOI](https://doi.org/10.2307/2960077); Nagel, “What Is It Like to Be a Bat?” (1974), [DOI](https://doi.org/10.2307/2183914).
 - Kripke, *Naming and Necessity* (1980), Lecture III; Chalmers, “Facing Up to the Problem of Consciousness” (1995), [author's text](https://consc.net/papers/facing.html), and “Absent Qualia, Fading Qualia, Dancing Qualia” (1995), [author's text](https://consc.net/papers/qualia.html).
 - Levine, “Materialism and Qualia: The Explanatory Gap” (1983), [DOI](https://doi.org/10.1111/j.1468-0114.1983.tb00207.x); Searle, “Minds, Brains, and Programs” (1980), [DOI](https://doi.org/10.1017/S0140525X00005756).
-- Block, “Psychologism and Behaviorism” (1981), [DOI](https://doi.org/10.2307/2184371). Combination and multiple-realizability discussions name wider debates rather than one source's uniformly held conclusion; [Comparison](IER-comparison.md) preserves their family boundaries.
+- Block, “Psychologism and Behaviorism” (1981), [DOI](https://doi.org/10.2307/2184371). Combination and multiple-realizability discussions name wider debates rather than one source's uniformly held conclusion; *IER-comparison* preserves their family boundaries.

@@ -43,7 +43,7 @@ ier:
 ## Status, Scope, and Authority
 
 This orientation introduces no new theoretical commitments. The
-[Specification](IER-specification.md) and canonical definition owners retain
+*IER-specification* and canonical definition owners retain
 authority.
 
 ## In Technical Terms
@@ -81,7 +81,7 @@ subject without requiring reflection; Qualia (*IER-qualia*) explains character
 and the separate correspondence burden.
 
 Concrete subject attribution remains an empirical question. See the expanded
-[IER Theory Card](IER-quick-start.md#ier-theory-card).
+“IER Theory Card” in *IER-quick-start*.
 
 ## In Everyday Language
 
@@ -120,7 +120,7 @@ to the case.
 
 For a brief introduction, read Plain-Language Summary (*IER-plain-language-summary*).
 Grand Synthesis (*IER-grand-synthesis*) gives the sustained explanation;
-[Quick Start](IER-quick-start.md) supplies the fuller technical card.
+*IER-quick-start* supplies the fuller technical card.
 
 ## Non-Goals and Assessment
 
@@ -133,4 +133,4 @@ mapping is not a prerequisite for its account of subjecthood, unity, and persist
 The identity proposal is abductive and a posteriori. Its arguments remain open
 to criticism, and its applications must earn their interpretations. The diagram
 shows explanatory relationships, not stages in which physical activity produces
-experience. [Non-Goals](IER-non-goals.md) explains the scope boundary.
+experience. *IER-non-goals* explains the scope boundary.

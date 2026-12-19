@@ -102,6 +102,11 @@ Two structures are already established:
 * define what remains reachable
 * are structured by current constraint geometry
 
+The admissible successors here belong to the physical frontier of
+the assessed qualifying operation. *IER-futures* distinguishes
+them from an independently typed pre-UEF resolvability problem, a
+multi-step path and a currently anticipated course.
+
 These are not separate objects.
 
 They meet at the current physical operation: inherited organization constrains what can follow. Where earlier foreclosure and incorporation occurred, sedimented deformation can contribute to that organization. This conditional route does not exhaust effective history or require a new collapse whenever the frontier advances.

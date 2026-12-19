@@ -932,8 +932,8 @@ Shared urgency, attraction, or another coarse mode does not establish complete
 phenomenal identity. Even complete relevant organizational equivalence would
 not turn phenomenal character into privileged knowledge of external stuff.
 Sensory access can be informative without carrying a correctness signal or
-epistemic authority. *Reality* preserves one-world realism;
-*Russellian Monism* separates this limitation from the external demand
+epistemic authority. *IER-reality* preserves one-world realism;
+*IER-russellian-monism* separates this limitation from the external demand
 for a categorical ground.
 
 ## Intermission - Structural Fact

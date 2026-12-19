@@ -50,7 +50,7 @@ It:
 * introduces no criteria, thresholds, or diagnostics
 * introduces no decision procedures or control mechanisms
 * does not revise or soften the IER identity claim
-* does not replace *IER choice*, *IER agency*, or *IER futures*
+* does not replace *IER-choice*, *IER-agency*, or *IER-futures*
 
 The governing corpus retains all binding authority.
 
@@ -145,8 +145,8 @@ not by itself remove an immediate physical successor.
 For singular settlement, fix the operative physical successor domain before
 comparing it across foreclosure. A smaller imagined list, a failed later plan,
 or a singleton coherent subset of a larger physical fibre does not establish
-that the full physical support became singular. [Futures](IER-futures.md) and
-[Global Extendability](IER-global-extendability.md) keep these questions distinct.
+that the full physical support became singular. *IER-futures* and
+*IER-global-extendability* keep these questions distinct.
 
 
 ## No Selector, No Decision Edge - But Real Foreclosure
@@ -359,7 +359,7 @@ A later report of regret or felt agency is a further phenomenon. Its current
 reproduction, participation and qualitative organization require their own
 account; they do not follow merely from the earlier support becoming singular.
 Likewise, this article derives no universal deliberation cost or responsibility
-verdict. [Agency](IER-agency.md), [Continuity](IER-continuity.md) and the ethical
+verdict. *IER-agency*, *IER-continuity* and the ethical
 owners retain those distinct questions.
 
 ## What This Article Does *Not* Claim
@@ -400,9 +400,9 @@ Under Informational Experiential Realism:
 
 This document is:
 
-* constrained by *IER choice*, *IER agency*, *IER resolution* and the canonical pipeline owners
-* supportive of *IER futures*, *IER resolution*
-* orthogonal to *IER dynamics*
+* constrained by *IER-choice*, *IER-agency*, *IER-resolution* and the canonical pipeline owners
+* supportive of *IER-futures*, *IER-resolution*
+* orthogonal to *IER-dynamics*
 
 It introduces no new authority and resolves no disputes.
 It isolates a structural fact that the rest of the framework already presupposes.

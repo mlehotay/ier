@@ -41,9 +41,9 @@ ier:
 
 ## Status, Scope, and Authority
 
-Named full-corpus owners fix the technical meanings used here. [Theory](IER-theory.md) provides the public integrated account; this article states the premises needed for its own explanation.
+Named full-corpus owners fix the technical meanings used here. *IER-theory* provides the public integrated account; this article states the premises needed for its own explanation.
 
-[Hello World](IER-hello-world.md) is schematic intuition for the full relation stack, not a four-feature sufficient model. This article explains why attractive substitutes leave essential questions unanswered. It adds no experiential criterion, clinical diagnosis or physical existence proof.
+*IER-hello-world* is schematic intuition for the full relation stack, not a four-feature sufficient model. This article explains why attractive substitutes leave essential questions unanswered. It adds no experiential criterion, clinical diagnosis or physical existence proof.
 
 ## Abstract
 
@@ -63,7 +63,7 @@ A failed candidate at one scope does not exclude independently qualifying operat
 
 ## Failure Mode I — Factorable Outgoing Support
 
-[Intrinsic Closure](IER-intrinsic-closure.md) now concerns present organization with concrete physical attribution requiring independent evidence. The former all-partitions non-product requirement is withdrawn. A factorable partition does not by itself establish disunity; weak coupling, low correlation and a modular description likewise do not establish the constitutive boundary.
+*IER-intrinsic-closure* now concerns present organization with concrete physical attribution requiring independent evidence. The former all-partitions non-product requirement is withdrawn. A factorable partition does not by itself establish disunity; weak coupling, low correlation and a modular description likewise do not establish the constitutive boundary.
 
 This failure mode is an invalid inference, not a demonstrated failure of the candidate.
 
@@ -77,7 +77,7 @@ A buffer, scheduler, replay facility or external support by name does not establ
 
 ## Failure Mode III — Apparent Continuity Without the Full Stage Relation
 
-Smooth motion, inherited variables, a recurring story and matching endpoints are weaker than [Continuity](IER-continuity.md). Continuous owned closure, produced succession, typed consequence inheritance, operation-mediated change and two-sided uniqueness must all hold.
+Smooth motion, inherited variables, a recurring story and matching endpoints are weaker than *IER-continuity*. Continuous owned closure, produced succession, typed consequence inheritance, operation-mediated change and two-sided uniqueness must all hold.
 
 A gap or externally installed successor can defeat the relation despite convincing recall. An organizational pattern can also change while the full relation persists. Fixed local regime organization is therefore not a universal prerequisite for one subject to continue.
 
@@ -91,7 +91,7 @@ Several participating structures can jointly bind within one operation. Independ
 
 No fraction of a subject follows from satisfying some conditions or from having graded participation. The candidate qualifies categorically or does not; an investigator may remain uncertain which. Enabling variables and experiential organization can vary continuously without turning standing into a scale.
 
-This account supplies no evolutionary inevitability, AI verdict, diagnostic optimism or permission to disregard risk. *Ethics* (*IER-ethics*) owns uncertainty and precaution. Neither this illustration nor failed qualification of one chosen candidate replaces that analysis.
+This account supplies no evolutionary inevitability, AI verdict, diagnostic optimism or permission to disregard risk. *IER-ethics* owns uncertainty and precaution. Neither this illustration nor failed qualification of one chosen candidate replaces that analysis.
 
 ## Summary
 

@@ -42,9 +42,9 @@ ier:
 
 ## Status, Scope, and Authority
 
-Named full-corpus owners fix the technical meanings used here. [Theory](IER-theory.md) provides the public integrated account; this article states the premises needed for its own explanation.
+Named full-corpus owners fix the technical meanings used here. *IER-theory* provides the public integrated account; this article states the premises needed for its own explanation.
 
-*Collapse* (*IER-collapse*), *Welding* (*IER-welding*), *Propagation* (*IER-propagation*) and *Cognition* (*IER-cognition*) retain their definitions. This article introduces no universal segmentation mechanism, observer, threshold or subject criterion. Its collapse-associated account is a possible explanatory bridge, not an identity between every psychological boundary and canonical foreclosure.
+*IER-collapse*, *IER-welding*, *IER-propagation* and *IER-cognition* retain their definitions. This article introduces no universal segmentation mechanism, observer, threshold or subject criterion. Its collapse-associated account is a possible explanatory bridge, not an identity between every psychological boundary and canonical foreclosure.
 
 ## Abstract
 
@@ -80,7 +80,7 @@ Integration-envelope organization can change or relax locally without ending the
 
 ## Graphs, Choice Space and History
 
-*Choice Space* (*IER-choice-space*) describes configurations and lawful operative transitions. A graph can mark collapse-associated changes where separately established; it can also mark ordinary succession or narrative events. A node is not a primitive event or a selected experiential frame.
+*IER-choice-space* describes configurations and lawful operative transitions. A graph can mark collapse-associated changes where separately established; it can also mark ordinary succession or narrative events. A node is not a primitive event or a selected experiential frame.
 
 Pooling edges from incompatible configurations can invent unavailable routes. An anticipated transition does not establish physical admissibility. A recorded event is present physical organization that can support reconstruction, rather than a stored fragment of past experience.
 

@@ -51,7 +51,7 @@ ier:
 
 This article explains the accepted IER position. It introduces no primitives,
 criteria for experience, diagnostic procedures, or epistemic authority.
-*Specification* and the governing canonical owners retain authority.
+*IER-specification* and the governing canonical owners retain authority.
 Its comparisons do not establish novelty or refute every neighboring theory.
 
 ## Abstract
@@ -153,7 +153,7 @@ is the same or different.
 
 ## Concrete Relations and Physical Non-Addition
 
-[Causation](IER-causation.md) presupposes ordinary lawful physical transition.
+*IER-causation* presupposes ordinary lawful physical transition.
 A mathematical relation used to describe an interaction is not an additional
 cause that makes the interaction occur. Concrete physical activity supplies
 the interaction at the stated scope. No further relational intermediary or
@@ -165,7 +165,7 @@ roles. Nothing here establishes an unrestricted identity of entity and
 relation, reduces every entity to relations, or proves categorical grounds
 absent. Why fundamental laws obtain remains a different question.
 
-[Structural Closure](IER-structural-closure.md) terminates framework-internal
+*IER-structural-closure* terminates framework-internal
 explanation at physical operation and its typed relations. That terminus is
 not a claim that the present physical account is complete or that its
 descriptions exhaust ultimate being. A possible categorical ground is not
@@ -173,7 +173,7 @@ invoked as an extra producer, recipient, or evaluator of experience.
 
 ## One World, Two Descriptive Relations
 
-*Reality* distinguishes reality-in-itself from reality-for-a-UEF.
+*IER-reality* distinguishes reality-in-itself from reality-for-a-UEF.
 The former is mind-independent and constraining; the latter is the same
 world as frontier-relevant for a particular operation. These are not two
 worlds or mental and physical substances.
@@ -191,8 +191,8 @@ and conflict. A mode is not a sample of an external object's intrinsic stuff.
 
 The identity referent is the concrete qualifying operation, not its matter
 considered apart from activity or an abstract model of its relations.
-[Processes](IER-processes.md) distinguishes actual occurrence from its state
-variables and trajectory description. `IER-qualia.md` locates
+*IER-processes* distinguishes actual occurrence from its state
+variables and trajectory description. *IER-qualia* locates
 qualitative differences in the organization of intrinsic constraint within
 a UEF. Under that identity, the operation's differentiated constitutive
 activity is its experiential character; it does not supply qualities to a
@@ -224,7 +224,7 @@ supplied here.
 
 ## Why Sensory Multiple Realizability Matters
 
-*Sensory Multiple Realizability* distinguishes four roles:
+*IER-sensory-multiple-realizability* distinguishes four roles:
 
 1. An external referent or physical cause.
 2. A transduction or coupling mechanism.

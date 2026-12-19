@@ -356,6 +356,9 @@ Flow describes lawful admissible succession, not control, choice, or deliberatio
 At the constraint order admissible transitions are restricted by the operative
 relation $R$ defined under Constraint above. Only transitions in $R$ remain
 admissible under that regime; it expresses global restrictions on evolution.
+*IER-information* concerns the physically constrained
+exclusion of continuations. Enumerating configurations, assigning encodings
+or describing lawful flow alone supplies no regime-specific exclusion.
 
 ### Coherence
 

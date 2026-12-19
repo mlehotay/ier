@@ -68,7 +68,7 @@ continuity retain their distinct conditions.
 
 ## Motivation
 
-*Slack* distinguishes independently resolvable burdens from globally unavoidable, internally borne restriction. Saturation answers the narrower question of whether those independence-preserving pathways remain available at a stated frontier.
+*IER-slack* distinguishes independently resolvable burdens from globally unavoidable, internally borne restriction. Saturation answers the narrower question of whether those independence-preserving pathways remain available at a stated frontier.
 
 A candidate can encounter their exhaustion, continue to preserve them, or fail without ever becoming a UEF. Complexity, intelligence, stimulus magnitude, and accumulated load do not decide which case obtains.
 

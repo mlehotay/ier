@@ -155,7 +155,7 @@ As time passes:
 
 This is a possible trajectory, not a monotonic law. Practice, release, or
 changed circumstances can lower costs and widen later opportunities while
-earlier foreclosure remains irreversible. [Sedimentation](IER-sedimentation.md)
+earlier foreclosure remains irreversible. *IER-sedimentation*
 retains that distinction.
 
 A changing cost comparison can motivate investigation of urgency, pressure,
@@ -167,7 +167,7 @@ correspondence requires independent justification.
 Costs and robustness margins can change continuously while a continuation
 remains reachable. Foreclosure, if sustainment fails, is atomic irreversible
 loss of a connected region, not a gradual fading of membership.
-[Curvature](IER-curvature.md) and [Collapse](IER-collapse.md) distinguish these roles.
+*IER-curvature* and *IER-collapse* distinguish these roles.
 
 ## Bias and Effort
 
@@ -195,7 +195,7 @@ qualitative correspondence remain necessary for a particular explanation.
 
 Conversely, changed conditions can lower costs while the task continues.
 Strong asymmetry therefore supplies neither monotonic effort growth nor an
-automatic collapse time. [Spoons](IER-spoons.md) similarly distinguishes a
+automatic collapse time. *IER-spoons* similarly distinguishes a
 specified recruitment limit from a measured capacity law.
 
 ## Bias and Settlement
@@ -219,7 +219,7 @@ Choice does not eliminate bias.
 
 Reversible organization may sustain multiple futures despite uneven costs.
 This preparation is not choice proper and does not require weak bias.
-[Choice](IER-choice.md) defines choice proper as owned collapse under live
+*IER-choice* defines choice proper as owned collapse under live
 multiplicity in an independently qualifying UEF.
 
 Reversible task organization can change costs while alternatives remain live.
@@ -230,7 +230,7 @@ its timing or an effort report alone does not establish either result.
 
 Reversible resistance to bias is not itself owned foreclosure. Ordinary
 succession, changing effort, and effective control retain their distinct
-conditions under [Agency](IER-agency.md).
+conditions under *IER-agency*.
 
 ## Bias in Relational Regimes (Clarification)
 

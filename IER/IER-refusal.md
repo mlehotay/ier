@@ -115,7 +115,7 @@ resolution.
 * *Non-entry* means that the candidate continuation is not realized.
 * *Release* means that the behavioural organization sustained by the candidate
   continuation ceases to govern ongoing continuation.
-* *Resolution* distinguishes refusal proper from reversible preparation.
+* *IER-resolution* distinguishes refusal proper from reversible preparation.
 
 No separate force opposes the candidate continuation. Participation,
 navigation, binding, curvature, successor realization, and, where applicable,

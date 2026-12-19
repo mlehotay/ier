@@ -50,8 +50,8 @@ ier:
 This article describes frontier geometry: the directional organization of
 reachable continuation. It includes direction-dependent margins and their coupling,
 and introduces no probability, selector, interior field, or additional causal
-entity. The Specification retains normative authority; *Collapse*,
-*Reachability Margin*, *Viability*, *Robustness*, and *Mathematical Add-ons*
+entity. The Specification retains normative authority; *IER-collapse*,
+*IER-reachability-margin*, *IER-viability*, *IER-robustness*, and *Mathematical Add-ons*
 retain their definition and notation scopes.
 
 A graph or matrix describes physically instantiated continuation structure.
@@ -83,7 +83,7 @@ share coordination requirements, depend on overlapping organization, or
 respond together to deformation. Independent scalar descriptions can omit
 such coupling.
 
-The normalized scalar in *Reachability Margin* is
+The normalized scalar in *IER-reachability-margin* is
 $m_i=v_i/(v_i+c_i)$, defined when $v_i+c_i>0$. The approved local matrix
 encoding uses a different diagonal:
 

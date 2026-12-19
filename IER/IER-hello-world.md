@@ -84,7 +84,7 @@ is borne and resolved without an independence-preserving external completion.
 External causal influence is broader than external resolution. A support or
 controller is not automatically a constitutive member because it matters.
 
-[Processes](IER-processes.md) requires constitutive contribution, global
+*IER-processes* requires constitutive contribution, global
 bearing, joint non-externalizable resolution, diachronic uptake and common
 typing. All five concern the same operation, restriction, physical variables,
 grain, scale, regime, intervention family and interval. Reciprocal arrows
@@ -95,7 +95,7 @@ supplies no general boundary-finding procedure.
 
 ## Produced Successors and Effective History
 
-[Continuity](IER-continuity.md) defines the five-condition stage relation:
+*IER-continuity* defines the five-condition stage relation:
 continuous owned closure, operational successor production, physically
 effective typed consequence inheritance, operation-mediated membership change
 and unique qualifying successor and predecessor in a fixed comparison domain.
@@ -108,7 +108,7 @@ a copy or checkpoint is not the same token simply because it resembles it.
 Inherited irreversible history can remain effective during ordinary succession.
 A fresh collapse is not required at every step, and lawful actualization does
 not entail that every unrealized alternative is irrevocably foreclosed.
-[Closure under Consequence](IER-closure-under-consequence.md) explains the
+*IER-closure-under-consequence* explains the
 related production and inheritance without adding a third closure test.
 
 ## One Operation and Its Limits

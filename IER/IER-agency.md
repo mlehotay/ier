@@ -53,8 +53,8 @@ ier:
 
 This article elaborates the Specification's derived UEF capacity. It introduces
 no primitive causal power, selector, attribution test, diagnostic, quantitative
-agency measure, or ethical procedure. *Ownership*, *Choice*, *Resolution*,
-*Continuity*, and *Ethics* retain their conditions. Felt control and effort
+agency measure, or ethical procedure. *IER-ownership*, *IER-choice*, *IER-resolution*,
+*IER-continuity*, and *IER-ethics* retain their conditions. Felt control and effort
 provide no epistemic authority about physical qualification or external truth.
 
 ## Experiential Agency
@@ -92,19 +92,25 @@ coupling. Rejecting an inner selector does not reject ordinary physical control
 functions or imply that corrective activity is causally idle.
 
 Where that ongoing trajectory formation is owned by a continuing UEF,
-[Diachronic Freedom](IER-diachronic-freedom.md) describes its extended exercise.
-[Free Will](IER-free-will.md) explains micro-adjustment, and
-[Gymnast](IER-gymnast.md) distinguishes changing correction margins from actual
-foreclosure; [Skydiving](IER-skydiving.md) extends the account to steering and
+*IER-diachronic-freedom* describes its extended exercise.
+*IER-free-will* explains micro-adjustment, and
+*IER-gymnast* distinguishes changing correction margins from actual
+foreclosure; *IER-skydiving* extends the account to steering and
 later consequence. Reversible shaping need not be a new choice proper; owned
 irreversible foreclosure under live multiplicity has its separate conditions.
 
-The governor analogy in [Cybernetics](IER-cybernetics.md) illustrates regulation,
+The governor analogy in *IER-cybernetics* illustrates regulation,
 not a sufficiency condition for experience. The history-future boundary is the
 operation-relative locus of continuation rather than a controller component.
 Effectiveness, ownership, and qualifying experience remain distinct questions.
 
 ## Ownership and Physically Typed Continuation
+
+The *IER-identity-basin* description concerns how
+inherited organization affects viable courses. It leaves ownership and
+the effective exercise of agency under their own physical conditions.
+Neither a familiar trajectory nor departure from it establishes the
+continuity of a subject or the outcome of a choice.
 
 Ownership concerns where the globally binding restriction is non-externalizably
 borne. External support and imposed costs can alter the operation without
@@ -132,7 +138,7 @@ of agency or the complete token-identity relation.
 
 Refusal can be an organization and outcome of owned resolution, without a
 second veto faculty. It can concern maintained non-participation or an owned
-foreclosure under its owner's conditions, and need not be an overt act.
+foreclosure under the conditions in *IER-collapse*, and need not be an overt act.
 Rich local options do not guarantee practical freedom across domains: gateways,
 switching costs, or architectural preclusion can restrict effective exercise.
 
@@ -166,7 +172,7 @@ those physical relations. No agency threshold or clinical model is supplied.
 ## Responsibility and Standing
 
 Responsibility can vary with available alternatives, coercion, coherence, and
-stable integration under its ethical owner. This is not a universal proportional
+stable integration under the conditions in *IER-ethics*. This is not a universal proportional
 formula or an instruction to infer blame from a felt degree of control.
 Standing remains categorical and does not scale with those conditions.
 
@@ -181,7 +187,7 @@ Suppose a qualifying UEF retains experiential agency while an external demand ma
 
 Compare a functional controller that regulates the same outward variable. The control description identifies a physical function; it supplies neither the full qualification establishing experience nor a proof of its absence. Conversely, a qualifying operation may have little practical control of that variable. Functional success and categorical experiential capacity therefore answer different questions.
 
-A responsibility assessment would additionally need the actual alternatives, integration, coherence, and external imposition specified by the ethical owner. The example supplies no blame verdict or formula relating responsibility to a degree of subjecthood.
+A responsibility assessment would additionally need the actual alternatives, integration, coherence, and external imposition specified in *IER-ethics*, in “Responsibility Scales with Capacity”. The example supplies no blame verdict or formula relating responsibility to a degree of subjecthood.
 
 ## Intermission - Structural Fact
 

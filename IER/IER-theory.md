@@ -49,7 +49,7 @@ ier:
 
 This document is NON-NORMATIVE.
 
-It provides the explanatory integration of Informational Experiential Realism (IER), clarifying how the commitments fixed exclusively in the *IER specification* fit together.
+It provides the explanatory integration of Informational Experiential Realism (IER), clarifying how the commitments fixed exclusively in the *IER-specification* fit together.
 
 This document:
 
@@ -64,7 +64,7 @@ All ontological, criterial, and ethical authority resides exclusively in the IER
 
 If any statement in this document conflicts with the specification, the specification takes precedence and the conflicting statement is void.
 
-All informational language in this document is descriptive shorthand for physically instantiated state distinctions modulating a system’s own future dynamics under intrinsic constraint, as defined in specification ([*Physical Information*](IER-specification.md#physical-information-derived)). No informational primitives are introduced.
+All informational language in this document is descriptive shorthand for physically instantiated state distinctions modulating a system’s own future dynamics under intrinsic constraint, as defined in “Physical Information (Derived)” in *IER-specification*. No informational primitives are introduced.
 
 Where the term *observer* appears, it functions only as a non-normative modeling convenience and carries no experiential, epistemic, or ethical authority under IER.
 
@@ -198,7 +198,7 @@ Crucially:
 Intensity, urgency, coherence, salience or meaning alone does not establish external truth; independently appropriate evidence remains possible.
 
 This is not an epistemic limitation claim.
-It is a structural consequence of experiential identity ([Specification Principle 10](IER-specification.md)).
+It is a structural consequence of experiential identity (Specification Principle 10 (*IER-specification*)).
 
 ## Coordination Without Experiential Collectivization
 

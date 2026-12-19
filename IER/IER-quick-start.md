@@ -118,9 +118,9 @@ Where relevant slack remains, the qualifying globally intrinsic regime does not.
 
 Complexity, feedback, recurrence, computation, intelligence, integration, or causal influence are not sufficient by themselves.
 
-UEF boundaries are structural rather than assumed anatomical or spatial boundaries. Bilateral contribution and bearing summarize two necessary aspects of constitutive membership. The full relation also requires joint non-externalizable resolution, diachronic uptake, and common physical typing. All five conditions concern the same operation and restriction; reciprocal influence alone is insufficient. See [Processes](https://github.com/mlehotay/ier/blob/main/IER/IER-processes.md#the-full-membership-relation).
+UEF boundaries are structural rather than assumed anatomical or spatial boundaries. Bilateral contribution and bearing summarize two necessary aspects of constitutive membership. The full relation also requires joint non-externalizable resolution, diachronic uptake, and common physical typing. All five conditions concern the same operation and restriction; reciprocal influence alone is insufficient. See *IER-processes* (“The Full Membership Relation”).
 
-Present unity concerns one self-updating organization whose constituent activities jointly transform the conditions of their own continuation. Membership defines constitutive extent; the formulation is stated, while concrete physical individuation requires independent evidence. The former successor-support non-factorization requirement is withdrawn; neither product support nor singleton support alone settles disunity. See [Intrinsic Closure](https://github.com/mlehotay/ier/blob/main/IER/IER-intrinsic-closure.md).
+Present unity concerns one self-updating organization whose constituent activities jointly transform the conditions of their own continuation. Membership defines constitutive extent; the formulation is stated, while concrete physical individuation requires independent evidence. The former successor-support non-factorization requirement is withdrawn; neither product support nor singleton support alone settles disunity. See *IER-intrinsic-closure*.
 
 One independently individuated UEF operation is one subject.
 
@@ -159,7 +159,7 @@ A genuine UEF-null interval is sufficient for cessation, not necessary.
 If the qualifying operation ends and a later UEF begins, the later subject is numerically new even if the substrate, memories, capacities, or apparent continuity remain.
 
 Numerical identity neither branches nor merges. See the full stage relation in
-[Continuity](https://github.com/mlehotay/ier/blob/main/IER/IER-continuity.md).
+*IER-continuity*.
 
 ## How the Dynamics Work
 
@@ -181,7 +181,7 @@ IER distinguishes three important forms of change:
 
 After irreversible resolution, its consequences may become part of the organization governing later continuation.
 
-Ordinary successor realization requires no fresh collapse. Previously inherited irreversible consequences can remain physically effective through reversible continuation. The [Futures](https://github.com/mlehotay/ier/blob/main/IER/IER-futures.md#successor-realization) and [Collapse](https://github.com/mlehotay/ier/blob/main/IER/IER-collapse.md#canonical-definition-the-only-unqualified-meaning) articles control these compressed descriptions.
+Ordinary successor realization requires no fresh collapse. Previously inherited irreversible consequences can remain physically effective through reversible continuation. The *IER-futures* (“Successor Realization”) and *IER-collapse* (“Canonical Definition (The Only Unqualified Meaning)”) articles control these compressed descriptions.
 
 Physically effective history can condition later continuation without being a copy of past experience. Sedimentation specifically concerns stabilized inherited deformation under its governing account; not every prior change or physical record is sedimentation.
 

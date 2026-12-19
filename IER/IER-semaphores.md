@@ -82,7 +82,7 @@ portion if its other conditions are met. Release neither resolves every
 obligation nor guarantees that the enabled activity occurs.
 
 The relevant competition concerns enabling conditions.
-[Competition](IER-competition.md#outcome-competition-and-enabling-conditions)
+*IER-competition* (“Outcome Competition and Enabling Conditions”)
 distinguishes this from contest-defined success. NHL playoff advancement
 provides a contrast: a bracket connects results, but its ordering of outcomes
 does not itself identify a semaphore mechanism or constitutive unity.
@@ -125,7 +125,7 @@ actual binding, exclusion, release, and subsequent-activity conditions.
 Other access relations can depend on contact, position, concentration,
 transport, or a maintained interface. A persistent gate differs from the
 activity changing its configuration, and both differ from the activity enabled
-through it. As [Processes](IER-processes.md#configurations-variables-and-processes)
+through it. As *IER-processes* (“Configurations, Variables, and Processes”)
 explains, variables describe conditions while occurring processes perform
 transformations. A steady measured value can accompany continuing production
 and consumption.
@@ -210,9 +210,9 @@ recruitments can proceed together depend on the evolving organization of
 continuation. A site cannot be understood solely from its local occupancy when
 its retention and relocation depend on activity elsewhere.
 
-[Frontier geometry](IER-frontier-geometry.md) describes the structured
-availability of continuation. [Bias](IER-bias.md) concerns inherited and evolving
-asymmetries of switching cost and viability. [Curvature](IER-curvature.md)
+*IER-frontier-geometry* describes the structured
+availability of continuation. *IER-bias* concerns inherited and evolving
+asymmetries of switching cost and viability. *IER-curvature*
 describes continuous non-foreclosing deformation of that geometry. In the
 semaphore hypothesis, these are the terms in which coordinated retention and
 redistribution are explained. They name aspects of physically instantiated
@@ -240,7 +240,7 @@ allocation. The unresolved electricity demand may still participate in
 organizing that withholding.
 
 Physical release, failure to pay, inability to pay, and refusal to pay must
-remain distinct. [Refusal](IER-refusal.md#the-participation-condition) requires
+remain distinct. *IER-refusal* (“The Participation Condition”) requires
 a live continuation to participate in subject-owned organization of its
 non-entry or release. A molecular unbinding event or software access denial
 does not meet that condition merely because an alternative is excluded.
@@ -287,7 +287,7 @@ Two machines sharing a limited supply can exhibit access competition without
 becoming one operation. Molecular binding competition likewise supplies no
 unity verdict. A shared controller or literal semaphore can coordinate
 activities whose relevant continuations remain independently resolved.
-[Ownership](IER-ownership.md) retains the distinction between supplied
+*IER-ownership* retains the distinction between supplied
 conditions and external resolution, while the full membership relation
 requires more than access dependence or reciprocal influence.
 

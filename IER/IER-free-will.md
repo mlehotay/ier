@@ -193,17 +193,17 @@ of the next response. Physically inherited organization can shape this activity
 without a separate agent consulting or directing it.
 
 Calling that owned activity diachronic freedom does not introduce an additional
-cause. [Diachronic Freedom](IER-diachronic-freedom.md#how-ongoing-correction-forms-a-trajectory)
+cause. *IER-diachronic-freedom* (“How Ongoing Correction Forms a Trajectory”)
 provides the integrated account. Curvature describes reversible changes in
 continuation geometry; choice proper requires the further event of owned
 foreclosure under live multiplicity. Corrective activity need not contain a
 new choice at every moment.
 
-[Ship Steering](IER-ship-steering.md) explains why inherited momentum and
+*IER-ship-steering* explains why inherited momentum and
 delayed redirection do not make present correction causally idle.
-[Gymnast](IER-gymnast.md) and [Skydiving](IER-skydiving.md) supply complementary
+*IER-gymnast* and *IER-skydiving* supply complementary
 correction and steering illustrations, while
-[Cybernetics](IER-cybernetics.md) explains the governor analogy. A physical
+*IER-cybernetics* explains the governor analogy. A physical
 controller can be part of lawful regulation. The rejected controller layer is
 an additional executive that selects or activates the whole operation from
 outside its physical dynamics. The history-future boundary names where the

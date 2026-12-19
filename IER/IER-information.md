@@ -112,7 +112,7 @@ Information arises when physical organization makes some otherwise admissible co
 
 ## Constraint and the Structure of Possibility
 
-As clarified in *IER constraint*, physical law restricts which transitions between configurations are admissible.
+As clarified in *IER-constraint*, physical law restricts which transitions between configurations are admissible.
 
 Let $S$ be configuration space.
 
@@ -198,7 +198,7 @@ It simply identifies the portion of admissible continuation that has become unav
 
 ## Information and Intrinsic Closure
 
-Intrinsic closure is clarified in *IER intrinsic-closure*.
+Intrinsic closure is clarified in *IER-intrinsic-closure*.
 
 Present unity concerns one self-updating organization whose constituent activities jointly transform the conditions of their own continuation. Membership defines its constitutive boundary; concrete physical instantiation requires independent evidence.
 
@@ -216,7 +216,7 @@ Information therefore becomes structurally consequential when exclusion occurs w
 
 ## Information and Exclusion
 
-*IER impossibility* establishes that exclusion is not a primitive negative force.
+*IER-impossibility* establishes that exclusion is not a primitive negative force.
 
 Exclusion arises from the interaction of:
 
@@ -234,7 +234,7 @@ Information names the resulting structural absence.
 
 ## Information and Collapse
 
-Collapse is defined in *IER collapse* as the irreversible foreclosure of a connected region of admissible futures at the history - future boundary.
+Collapse is defined in *IER-collapse* as the irreversible foreclosure of a connected region of admissible futures at the history - future boundary.
 
 Formally:
 
@@ -248,7 +248,7 @@ Organization can restrict continuation relative to a baseline without a new coll
 
 ## Information and Criticality
 
-Critical regimes are described in *IER criticality*.
+Critical regimes are described in *IER-criticality*.
 
 Criticality occurs when small perturbations can produce large changes in admissible future topology.
 
@@ -282,7 +282,7 @@ This account adds no primitive symbolic store. Ordinary physical records can exi
 
 ## Information and Knowledge
 
-*IER knowledge* clarifies that knowledge is not possession of truth.
+*IER-knowledge* clarifies that knowledge is not possession of truth.
 
 Knowledge refers to organizational structures that:
 
@@ -297,7 +297,7 @@ Information itself does not imply truth, correctness, or epistemic access.
 
 ## Information and Shannon Theory
 
-*IER shannon* explains that Shannon information concerns:
+*IER-shannon* explains that Shannon information concerns:
 
 - distinguishability under coding
 - entropy measures
@@ -318,7 +318,7 @@ The two frameworks therefore operate at different structural levels.
 
 ## Information and Computation
 
-*IER computation* blocks algorithmic interpretations of IER.
+*IER-computation* blocks algorithmic interpretations of IER.
 
 Information within IER must not be interpreted as:
 

@@ -64,11 +64,11 @@ orientation, equipment, airflow, and ongoing activity can matter to the descent.
 Lawfulness does not make trajectory shaping causally idle.
 
 This makes the analogy relevant to the account in
-[Diachronic Freedom](IER-diachronic-freedom.md). If the full UEF and continuity
+*IER-diachronic-freedom*. If the full UEF and continuity
 conditions independently hold, owned time-extended trajectory formation is
 freedom. Freedom is not a separate power causing the physical process.
-[Free Will](IER-free-will.md) develops micro-adjustment without an inner chooser;
-[Gymnast](IER-gymnast.md) distinguishes continuous correction margins from
+*IER-free-will* develops micro-adjustment without an inner chooser;
+*IER-gymnast* distinguishes continuous correction margins from
 conditional loss of physical reachability.
 
 ## Constraint Is Not Optional
@@ -107,7 +107,7 @@ by the actual configuration and physical circumstances. No arbitrary landing
 becomes available merely because it is wanted.
 
 The physical activity is already the trajectory-shaping work. Reversible
-changes in continuation geometry are described as [Curvature](IER-curvature.md).
+changes in continuation geometry are described as *IER-curvature*.
 They can alter directional alignment, switching costs, and correction margins
 without yet removing a landing family from reachability.
 
@@ -123,11 +123,11 @@ changes the coupled conditions, which then affect further adjustment. Training
 and earlier actions matter where their effects remain physically effective.
 Another agent is not needed to initiate each physical response.
 
-[Ship Steering](IER-ship-steering.md) supplies the complementary case of
+*IER-ship-steering* supplies the complementary case of
 correction whose visible result is delayed by inherited momentum. Immediate
 redirection is not required for present activity to affect the trajectory.
 
-The governor analogy in [Cybernetics](IER-cybernetics.md) clarifies this recurrent
+The governor analogy in *IER-cybernetics* clarifies this recurrent
 regulation. A physical control function can operate without an extra executive
 selecting or activating the whole system. The history-future boundary is where
 the operation continues, not a controller component.
@@ -144,9 +144,9 @@ landing families remain reachable. At a physically established boundary, a
 previously reachable family can become irreversibly unreachable. The loss can
 occur before touchdown.
 
-[Collapse](IER-collapse.md) names that conditional foreclosure, not a gradual
+*IER-collapse* names that conditional foreclosure, not a gradual
 metric change or an observer's recognition that the outcome is inevitable.
-[Choice](IER-choice.md) proper additionally requires ownership within a
+*IER-choice* proper additionally requires ownership within a
 qualifying UEF and live multiplicity. Neither every correction nor every
 realized successor constitutes a new choice.
 
@@ -194,7 +194,7 @@ post-collapse stabilization. It does not select, approve, or cause foreclosure.
 Landing does not retroactively choose the descent. Freedom is also not confined
 to the approach: owned irreversible choice and the continued bearing of
 consequence belong to the extended account. Same-subject inheritance requires
-[Continuity](IER-continuity.md), not merely one body completing a jump.
+*IER-continuity*, not merely one body completing a jump.
 
 ## Repeated Descents and Life Paths
 

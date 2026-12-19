@@ -41,9 +41,9 @@ ier:
 
 ## Status, Scope, and Authority
 
-Named full-corpus owners fix the technical meanings used here. [Theory](IER-theory.md) provides the public integrated account; this article states the premises needed for its own explanation.
+Named full-corpus owners fix the technical meanings used here. *IER-theory* provides the public integrated account; this article states the premises needed for its own explanation.
 
-*Time* (*IER-time*) owns structural temporal asymmetry; [Continuity](IER-continuity.md) owns the full stage relation. [Specious Present](IER-specious-present.md), [Event Segmentation](IER-event-segmentation.md) and [Duration](IER-duration.md) develop conditional phenomenological projections. This synthesis supplies no new time primitive, diagnostic or universal psychological law.
+*IER-time* owns structural temporal asymmetry; *IER-continuity* owns the full stage relation. *IER-specious-present*, *IER-event-segmentation* and *IER-duration* develop conditional phenomenological projections. This synthesis supplies no new time primitive, diagnostic or universal psychological law.
 
 ## Abstract
 

@@ -53,6 +53,14 @@ It adds no attribution test, faculty, observer or universal cognitive mechanism.
 The Specification retains normative priority; canonical reproduction, binding,
 membership, cognition, memory and continuity conditions remain in force.
 
+## The Complete Conditional Resolution Episode
+
+![Reproduction, participation, binding, soft bonding, curvature, collapse, welding, propagation, and sedimentation in a complete episode.](../figures/theory/collapse-resolution-pipeline.svg)
+
+The complete sequence applies where the physical roles are established.
+Participation, binding or reversible shaping can occur during ordinary
+succession without a complete episode.
+
 ## Participation and Constitutive Membership
 
 Recruitment can vary in extent, amplitude, locality, duration, and organization.

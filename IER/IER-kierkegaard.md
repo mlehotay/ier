@@ -43,9 +43,9 @@ ier:
 
 ## Status, Scope, and Authority
 
-Named full-corpus owners fix the technical meanings used here. [Theory](IER-theory.md) provides the public integrated account; this article states the premises needed for its own explanation.
+Named full-corpus owners fix the technical meanings used here. *IER-theory* provides the public integrated account; this article states the premises needed for its own explanation.
 
-This is an IER reconstruction of selected passages, not a complete interpretation of Kierkegaard. [Specification](IER-specification.md), [Continuity](IER-continuity.md), *Narrative Self* (*IER-narrative-self*), *Meaning* (*IER-meaning*) and *Cognition* (*IER-cognition*) retain their respective authority. Neither a historical philosopher nor a successful analogy supplies a new physical criterion.
+This is an IER reconstruction of selected passages, not a complete interpretation of Kierkegaard. *IER-specification*, *IER-continuity*, *IER-narrative-self*, *IER-meaning* and *IER-cognition* retain their respective authority. Neither a historical philosopher nor a successful analogy supplies a new physical criterion.
 
 The article adds no theological commitment, destiny, therapeutic standard or prescription for authentic living. Its task is to identify what a secular structural reconstruction can preserve and what it changes.
 
@@ -83,7 +83,7 @@ Assume an independently qualifying UEF continues under the full stage relation. 
 
 Now suppose the relation between those projects and current circumstances changes. Some projects can cease to recruit meaningful participation, become costly to sustain or be represented as unavailable. The subject can continue numerically while its existential orientation changes substantially. Existential alienation may therefore coexist with preserved numerical token continuity.
 
-The intermediate premises matter: qualifying operation, current narrative reproduction, significance, actual participation and a stated relation to practical opportunities. Bare words such as “sedimentation” or “future geometry” supply none of them by themselves. *Bias* (*IER-bias*), *Affordances* (*IER-affordances*) and *Interpretation* (*IER-interpretation*) explain the relevant roles.
+The intermediate premises matter: qualifying operation, current narrative reproduction, significance, actual participation and a stated relation to practical opportunities. Bare words such as “sedimentation” or “future geometry” supply none of them by themselves. *IER-bias*, *IER-affordances* and *IER-interpretation* explain the relevant roles.
 
 ## Possibility, Necessity and Two Different Difficulties
 

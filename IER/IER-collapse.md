@@ -52,7 +52,7 @@ ier:
 
 ## Status, Scope, and Authority
 
-This non-normative definition owner fixes collapse's structural meaning across
+This non-normative article defines collapse's structural meaning across
 the corpus. It introduces no ontological primitive, identity revision,
 criterion, threshold, diagnostic, mechanism, controller or selector, and attaches
 no moral, psychological or phenomenological meaning to collapse. Welding,

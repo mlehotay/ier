@@ -62,8 +62,8 @@ explanatory starting point is physical continuation through change; numerical
 subject persistence requires the full qualifying relation.
 
 It adds no identity criterion, diagnostic, developmental or clinical theory,
-ethical procedure, or new mechanism. The Specification, *Continuity*,
-*Intrinsic Closure*, *Ownership*, *Processes*, *Unity*, *Participation*, and
+ethical procedure, or new mechanism. The Specification, *IER-continuity*,
+*IER-intrinsic-closure*, *IER-ownership*, *IER-processes*, *IER-unity*, *IER-participation*, and
 the organizational taxonomy owners retain their respective conditions.
 
 ## Physical Persistence Before Experiential Identity
@@ -74,7 +74,7 @@ an organism can continue while particular activities begin and end. These
 cases motivate investigation of what produces later organization and carries
 earlier consequences into it. They do not establish that either candidate is
 experiential or that ordinary physical persistence supplies numerical subject
-identity. The process vocabulary follows [Processes](IER-processes.md).
+identity. The process vocabulary follows *IER-processes*.
 
 The persistence-first account starts with this physical question. The
 candidate's variables, lawful activity, grain, non-zero interval and comparison
@@ -95,7 +95,7 @@ This general relation is not yet the full owned UEF relation. The hypothesis
 is that GoL updates Shannon information without intrinsic informational tension. State-dependent production and organizational turnover
 can therefore be real while intrinsic qualification remains a further question.
 The proposed absence of tension requires physical justification; statistical
-describability alone does not establish it. The [process account](IER-processes.md#general-organizational-membership)
+describability alone does not establish it. The process account (“General Organizational Membership” in *IER-processes*)
 locates this distinction without inferring full subject continuity from recurrence.
 
 Four questions remain distinct:
@@ -131,19 +131,19 @@ self-sustaining requirement remains, without requiring causal isolation or
 indefinite survival.
 
 Constitutive scope concerns which activities belong to the continuing operation;
-[ownership](IER-ownership.md) concerns where the relevant continuation is
+*IER-ownership* concerns where the relevant continuation is
 internally borne and resolved. An indispensable supplier can support activity
 while resolving its own relevant continuation separately. Removal effects or
 reciprocal influence cannot decide membership. Contribution, global bearing,
 joint resolution, diachronic uptake and common typing must be assessed together
-under the [membership relation](IER-processes.md#the-full-membership-relation).
+under the membership relation (“The Full Membership Relation” in *IER-processes*).
 
 Trace successor production and physically effective inherited consequences
 through the actual transition. Local uptake describes a process role before
 the numerical identity verdict; it cannot assume that verdict as its premise.
 Producing a similar endpoint, retaining a record or persisting alongside
 another organization does not supply the full relation. The present
-organization specified by [Intrinsic Closure](IER-intrinsic-closure.md) requires
+organization specified by *IER-intrinsic-closure* requires
 independent physical justification in a concrete application. Persistence
 language cannot establish that application by presupposing an already unified subject.
 
@@ -175,7 +175,7 @@ macroscopic experiential gap. Restart after cessation is a new subject token.
 ## Persistence, Qualification, and Unity
 
 These distinctions place persistence within the argument developed in
-[Unity](IER-unity.md#a-regime-first-account):
+*IER-unity* (“A Regime-First Account”):
 
 ```text
 candidate physical organization and persistence through change
@@ -208,7 +208,7 @@ Unity's substantive physical work concerns the organization, scope and owned
 continuation being assessed. It is carried within those conditions rather
 than removed by placing experiential unity later in the explanation.
 
-[Closure under consequence](IER-closure-under-consequence.md) synthesizes the
+*IER-closure-under-consequence* synthesizes the
 operation's production and inheritance. It supplies no additional continuity
 mechanism and cannot establish the organization or same-token premises it
 presupposes. Together, the accounts ask what continues, what makes it this
@@ -274,7 +274,7 @@ occur without interruption. Concrete attribution requires the physical account.
 
 Standing is categorical and does not scale with learning, recall, personality,
 or effective control. Particular changes can matter ethically without being
-new subjects; the ethical owner supplies the relevant analysis. This article
+new subjects; *IER-ethics* gives the relevant conditions. This article
 adds no harm formula based on participation intensity or a diagnosis of
 healthy versus pathological reorganization.
 

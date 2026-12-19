@@ -62,7 +62,7 @@ No informational primitives, representations, semantic contents, epistemic notio
 
 This document is NON-NORMATIVE.
 
-It explains the dynamic behavior, stability conditions, modulation patterns, and failure modes of systems that already instantiate Unified Experiential Fields (UEFs), as defined exclusively in the *IER specification*.
+It explains the dynamic behavior, stability conditions, modulation patterns, and failure modes of systems that already instantiate Unified Experiential Fields (UEFs), as defined exclusively in the *IER-specification*.
 
 This document:
 
@@ -257,13 +257,13 @@ Recruitment of additional processes into participation should not be confused wi
 Recruitment here occurs within an independently qualifying UEF and concerns
 operation-mediated changes in participation. General accommodation can remain
 available for a specified local variation while the operation still jointly
-bears its relevant restriction. [Slack](IER-slack.md#relational-accommodation-and-informational-slack)
+bears its relevant restriction. *IER-slack* (“Relational Accommodation and Informational Slack”)
 distinguishes that relation from informational slack: independently resolving
 the same owned burden at the same physical typing. Neither added recruitment
 nor the number of reachable successors establishes such an independent pathway.
 A dissolution possibility is not successful independence-preserving resolution.
 
-For an explanatory account of how slack is exhausted - via saturation of locally admissible resolution pathways - see *IER saturation*.
+For an explanatory account of how slack is exhausted - via saturation of locally admissible resolution pathways - see *IER-saturation*.
 
 This clarification introduces no new dynamics and does not alter regime identity conditions.
 
