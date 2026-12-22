@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="316" viewBox="0 0 720 316" role="img" aria-labelledby="title description">
+  <title id="title">Feedback in the adaptive algorithmic machine</title>
+  <desc id="description">The x and b registers feed the comparison. The signed action updates x. The produced value x prime and the current b determine the adjusted threshold. Both new values feed back to their registers.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 9 4.5 0 9Z" fill="#52626e"/>
+    </marker>
+    <marker id="return" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 9 4.5 0 9Z" fill="#176b51"/>
+    </marker>
+  </defs>
+  <rect width="720" height="316" fill="#fff"/>
+  <g fill="none" stroke="#52626e" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)">
+    <path d="M179 56H257"/>
+    <path d="M541 56H463"/>
+    <path d="M108 84V150H257"/>
+    <path d="M360 84V125"/>
+    <path d="M360 190V230"/>
+    <path d="M612 84V245H463"/>
+  </g>
+  <g fill="none" stroke="#176b51" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#return)">
+    <path d="M258 173H24V56H37"/>
+    <path d="M462 278H696V56H683"/>
+  </g>
+  <g fill="#edf5f0" stroke="#176b51" stroke-width="1.5">
+    <rect x="38" y="28" width="140" height="56" rx="8"/>
+    <rect x="542" y="28" width="140" height="56" rx="8"/>
+  </g>
+  <g fill="#f4f7f9" stroke="#52626e" stroke-width="1.5">
+    <rect x="258" y="28" width="204" height="56" rx="8"/>
+    <rect x="258" y="126" width="204" height="64" rx="8"/>
+    <rect x="258" y="231" width="204" height="65" rx="8"/>
+  </g>
+  <g font-family="sans-serif" text-anchor="middle" fill="#25313a">
+    <g font-size="18" font-weight="600">
+      <text x="108" y="62">x register</text>
+      <text x="612" y="62">b register</text>
+      <text x="360" y="62">Compare x &lt; b</text>
+      <text x="360" y="153">Update state</text>
+      <text x="360" y="258">Adjust threshold</text>
+    </g>
+    <g font-size="16">
+      <text x="360" y="176">x′ = x + a</text>
+      <text x="360" y="281">b′ = clip(b + d(x′))</text>
+      <text x="186" y="141">x</text>
+      <text x="409" y="111">a = ±1</text>
+      <text x="373" y="216">x′</text>
+      <text x="534" y="236">b</text>
+    </g>
+    <g font-size="16" fill="#176b51">
+      <text x="149" y="194">x′</text>
+      <text x="579" y="269">b′</text>
+    </g>
+  </g>
+</svg>

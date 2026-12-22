@@ -481,6 +481,21 @@ at the repository root, with summary SHA-256
 
 ### Complete the positive-witness argument
 
+The thermal-return comparison starts from the default v3 state with wear frozen.
+Record the native room temperature for 64 updates. For the control, take each
+[ordinary v3 step](#exact-recurrence-and-update-order) and replace the next room
+coordinate with the recorded value for that update. The two baseline runs
+agree in all state coordinates for the 64 updates.
+
+| Initial intervention | First room-temperature difference | First sensor-temperature difference |
+| --- | --- | --- |
+| Open the contact | Update 2, native `1927/2048` and replay `1991/2048` | Update 3, native `8023/8192` and replay `8087/8192` |
+| Raise the sensor coordinate from `1` to `9/8` | Update 1, native `497/512` and replay `31/32` | Update 2, native `2177/2048` and replay `17/16` |
+
+The replay supplies the same room-temperature trace under both interventions.
+The native room responds to each intervention, and the changed thermal return
+affects the later sensor state. These are exact model results in normalized units.
+
 Switching compatibility is the identified candidate restriction. The remaining
 task is to justify its intrinsic generation, global bearing and
 non-externalizable resolution, using the delivered R1–R6 evidence without
