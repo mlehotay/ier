@@ -6,6 +6,8 @@ Authority: non-canonical Machines model
 
 This is the first iteration. The companion Circuits investigation develops
 the same recurrence into a proposed physical comparison.
+[The computer's operational boundary](IER-computer-operational-boundary.md)
+extends the model with a read-only output and an output readback control.
 
 ## 1. Purpose
 

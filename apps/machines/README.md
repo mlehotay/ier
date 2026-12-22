@@ -43,7 +43,7 @@ qualification gap.
 | Thermostat | [Explanation](thermostat/explanation.md), including linked explorers, tests and remaining work; [background](thermostat/background.md) for v1/v2 and superseded analyses | [Exact v3 recurrence](thermostat/src/thermostat_regulator_v3.py) |
 | Photodiode | [Explanation](photodiode/explanation.md), from physical photodetection to the directed model, source reconstruction and bounded negative | [Finite checker](photodiode/src/check_photodiode.py) |
 | Rock | [Explanation and offline explorers](rock/README.md) for cohesive coupling, relaxation and fracture in a mechanical lattice | [Lattice model](rock/src/rock_model.py) |
-| Algorithmic machine | [Finite adaptive regulator](computer/IER-algorithmic-machine.md), with reciprocal dependency and replay comparisons | [Python check](computer/IER-algorithmic-machine.md#11-exact-reproducibility-check) |
+| Computer | [Finite adaptive regulator and operational boundary](computer/README.md) | [Regulator check](computer/IER-algorithmic-machine.md#11-exact-reproducibility-check) and [readback check](computer/IER-computer-operational-boundary.md#reproduction-check) |
 
 The thermostat candidate includes heater, room, sensor, contact and modeled
 material change; ambient and electricity are supplied conditions. Its update
