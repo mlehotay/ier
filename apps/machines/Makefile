@@ -7,6 +7,7 @@ PYTHON ?= python3
 check:
 	$(MAKE) -C thermostat check-model
 	$(MAKE) -C photodiode check
+	$(MAKE) -C rock test
 	$(MAKE) check-relations
 
 check-relations:

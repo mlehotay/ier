@@ -42,6 +42,7 @@ qualification gap.
 | --- | --- | --- |
 | Thermostat | [Explanation](thermostat/explanation.md), including linked explorers, tests and remaining work; [background](thermostat/background.md) for v1/v2 and superseded analyses | [Exact v3 recurrence](thermostat/src/thermostat_regulator_v3.py) |
 | Photodiode | [Explanation](photodiode/explanation.md), from physical photodetection to the directed model, source reconstruction and bounded negative | [Finite checker](photodiode/src/check_photodiode.py) |
+| Rock | [Explanation and offline explorers](rock/README.md) for cohesive coupling, relaxation and fracture in a mechanical lattice | [Lattice model](rock/src/rock_model.py) |
 | Algorithmic machine | [Finite adaptive regulator](computer/IER-algorithmic-machine.md), with reciprocal dependency and replay comparisons | [Python check](computer/IER-algorithmic-machine.md#11-exact-reproducibility-check) |
 
 The thermostat candidate includes heater, room, sensor, contact and modeled
@@ -176,8 +177,9 @@ make -C apps/machines research-relations OUTPUT_DIR=../../build/my-relations-run
 make -C apps/machines verify-relations RUN_DIR=../../build/my-relations-run
 ```
 
-The combined check includes model/browser tests, the photodiode checker and
-the relation suite. Relative evidence paths resolve from `apps/machines`.
+The combined check includes thermostat model and JavaScript tests, the
+photodiode checker, rock model and explorer-data tests, and the relation suite.
+Relative evidence paths resolve from `apps/machines`.
 Creation refuses an existing directory; verification preserves saved bytes.
 Source/protocol fingerprints bind each run, so retain old evidence and create
 a new run after material source changes rather than refreshing its hashes.

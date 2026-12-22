@@ -71,7 +71,7 @@ research question.
 - [Theory overview](IER/IER-model-overview.md): an entry point to the selected canonical articles.
 - [Examples](examples/README.md): short, non-canonical illustrations.
 - [Applications](apps/README.md): exploratory projects in philosophy, neuroscience, literature, and toy systems.
-- [Machines](apps/machines/README.md): thermostat and photodiode models, offline explorers and reproducible relation tests, with their qualification limits.
+- [Machines](apps/machines/README.md): thermostat, photodiode and rock models, offline explorers and reproducible tests.
 - [Lean relational skeleton](apps/lean/README.md): mathematical consequences within stipulated models, not a proof or empirical validation of IER; a [plan](apps/lean/IER-lean-plan.md) describes further core relations and bounded models.
 - [Changelog](CHANGELOG.md): version milestones through v10.12.7.
 
